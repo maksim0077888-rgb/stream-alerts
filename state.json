@@ -41,42 +41,19 @@
  "board": {
   "msg": 132,
   "streams": {
-   "klUEJyHP5VA": {
-    "vid": "klUEJyHP5VA",
-    "cid": "UC3pO5gXAlD9FQdHNbu7gTtQ",
-    "name": "Федук",
-    "start": "2026-11-29T01:18:02Z",
-    "peak": 22,
-    "has_viewers": true,
-    "title": "нужно ли  брить Яйцва",
-    "thumb": "https://i.ytimg.com/vi/klUEJyHP5VA/maxresdefault.jpg?v=6b0b7d41",
-    "viewers": 16
-   },
    "BdK-jqlWkII": {
     "vid": "BdK-jqlWkII",
     "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
     "name": "Гундос",
     "start": "2026-11-29T02:21:33Z",
-    "peak": 111,
+    "peak": 154,
     "has_viewers": true,
     "title": "лллУХ ТВ",
-    "thumb": "https://i.ytimg.com/vi/BdK-jqlWkII/maxresdefault.jpg?v=7",
-    "viewers": 111
+    "thumb": "https://i.ytimg.com/vi/BdK-jqlWkII/maxresdefault.jpg?v=a",
+    "viewers": 154
    }
   },
   "ended": [
-   {
-    "vid": "n1g80K_tH44",
-    "cid": "UCNGYRZ90q-Go600_RlUsyEg",
-    "name": "Ахиллес",
-    "start": "2026-11-27T14:42:28Z",
-    "peak": 74,
-    "has_viewers": true,
-    "title": "да",
-    "thumb": "https://i.ytimg.com/vi/n1g80K_tH44/maxresdefault.jpg?v=23",
-    "viewers": 6,
-    "dur": "3 ч 18 мин"
-   },
    {
     "vid": "2VLMEEs46Nk",
     "cid": "UC3pO5gXAlD9FQdHNbu7gTtQ",
@@ -244,9 +221,21 @@
     "thumb": "https://i.ytimg.com/vi/HjAj-8YaykA/maxresdefault.jpg?v=6b0b8878",
     "viewers": 2,
     "dur": "24 мин"
+   },
+   {
+    "vid": "klUEJyHP5VA",
+    "cid": "UC3pO5gXAlD9FQdHNbu7gTtQ",
+    "name": "Федук",
+    "start": "2026-11-29T01:18:02Z",
+    "peak": 22,
+    "has_viewers": true,
+    "title": "нужно ли  брить Яйцва",
+    "thumb": "https://i.ytimg.com/vi/klUEJyHP5VA/maxresdefault.jpg?v=6b0b7d41",
+    "viewers": 16,
+    "dur": "1 ч 44 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/BdK-jqlWkII\">Гундос</a></b> · 111 👁 · 39 мин\n└ лллУХ ТВ\n\n<b><a href=\"https://youtu.be/klUEJyHP5VA\">Федук</a></b> · 16 👁 · 1 ч 42 мин\n└ нужно ли  брить Яйцва",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/BdK-jqlWkII\">Гундос</a></b> · 154 👁 · 53 мин\n└ лллУХ ТВ",
   "kind": "text",
   "created": "2026-11-13T09:15:27.845352+00:00"
  }
