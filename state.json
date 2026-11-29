@@ -50,7 +50,7 @@
     "has_viewers": true,
     "title": "э",
     "thumb": "https://i.ytimg.com/vi/9IqlOLGsa3A/maxresdefault.jpg?v=60",
-    "viewers": 2
+    "viewers": 0
    },
    "SEQbEN7LHvs": {
     "vid": "SEQbEN7LHvs",
@@ -61,29 +61,29 @@
     "has_viewers": true,
     "title": "во",
     "thumb": "https://i.ytimg.com/vi/SEQbEN7LHvs/maxresdefault.jpg?v=10",
-    "viewers": 2
-   },
-   "tFNSZx__9t4": {
-    "vid": "tFNSZx__9t4",
-    "cid": "UC3pO5gXAlD9FQdHNbu7gTtQ",
-    "name": "Федук",
-    "start": "2026-11-29T19:13:18Z",
-    "peak": 27,
-    "has_viewers": true,
-    "title": "нужно ли  брить Яйцва",
-    "thumb": "https://i.ytimg.com/vi/tFNSZx__9t4/maxresdefault.jpg?v=6b0c7944",
-    "viewers": 26
+    "viewers": 3
    },
    "QS6dqEaAraM": {
     "vid": "QS6dqEaAraM",
     "cid": "UCGZvpQlc9dMl30uqbx7scHA",
     "name": "Рифляй",
     "start": "2026-11-29T19:39:23Z",
-    "peak": 665,
+    "peak": 808,
     "has_viewers": true,
     "title": "СТРИМ У ПОДРУГИ ГУФА В ГОСТЯХ",
     "thumb": "https://i.ytimg.com/vi/QS6dqEaAraM/maxresdefault.jpg?v=6b0c7f62",
-    "viewers": 665
+    "viewers": 808
+   },
+   "2v44QevYZ7g": {
+    "vid": "2v44QevYZ7g",
+    "cid": "UCxuWNVixWyudDP0j0SChQnw",
+    "name": "Школа Сук",
+    "start": "2026-11-29T21:44:57Z",
+    "peak": 0,
+    "has_viewers": false,
+    "title": "Прямая трансляция ШКОЛА СУК",
+    "thumb": "https://i.ytimg.com/vi/2v44QevYZ7g/maxresdefault.jpg",
+    "viewers": 0
    }
   },
   "ended": [
@@ -170,9 +170,21 @@
     "thumb": "https://i.ytimg.com/vi/9fYLJNIp3-s/maxresdefault.jpg?v=44",
     "viewers": 1242,
     "dur": "5 ч 44 мин"
+   },
+   {
+    "vid": "tFNSZx__9t4",
+    "cid": "UC3pO5gXAlD9FQdHNbu7gTtQ",
+    "name": "Федук",
+    "start": "2026-11-29T19:13:18Z",
+    "peak": 27,
+    "has_viewers": true,
+    "title": "нужно ли  брить Яйцва",
+    "thumb": "https://i.ytimg.com/vi/tFNSZx__9t4/maxresdefault.jpg?v=6b0c7944",
+    "viewers": 26,
+    "dur": "2 ч 27 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 4</b>\n\n<b><a href=\"https://youtu.be/QS6dqEaAraM\">Рифляй</a></b> · 665 👁 · 1 ч 51 мин\n└ СТРИМ У ПОДРУГИ ГУФА В ГОСТЯХ\n\n<b><a href=\"https://youtu.be/tFNSZx__9t4\">Федук</a></b> · 26 👁 · 2 ч 17 мин\n└ нужно ли  брить Яйцва\n\n<b><a href=\"https://youtu.be/9IqlOLGsa3A\">Школа Сук</a></b> · 2 👁 · 8 ч 35 мин\n└ э\n\n<b><a href=\"https://youtu.be/SEQbEN7LHvs\">Ахиллес</a></b> · 2 👁 · 4 ч 10 мин\n└ во",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 4</b>\n\n<b><a href=\"https://youtu.be/QS6dqEaAraM\">Рифляй</a></b> · 808 👁 · 2 ч 06 мин\n└ СТРИМ У ПОДРУГИ ГУФА В ГОСТЯХ\n\n<b><a href=\"https://youtu.be/SEQbEN7LHvs\">Ахиллес</a></b> · 3 👁 · 4 ч 25 мин\n└ во\n\n<b><a href=\"https://youtu.be/9IqlOLGsa3A\">Школа Сук</a></b> · 0 👁 · 8 ч 50 мин\n└ э\n\n<b><a href=\"https://youtu.be/2v44QevYZ7g\">Школа Сук</a></b> · 0 мин\n└ Прямая трансляция ШКОЛА СУК",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
