@@ -38,5 +38,24 @@
   "https://www.youtube.com/watch?v=hn69kR7KNv8": "UCZF2JeZLsEv0cOASy2bC51g"
  },
  "day": "2026-11-29",
- "board": null
+ "board": {
+  "msg": 146,
+  "streams": {
+   "ZXLK-bdohwE": {
+    "vid": "ZXLK-bdohwE",
+    "cid": "UC3pO5gXAlD9FQdHNbu7gTtQ",
+    "name": "Федук",
+    "start": "2026-11-29T09:54:00Z",
+    "peak": 28,
+    "has_viewers": true,
+    "title": "нужно ли  брить Яйцва",
+    "thumb": "https://i.ytimg.com/vi/ZXLK-bdohwE/maxresdefault.jpg?v=6b0bf62e",
+    "viewers": 28
+   }
+  },
+  "ended": [],
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/ZXLK-bdohwE\">Федук</a></b> · 28 👁 · 6 мин\n└ нужно ли  брить Яйцва",
+  "kind": "text",
+  "created": "2026-11-29T10:00:47.024803+00:00"
+ }
 }
