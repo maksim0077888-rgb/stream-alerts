@@ -49,19 +49,8 @@
     "peak": 22,
     "has_viewers": true,
     "title": "э",
-    "thumb": "https://i.ytimg.com/vi/9IqlOLGsa3A/maxresdefault.jpg?v=5c",
+    "thumb": "https://i.ytimg.com/vi/9IqlOLGsa3A/maxresdefault.jpg?v=5f",
     "viewers": 6
-   },
-   "9fYLJNIp3-s": {
-    "vid": "9fYLJNIp3-s",
-    "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
-    "name": "Гундос",
-    "start": "2026-11-29T15:08:52Z",
-    "peak": 1414,
-    "has_viewers": true,
-    "title": "шляпычччччч ТВ",
-    "thumb": "https://i.ytimg.com/vi/9fYLJNIp3-s/maxresdefault.jpg?v=44",
-    "viewers": 1242
    },
    "SEQbEN7LHvs": {
     "vid": "SEQbEN7LHvs",
@@ -72,29 +61,29 @@
     "has_viewers": true,
     "title": "во",
     "thumb": "https://i.ytimg.com/vi/SEQbEN7LHvs/maxresdefault.jpg?v=10",
-    "viewers": 0
+    "viewers": 2
    },
    "tFNSZx__9t4": {
     "vid": "tFNSZx__9t4",
     "cid": "UC3pO5gXAlD9FQdHNbu7gTtQ",
     "name": "Федук",
     "start": "2026-11-29T19:13:18Z",
-    "peak": 14,
+    "peak": 27,
     "has_viewers": true,
     "title": "нужно ли  брить Яйцва",
     "thumb": "https://i.ytimg.com/vi/tFNSZx__9t4/maxresdefault.jpg?v=6b0c7944",
-    "viewers": 14
+    "viewers": 27
    },
    "QS6dqEaAraM": {
     "vid": "QS6dqEaAraM",
     "cid": "UCGZvpQlc9dMl30uqbx7scHA",
     "name": "Рифляй",
     "start": "2026-11-29T19:39:23Z",
-    "peak": 291,
+    "peak": 378,
     "has_viewers": true,
     "title": "СТРИМ У ПОДРУГИ ГУФА В ГОСТЯХ",
     "thumb": "https://i.ytimg.com/vi/QS6dqEaAraM/maxresdefault.jpg?v=6b0c7f62",
-    "viewers": 272
+    "viewers": 378
    }
   },
   "ended": [
@@ -169,9 +158,21 @@
     "thumb": "https://i.ytimg.com/vi/l3VZbRquLH8/maxresdefault.jpg?v=6b0c7a1a",
     "viewers": 192,
     "dur": "28 мин"
+   },
+   {
+    "vid": "9fYLJNIp3-s",
+    "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
+    "name": "Гундос",
+    "start": "2026-11-29T15:08:52Z",
+    "peak": 1414,
+    "has_viewers": true,
+    "title": "шляпычччччч ТВ",
+    "thumb": "https://i.ytimg.com/vi/9fYLJNIp3-s/maxresdefault.jpg?v=44",
+    "viewers": 1242,
+    "dur": "5 ч 44 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 5</b>\n\n<b><a href=\"https://youtu.be/9fYLJNIp3-s\">Гундос</a></b> · 1242 👁 · 5 ч 36 мин\n└ шляпычччччч ТВ\n\n<b><a href=\"https://youtu.be/QS6dqEaAraM\">Рифляй</a></b> · 272 👁 · 1 ч 06 мин\n└ СТРИМ У ПОДРУГИ ГУФА В ГОСТЯХ\n\n<b><a href=\"https://youtu.be/tFNSZx__9t4\">Федук</a></b> · 14 👁 · 1 ч 32 мин\n└ нужно ли  брить Яйцва\n\n<b><a href=\"https://youtu.be/9IqlOLGsa3A\">Школа Сук</a></b> · 6 👁 · 7 ч 50 мин\n└ э\n\n<b><a href=\"https://youtu.be/SEQbEN7LHvs\">Ахиллес</a></b> · 0 👁 · 3 ч 25 мин\n└ во",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 4</b>\n\n<b><a href=\"https://youtu.be/QS6dqEaAraM\">Рифляй</a></b> · 378 👁 · 1 ч 21 мин\n└ СТРИМ У ПОДРУГИ ГУФА В ГОСТЯХ\n\n<b><a href=\"https://youtu.be/tFNSZx__9t4\">Федук</a></b> · 27 👁 · 1 ч 47 мин\n└ нужно ли  брить Яйцва\n\n<b><a href=\"https://youtu.be/9IqlOLGsa3A\">Школа Сук</a></b> · 6 👁 · 8 ч 05 мин\n└ э\n\n<b><a href=\"https://youtu.be/SEQbEN7LHvs\">Ахиллес</a></b> · 2 👁 · 3 ч 40 мин\n└ во",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
