@@ -63,27 +63,16 @@
     "thumb": "https://i.ytimg.com/vi/SEQbEN7LHvs/maxresdefault.jpg?v=10",
     "viewers": 2
    },
-   "QS6dqEaAraM": {
-    "vid": "QS6dqEaAraM",
-    "cid": "UCGZvpQlc9dMl30uqbx7scHA",
-    "name": "Рифляй",
-    "start": "2026-11-29T19:39:23Z",
-    "peak": 808,
-    "has_viewers": true,
-    "title": "СТРИМ У ПОДРУГИ ГУФА В ГОСТЯХ",
-    "thumb": "https://i.ytimg.com/vi/QS6dqEaAraM/maxresdefault.jpg?v=6b0c7f62",
-    "viewers": 675
-   },
    "FQhtmw0-Nz4": {
     "vid": "FQhtmw0-Nz4",
     "cid": "UCxuWNVixWyudDP0j0SChQnw",
     "name": "Школа Сук",
     "start": "2026-11-29T21:54:05Z",
-    "peak": 2,
+    "peak": 32,
     "has_viewers": true,
     "title": "э",
-    "thumb": "https://i.ytimg.com/vi/FQhtmw0-Nz4/maxresdefault.jpg?v=1",
-    "viewers": 2
+    "thumb": "https://i.ytimg.com/vi/FQhtmw0-Nz4/maxresdefault.jpg?v=4",
+    "viewers": 32
    }
   },
   "ended": [
@@ -194,9 +183,21 @@
     "thumb": "https://i.ytimg.com/vi/2v44QevYZ7g/maxresdefault.jpg",
     "viewers": 0,
     "dur": "15 мин"
+   },
+   {
+    "vid": "QS6dqEaAraM",
+    "cid": "UCGZvpQlc9dMl30uqbx7scHA",
+    "name": "Рифляй",
+    "start": "2026-11-29T19:39:23Z",
+    "peak": 808,
+    "has_viewers": true,
+    "title": "СТРИМ У ПОДРУГИ ГУФА В ГОСТЯХ",
+    "thumb": "https://i.ytimg.com/vi/QS6dqEaAraM/maxresdefault.jpg?v=6b0c7f62",
+    "viewers": 675,
+    "dur": "2 ч 24 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 4</b>\n\n<b><a href=\"https://youtu.be/QS6dqEaAraM\">Рифляй</a></b> · 675 👁 · 2 ч 21 мин\n└ СТРИМ У ПОДРУГИ ГУФА В ГОСТЯХ\n\n<b><a href=\"https://youtu.be/SEQbEN7LHvs\">Ахиллес</a></b> · 2 👁 · 4 ч 40 мин\n└ во\n\n<b><a href=\"https://youtu.be/FQhtmw0-Nz4\">Школа Сук</a></b> · 2 👁 · 6 мин\n└ э\n\n<b><a href=\"https://youtu.be/9IqlOLGsa3A\">Школа Сук</a></b> · 0 👁 · 9 ч 05 мин\n└ э",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 3</b>\n\n<b><a href=\"https://youtu.be/FQhtmw0-Nz4\">Школа Сук</a></b> · 32 👁 · 21 мин\n└ э\n\n<b><a href=\"https://youtu.be/SEQbEN7LHvs\">Ахиллес</a></b> · 2 👁 · 4 ч 55 мин\n└ во\n\n<b><a href=\"https://youtu.be/9IqlOLGsa3A\">Школа Сук</a></b> · 0 👁 · 9 ч 20 мин\n└ э",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
