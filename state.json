@@ -50,17 +50,6 @@
     "has_viewers": true,
     "title": "э",
     "thumb": "https://i.ytimg.com/vi/9IqlOLGsa3A/maxresdefault.jpg?v=60",
-    "viewers": 1
-   },
-   "SEQbEN7LHvs": {
-    "vid": "SEQbEN7LHvs",
-    "cid": "UCNGYRZ90q-Go600_RlUsyEg",
-    "name": "Ахиллес",
-    "start": "2026-11-29T17:20:19Z",
-    "peak": 24,
-    "has_viewers": true,
-    "title": "во",
-    "thumb": "https://i.ytimg.com/vi/SEQbEN7LHvs/maxresdefault.jpg?v=10",
     "viewers": 0
    },
    "FQhtmw0-Nz4": {
@@ -71,8 +60,8 @@
     "peak": 32,
     "has_viewers": true,
     "title": "э",
-    "thumb": "https://i.ytimg.com/vi/FQhtmw0-Nz4/maxresdefault.jpg?v=a",
-    "viewers": 21
+    "thumb": "https://i.ytimg.com/vi/FQhtmw0-Nz4/maxresdefault.jpg?v=d",
+    "viewers": 20
    },
    "JW3mOe7UbQc": {
     "vid": "JW3mOe7UbQc",
@@ -83,7 +72,18 @@
     "has_viewers": true,
     "title": "СТРИМ У ПОДРУГИ ГУФА В ГОСТЯХ",
     "thumb": "https://i.ytimg.com/vi/JW3mOe7UbQc/maxresdefault.jpg?v=6b0ca567",
-    "viewers": 45
+    "viewers": 34
+   },
+   "jc0NzZywrZ8": {
+    "vid": "jc0NzZywrZ8",
+    "cid": "UCNGYRZ90q-Go600_RlUsyEg",
+    "name": "Ахиллес",
+    "start": "2026-11-29T22:50:46Z",
+    "peak": 19,
+    "has_viewers": true,
+    "title": "СЛАВА ГЕЙ",
+    "thumb": "https://i.ytimg.com/vi/jc0NzZywrZ8/maxresdefault.jpg?v=1",
+    "viewers": 19
    }
   },
   "ended": [
@@ -206,9 +206,21 @@
     "thumb": "https://i.ytimg.com/vi/QS6dqEaAraM/maxresdefault.jpg?v=6b0c7f62",
     "viewers": 675,
     "dur": "2 ч 24 мин"
+   },
+   {
+    "vid": "SEQbEN7LHvs",
+    "cid": "UCNGYRZ90q-Go600_RlUsyEg",
+    "name": "Ахиллес",
+    "start": "2026-11-29T17:20:19Z",
+    "peak": 24,
+    "has_viewers": true,
+    "title": "во",
+    "thumb": "https://i.ytimg.com/vi/SEQbEN7LHvs/maxresdefault.jpg?v=10",
+    "viewers": 0,
+    "dur": "5 ч 40 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 4</b>\n\n<b><a href=\"https://youtu.be/JW3mOe7UbQc\">Рифляй</a></b> · 45 👁 · 23 мин\n└ СТРИМ У ПОДРУГИ ГУФА В ГОСТЯХ\n\n<b><a href=\"https://youtu.be/FQhtmw0-Nz4\">Школа Сук</a></b> · 21 👁 · 51 мин\n└ э\n\n<b><a href=\"https://youtu.be/9IqlOLGsa3A\">Школа Сук</a></b> · 1 👁 · 9 ч 50 мин\n└ э\n\n<b><a href=\"https://youtu.be/SEQbEN7LHvs\">Ахиллес</a></b> · 0 👁 · 5 ч 25 мин\n└ во",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 4</b>\n\n<b><a href=\"https://youtu.be/JW3mOe7UbQc\">Рифляй</a></b> · 34 👁 · 39 мин\n└ СТРИМ У ПОДРУГИ ГУФА В ГОСТЯХ\n\n<b><a href=\"https://youtu.be/FQhtmw0-Nz4\">Школа Сук</a></b> · 20 👁 · 1 ч 06 мин\n└ э\n\n<b><a href=\"https://youtu.be/jc0NzZywrZ8\">Ахиллес</a></b> · 19 👁 · 10 мин\n└ СЛАВА ГЕЙ\n\n<b><a href=\"https://youtu.be/9IqlOLGsa3A\">Школа Сук</a></b> · 0 👁 · 10 ч 05 мин\n└ э",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
