@@ -49,8 +49,8 @@
     "peak": 22,
     "has_viewers": true,
     "title": "э",
-    "thumb": "https://i.ytimg.com/vi/9IqlOLGsa3A/maxresdefault.jpg?v=3c",
-    "viewers": 9
+    "thumb": "https://i.ytimg.com/vi/9IqlOLGsa3A/maxresdefault.jpg?v=3e",
+    "viewers": 4
    },
    "9fYLJNIp3-s": {
     "vid": "9fYLJNIp3-s",
@@ -60,19 +60,19 @@
     "peak": 1414,
     "has_viewers": true,
     "title": "шляпычччччч ТВ",
-    "thumb": "https://i.ytimg.com/vi/9fYLJNIp3-s/maxresdefault.jpg?v=23",
-    "viewers": 1414
+    "thumb": "https://i.ytimg.com/vi/9fYLJNIp3-s/maxresdefault.jpg?v=26",
+    "viewers": 1326
    },
    "SEQbEN7LHvs": {
     "vid": "SEQbEN7LHvs",
     "cid": "UCNGYRZ90q-Go600_RlUsyEg",
     "name": "Ахиллес",
     "start": "2026-11-29T17:20:19Z",
-    "peak": 16,
+    "peak": 24,
     "has_viewers": true,
     "title": "во",
-    "thumb": "https://i.ytimg.com/vi/SEQbEN7LHvs/maxresdefault.jpg?v=8",
-    "viewers": 16
+    "thumb": "https://i.ytimg.com/vi/SEQbEN7LHvs/maxresdefault.jpg?v=b",
+    "viewers": 24
    }
   },
   "ended": [
@@ -137,7 +137,7 @@
     "dur": "7 ч 24 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 3</b>\n\n<b><a href=\"https://youtu.be/9fYLJNIp3-s\">Гундос</a></b> · 1414 👁 · 2 ч 51 мин\n└ шляпычччччч ТВ\n\n<b><a href=\"https://youtu.be/SEQbEN7LHvs\">Ахиллес</a></b> · 16 👁 · 40 мин\n└ во\n\n<b><a href=\"https://youtu.be/9IqlOLGsa3A\">Школа Сук</a></b> · 9 👁 · 5 ч 05 мин\n└ э",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 3</b>\n\n<b><a href=\"https://youtu.be/9fYLJNIp3-s\">Гундос</a></b> · 1326 👁 · 3 ч 06 мин\n└ шляпычччччч ТВ\n\n<b><a href=\"https://youtu.be/SEQbEN7LHvs\">Ахиллес</a></b> · 24 👁 · 55 мин\n└ во\n\n<b><a href=\"https://youtu.be/9IqlOLGsa3A\">Школа Сук</a></b> · 4 👁 · 5 ч 20 мин\n└ э",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
