@@ -60,8 +60,8 @@
     "peak": 22,
     "has_viewers": true,
     "title": "э",
-    "thumb": "https://i.ytimg.com/vi/9IqlOLGsa3A/maxresdefault.jpg?v=28",
-    "viewers": 11
+    "thumb": "https://i.ytimg.com/vi/9IqlOLGsa3A/maxresdefault.jpg?v=2b",
+    "viewers": 17
    },
    "Rf8RKyYkvVg": {
     "vid": "Rf8RKyYkvVg",
@@ -71,8 +71,8 @@
     "peak": 3480,
     "has_viewers": true,
     "title": "АУКционер",
-    "thumb": "https://i.ytimg.com/vi/Rf8RKyYkvVg/maxresdefault.jpg?v=20",
-    "viewers": 3480
+    "thumb": "https://i.ytimg.com/vi/Rf8RKyYkvVg/maxresdefault.jpg?v=23",
+    "viewers": 3366
    },
    "9fYLJNIp3-s": {
     "vid": "9fYLJNIp3-s",
@@ -82,8 +82,19 @@
     "peak": 633,
     "has_viewers": true,
     "title": "шляпычччччч ТВ",
-    "thumb": "https://i.ytimg.com/vi/9fYLJNIp3-s/maxresdefault.jpg?v=e",
-    "viewers": 633
+    "thumb": "https://i.ytimg.com/vi/9fYLJNIp3-s/maxresdefault.jpg?v=11",
+    "viewers": 627
+   },
+   "4u39PV7TlVY": {
+    "vid": "4u39PV7TlVY",
+    "cid": "UCNGYRZ90q-Go600_RlUsyEg",
+    "name": "Ахиллес",
+    "start": "2026-11-29T16:16:20Z",
+    "peak": 34,
+    "has_viewers": true,
+    "title": "было",
+    "thumb": "https://i.ytimg.com/vi/4u39PV7TlVY/maxresdefault.jpg?v=3",
+    "viewers": 34
    }
   },
   "ended": [
@@ -112,7 +123,7 @@
     "dur": "4 ч 24 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 4</b>\n\n<b><a href=\"https://youtu.be/Rf8RKyYkvVg\">ПАПИЧ</a></b> · 3480 👁 · 2 ч 31 мин\n└ АУКционер\n\n<b><a href=\"https://youtu.be/9fYLJNIp3-s\">Гундос</a></b> · 633 👁 · 1 ч 06 мин\n└ шляпычччччч ТВ\n\n<b><a href=\"https://youtu.be/9IqlOLGsa3A\">Школа Сук</a></b> · 11 👁 · 3 ч 20 мин\n└ э\n\n<b><a href=\"https://youtu.be/ZXLK-bdohwE\">Федук</a></b> · 9 👁 · 6 ч 21 мин\n└ нужно ли  брить Яйцва",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 5</b>\n\n<b><a href=\"https://youtu.be/Rf8RKyYkvVg\">ПАПИЧ</a></b> · 3366 👁 · 2 ч 46 мин\n└ АУКционер\n\n<b><a href=\"https://youtu.be/9fYLJNIp3-s\">Гундос</a></b> · 627 👁 · 1 ч 21 мин\n└ шляпычччччч ТВ\n\n<b><a href=\"https://youtu.be/4u39PV7TlVY\">Ахиллес</a></b> · 34 👁 · 14 мин\n└ было\n\n<b><a href=\"https://youtu.be/9IqlOLGsa3A\">Школа Сук</a></b> · 17 👁 · 3 ч 35 мин\n└ э\n\n<b><a href=\"https://youtu.be/ZXLK-bdohwE\">Федук</a></b> · 9 👁 · 6 ч 36 мин\n└ нужно ли  брить Яйцва",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
