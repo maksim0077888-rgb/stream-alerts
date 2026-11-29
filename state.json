@@ -61,7 +61,7 @@
     "has_viewers": true,
     "title": "во",
     "thumb": "https://i.ytimg.com/vi/SEQbEN7LHvs/maxresdefault.jpg?v=10",
-    "viewers": 2
+    "viewers": 1
    },
    "FQhtmw0-Nz4": {
     "vid": "FQhtmw0-Nz4",
@@ -71,8 +71,19 @@
     "peak": 32,
     "has_viewers": true,
     "title": "э",
-    "thumb": "https://i.ytimg.com/vi/FQhtmw0-Nz4/maxresdefault.jpg?v=4",
-    "viewers": 32
+    "thumb": "https://i.ytimg.com/vi/FQhtmw0-Nz4/maxresdefault.jpg?v=7",
+    "viewers": 17
+   },
+   "JW3mOe7UbQc": {
+    "vid": "JW3mOe7UbQc",
+    "cid": "UCGZvpQlc9dMl30uqbx7scHA",
+    "name": "Рифляй",
+    "start": "2026-11-29T22:21:36Z",
+    "peak": 198,
+    "has_viewers": true,
+    "title": "СТРИМ У ПОДРУГИ ГУФА В ГОСТЯХ",
+    "thumb": "https://i.ytimg.com/vi/JW3mOe7UbQc/maxresdefault.jpg?v=6b0ca567",
+    "viewers": 198
    }
   },
   "ended": [
@@ -197,7 +208,7 @@
     "dur": "2 ч 24 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 3</b>\n\n<b><a href=\"https://youtu.be/FQhtmw0-Nz4\">Школа Сук</a></b> · 32 👁 · 21 мин\n└ э\n\n<b><a href=\"https://youtu.be/SEQbEN7LHvs\">Ахиллес</a></b> · 2 👁 · 4 ч 55 мин\n└ во\n\n<b><a href=\"https://youtu.be/9IqlOLGsa3A\">Школа Сук</a></b> · 0 👁 · 9 ч 20 мин\n└ э",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 4</b>\n\n<b><a href=\"https://youtu.be/JW3mOe7UbQc\">Рифляй</a></b> · 198 👁 · 9 мин\n└ СТРИМ У ПОДРУГИ ГУФА В ГОСТЯХ\n\n<b><a href=\"https://youtu.be/FQhtmw0-Nz4\">Школа Сук</a></b> · 17 👁 · 36 мин\n└ э\n\n<b><a href=\"https://youtu.be/SEQbEN7LHvs\">Ахиллес</a></b> · 1 👁 · 5 ч 10 мин\n└ во\n\n<b><a href=\"https://youtu.be/9IqlOLGsa3A\">Школа Сук</a></b> · 0 👁 · 9 ч 35 мин\n└ э",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
