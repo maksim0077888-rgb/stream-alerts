@@ -50,33 +50,21 @@
     "has_viewers": true,
     "title": "нужно ли  брить Яйцва",
     "thumb": "https://i.ytimg.com/vi/klUEJyHP5VA/maxresdefault.jpg?v=6b0b7d41",
-    "viewers": 17
+    "viewers": 10
    },
-   "HjAj-8YaykA": {
-    "vid": "HjAj-8YaykA",
-    "cid": "UCBhHZORBNdh1v27jr4Ey42g",
-    "name": "Педосеев",
-    "start": "2026-11-29T02:06:11Z",
-    "peak": 2,
+   "BdK-jqlWkII": {
+    "vid": "BdK-jqlWkII",
+    "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
+    "name": "Гундос",
+    "start": "2026-11-29T02:21:33Z",
+    "peak": 55,
     "has_viewers": true,
-    "title": "ДНЕВНОЙ СТРИМ / ОБЩАЕМСЯ",
-    "thumb": "https://i.ytimg.com/vi/HjAj-8YaykA/maxresdefault.jpg?v=6b0b8878",
-    "viewers": 2
+    "title": "лллУХ ТВ",
+    "thumb": "https://i.ytimg.com/vi/BdK-jqlWkII/maxresdefault.jpg?v=1",
+    "viewers": 55
    }
   },
   "ended": [
-   {
-    "vid": "1-Vid-uHEC8",
-    "cid": "UCbt5BCs0aUDgNwRaUnKtXwA",
-    "name": "ПАПИЧ",
-    "start": "2026-11-27T14:11:48Z",
-    "peak": 2611,
-    "has_viewers": true,
-    "title": "GOWнарёк",
-    "thumb": "https://i.ytimg.com/vi/1-Vid-uHEC8/maxresdefault.jpg?v=49",
-    "viewers": 2381,
-    "dur": "3 ч 08 мин"
-   },
    {
     "vid": "n1g80K_tH44",
     "cid": "UCNGYRZ90q-Go600_RlUsyEg",
@@ -244,9 +232,21 @@
     "thumb": "https://i.ytimg.com/vi/-JqI49reJ6Q/maxresdefault.jpg?v=6b0af533",
     "viewers": 0,
     "dur": "9 ч 53 мин"
+   },
+   {
+    "vid": "HjAj-8YaykA",
+    "cid": "UCBhHZORBNdh1v27jr4Ey42g",
+    "name": "Педосеев",
+    "start": "2026-11-29T02:06:11Z",
+    "peak": 2,
+    "has_viewers": true,
+    "title": "ДНЕВНОЙ СТРИМ / ОБЩАЕМСЯ",
+    "thumb": "https://i.ytimg.com/vi/HjAj-8YaykA/maxresdefault.jpg?v=6b0b8878",
+    "viewers": 2,
+    "dur": "24 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/klUEJyHP5VA\">Федук</a></b> · 17 👁 · 57 мин\n└ нужно ли  брить Яйцва\n\n<b><a href=\"https://youtu.be/HjAj-8YaykA\">Педосеев</a></b> · 2 👁 · 9 мин\n└ ДНЕВНОЙ СТРИМ / ОБЩАЕМСЯ",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/BdK-jqlWkII\">Гундос</a></b> · 55 👁 · 9 мин\n└ лллУХ ТВ\n\n<b><a href=\"https://youtu.be/klUEJyHP5VA\">Федук</a></b> · 10 👁 · 1 ч 12 мин\n└ нужно ли  брить Яйцва",
   "kind": "text",
   "created": "2026-11-13T09:15:27.845352+00:00"
  }
