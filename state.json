@@ -61,7 +61,7 @@
     "has_viewers": true,
     "title": "во",
     "thumb": "https://i.ytimg.com/vi/SEQbEN7LHvs/maxresdefault.jpg?v=10",
-    "viewers": 3
+    "viewers": 2
    },
    "QS6dqEaAraM": {
     "vid": "QS6dqEaAraM",
@@ -72,18 +72,18 @@
     "has_viewers": true,
     "title": "СТРИМ У ПОДРУГИ ГУФА В ГОСТЯХ",
     "thumb": "https://i.ytimg.com/vi/QS6dqEaAraM/maxresdefault.jpg?v=6b0c7f62",
-    "viewers": 808
+    "viewers": 675
    },
-   "2v44QevYZ7g": {
-    "vid": "2v44QevYZ7g",
+   "FQhtmw0-Nz4": {
+    "vid": "FQhtmw0-Nz4",
     "cid": "UCxuWNVixWyudDP0j0SChQnw",
     "name": "Школа Сук",
-    "start": "2026-11-29T21:44:57Z",
-    "peak": 0,
-    "has_viewers": false,
-    "title": "Прямая трансляция ШКОЛА СУК",
-    "thumb": "https://i.ytimg.com/vi/2v44QevYZ7g/maxresdefault.jpg",
-    "viewers": 0
+    "start": "2026-11-29T21:54:05Z",
+    "peak": 2,
+    "has_viewers": true,
+    "title": "э",
+    "thumb": "https://i.ytimg.com/vi/FQhtmw0-Nz4/maxresdefault.jpg?v=1",
+    "viewers": 2
    }
   },
   "ended": [
@@ -182,9 +182,21 @@
     "thumb": "https://i.ytimg.com/vi/tFNSZx__9t4/maxresdefault.jpg?v=6b0c7944",
     "viewers": 26,
     "dur": "2 ч 27 мин"
+   },
+   {
+    "vid": "2v44QevYZ7g",
+    "cid": "UCxuWNVixWyudDP0j0SChQnw",
+    "name": "Школа Сук",
+    "start": "2026-11-29T21:44:57Z",
+    "peak": 0,
+    "has_viewers": false,
+    "title": "Прямая трансляция ШКОЛА СУК",
+    "thumb": "https://i.ytimg.com/vi/2v44QevYZ7g/maxresdefault.jpg",
+    "viewers": 0,
+    "dur": "15 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 4</b>\n\n<b><a href=\"https://youtu.be/QS6dqEaAraM\">Рифляй</a></b> · 808 👁 · 2 ч 06 мин\n└ СТРИМ У ПОДРУГИ ГУФА В ГОСТЯХ\n\n<b><a href=\"https://youtu.be/SEQbEN7LHvs\">Ахиллес</a></b> · 3 👁 · 4 ч 25 мин\n└ во\n\n<b><a href=\"https://youtu.be/9IqlOLGsa3A\">Школа Сук</a></b> · 0 👁 · 8 ч 50 мин\n└ э\n\n<b><a href=\"https://youtu.be/2v44QevYZ7g\">Школа Сук</a></b> · 0 мин\n└ Прямая трансляция ШКОЛА СУК",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 4</b>\n\n<b><a href=\"https://youtu.be/QS6dqEaAraM\">Рифляй</a></b> · 675 👁 · 2 ч 21 мин\n└ СТРИМ У ПОДРУГИ ГУФА В ГОСТЯХ\n\n<b><a href=\"https://youtu.be/SEQbEN7LHvs\">Ахиллес</a></b> · 2 👁 · 4 ч 40 мин\n└ во\n\n<b><a href=\"https://youtu.be/FQhtmw0-Nz4\">Школа Сук</a></b> · 2 👁 · 6 мин\n└ э\n\n<b><a href=\"https://youtu.be/9IqlOLGsa3A\">Школа Сук</a></b> · 0 👁 · 9 ч 05 мин\n└ э",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
