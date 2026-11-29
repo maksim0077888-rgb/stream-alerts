@@ -60,30 +60,19 @@
     "peak": 22,
     "has_viewers": true,
     "title": "э",
-    "thumb": "https://i.ytimg.com/vi/9IqlOLGsa3A/maxresdefault.jpg?v=31",
-    "viewers": 16
-   },
-   "Rf8RKyYkvVg": {
-    "vid": "Rf8RKyYkvVg",
-    "cid": "UCbt5BCs0aUDgNwRaUnKtXwA",
-    "name": "ПАПИЧ",
-    "start": "2026-11-29T13:43:42Z",
-    "peak": 5900,
-    "has_viewers": true,
-    "title": "АУКционер",
-    "thumb": "https://i.ytimg.com/vi/Rf8RKyYkvVg/maxresdefault.jpg?v=29",
-    "viewers": 5900
+    "thumb": "https://i.ytimg.com/vi/9IqlOLGsa3A/maxresdefault.jpg?v=34",
+    "viewers": 12
    },
    "9fYLJNIp3-s": {
     "vid": "9fYLJNIp3-s",
     "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
     "name": "Гундос",
     "start": "2026-11-29T15:08:52Z",
-    "peak": 872,
+    "peak": 1088,
     "has_viewers": true,
     "title": "шляпычччччч ТВ",
-    "thumb": "https://i.ytimg.com/vi/9fYLJNIp3-s/maxresdefault.jpg?v=17",
-    "viewers": 872
+    "thumb": "https://i.ytimg.com/vi/9fYLJNIp3-s/maxresdefault.jpg?v=1a",
+    "viewers": 1088
    }
   },
   "ended": [
@@ -122,9 +111,21 @@
     "thumb": "https://i.ytimg.com/vi/4u39PV7TlVY/maxresdefault.jpg?v=6",
     "viewers": 56,
     "dur": "32 мин"
+   },
+   {
+    "vid": "Rf8RKyYkvVg",
+    "cid": "UCbt5BCs0aUDgNwRaUnKtXwA",
+    "name": "ПАПИЧ",
+    "start": "2026-11-29T13:43:42Z",
+    "peak": 5900,
+    "has_viewers": true,
+    "title": "АУКционер",
+    "thumb": "https://i.ytimg.com/vi/Rf8RKyYkvVg/maxresdefault.jpg?v=29",
+    "viewers": 5900,
+    "dur": "3 ч 31 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 4</b>\n\n<b><a href=\"https://youtu.be/Rf8RKyYkvVg\">ПАПИЧ</a></b> · 5900 👁 · 3 ч 17 мин\n└ АУКционер\n\n<b><a href=\"https://youtu.be/9fYLJNIp3-s\">Гундос</a></b> · 872 👁 · 1 ч 51 мин\n└ шляпычччччч ТВ\n\n<b><a href=\"https://youtu.be/9IqlOLGsa3A\">Школа Сук</a></b> · 16 👁 · 4 ч 05 мин\n└ э\n\n<b><a href=\"https://youtu.be/ZXLK-bdohwE\">Федук</a></b> · 5 👁 · 7 ч 06 мин\n└ нужно ли  брить Яйцва",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 3</b>\n\n<b><a href=\"https://youtu.be/9fYLJNIp3-s\">Гундос</a></b> · 1088 👁 · 2 ч 06 мин\n└ шляпычччччч ТВ\n\n<b><a href=\"https://youtu.be/9IqlOLGsa3A\">Школа Сук</a></b> · 12 👁 · 4 ч 20 мин\n└ э\n\n<b><a href=\"https://youtu.be/ZXLK-bdohwE\">Федук</a></b> · 5 👁 · 7 ч 21 мин\n└ нужно ли  брить Яйцва",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
