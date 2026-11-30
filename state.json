@@ -50,18 +50,18 @@
     "has_viewers": true,
     "title": "Последний стрим не бомжа, меня выселяют просто так",
     "thumb": "https://i.ytimg.com/vi/kbT51k-zM1s/maxresdefault.jpg?v=1a",
-    "viewers": 42
+    "viewers": 23
    },
    "plED1-kG3XQ": {
     "vid": "plED1-kG3XQ",
     "cid": "UCNGYRZ90q-Go600_RlUsyEg",
     "name": "Ахиллес",
     "start": "2026-11-30T18:06:22Z",
-    "peak": 240,
+    "peak": 347,
     "has_viewers": true,
     "title": "го",
-    "thumb": "https://i.ytimg.com/vi/plED1-kG3XQ/maxresdefault.jpg?v=e",
-    "viewers": 240
+    "thumb": "https://i.ytimg.com/vi/plED1-kG3XQ/maxresdefault.jpg?v=11",
+    "viewers": 347
    }
   },
   "ended": [
@@ -246,7 +246,7 @@
     "dur": "5 ч 11 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/plED1-kG3XQ\">Ахиллес</a></b> · 240 👁 · 1 ч 09 мин\n└ го\n\n<b><a href=\"https://youtu.be/kbT51k-zM1s\">Герман Ягодка</a></b> · 42 👁 · 2 ч 24 мин\n└ Последний стрим не бомжа, меня выселяют просто так",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/plED1-kG3XQ\">Ахиллес</a></b> · 347 👁 · 1 ч 24 мин\n└ го\n\n<b><a href=\"https://youtu.be/kbT51k-zM1s\">Герман Ягодка</a></b> · 23 👁 · 2 ч 39 мин\n└ Последний стрим не бомжа, меня выселяют просто так",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
