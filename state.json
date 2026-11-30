@@ -50,18 +50,18 @@
     "has_viewers": true,
     "title": "французское кино 2",
     "thumb": "https://i.ytimg.com/vi/q3GpTh6eBxk/maxresdefault.jpg?v=6b0d8100",
-    "viewers": 14
+    "viewers": 11
    },
    "kbT51k-zM1s": {
     "vid": "kbT51k-zM1s",
     "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
     "name": "Герман Ягодка",
     "start": "2026-11-30T16:51:11Z",
-    "peak": 437,
+    "peak": 438,
     "has_viewers": true,
     "title": "Последний стрим не бомжа, меня выселяют просто так",
-    "thumb": "https://i.ytimg.com/vi/kbT51k-zM1s/maxresdefault.jpg?v=7",
-    "viewers": 437
+    "thumb": "https://i.ytimg.com/vi/kbT51k-zM1s/maxresdefault.jpg?v=9",
+    "viewers": 438
    },
    "vbtvhAzNZTU": {
     "vid": "vbtvhAzNZTU",
@@ -71,8 +71,8 @@
     "peak": 40,
     "has_viewers": true,
     "title": "а",
-    "thumb": "https://i.ytimg.com/vi/vbtvhAzNZTU/maxresdefault.jpg?v=5",
-    "viewers": 32
+    "thumb": "https://i.ytimg.com/vi/vbtvhAzNZTU/maxresdefault.jpg?v=8",
+    "viewers": 27
    }
   },
   "ended": [
@@ -257,7 +257,7 @@
     "dur": "8 ч 10 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 3</b>\n\n<b><a href=\"https://youtu.be/kbT51k-zM1s\">Герман Ягодка</a></b> · 437 👁 · 39 мин\n└ Последний стрим не бомжа, меня выселяют просто так\n\n<b><a href=\"https://youtu.be/vbtvhAzNZTU\">Ахиллес</a></b> · 32 👁 · 29 мин\n└ а\n\n<b><a href=\"https://youtu.be/q3GpTh6eBxk\">Федук</a></b> · 14 👁 · 3 ч 32 мин\n└ французское кино 2",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 3</b>\n\n<b><a href=\"https://youtu.be/kbT51k-zM1s\">Герман Ягодка</a></b> · 438 👁 · 54 мин\n└ Последний стрим не бомжа, меня выселяют просто так\n\n<b><a href=\"https://youtu.be/vbtvhAzNZTU\">Ахиллес</a></b> · 27 👁 · 44 мин\n└ а\n\n<b><a href=\"https://youtu.be/q3GpTh6eBxk\">Федук</a></b> · 11 👁 · 3 ч 46 мин\n└ французское кино 2",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
