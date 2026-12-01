@@ -50,7 +50,7 @@
     "has_viewers": true,
     "title": "французское кино 2",
     "thumb": "https://i.ytimg.com/vi/nXeIV7ENcv4/maxresdefault.jpg?v=6b0ddecb",
-    "viewers": 11
+    "viewers": 7
    },
    "JJyWhxcmouE": {
     "vid": "JJyWhxcmouE",
@@ -62,6 +62,17 @@
     "title": "м леди......",
     "thumb": "https://i.ytimg.com/vi/JJyWhxcmouE/maxresdefault.jpg?v=1",
     "viewers": 0
+   },
+   "RRVbrzq3Axw": {
+    "vid": "RRVbrzq3Axw",
+    "cid": "UCNGYRZ90q-Go600_RlUsyEg",
+    "name": "Ахиллес",
+    "start": "2026-12-01T00:29:11Z",
+    "peak": 4,
+    "has_viewers": true,
+    "title": "flaco в прямом эфире!",
+    "thumb": "https://i.ytimg.com/vi/RRVbrzq3Axw/maxresdefault.jpg?v=6b0e14b0",
+    "viewers": 4
    }
   },
   "ended": [
@@ -246,7 +257,7 @@
     "dur": "42 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/nXeIV7ENcv4\">Федук</a></b> · 11 👁 · 3 ч 36 мин\n└ французское кино 2\n\n<b><a href=\"https://youtu.be/JJyWhxcmouE\">Герман Ягодка</a></b> · 2 ч 29 мин\n└ м леди......",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 3</b>\n\n<b><a href=\"https://youtu.be/nXeIV7ENcv4\">Федук</a></b> · 7 👁 · 3 ч 51 мин\n└ французское кино 2\n\n<b><a href=\"https://youtu.be/RRVbrzq3Axw\">Ахиллес</a></b> · 4 👁 · 1 мин\n└ flaco в прямом эфире!\n\n<b><a href=\"https://youtu.be/JJyWhxcmouE\">Герман Ягодка</a></b> · 2 ч 44 мин\n└ м леди......",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
