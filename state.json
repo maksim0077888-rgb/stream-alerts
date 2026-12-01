@@ -46,11 +46,22 @@
     "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
     "name": "Гундос",
     "start": "2026-12-01T20:44:38Z",
-    "peak": 800,
+    "peak": 895,
     "has_viewers": true,
     "title": "Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ",
-    "thumb": "https://i.ytimg.com/vi/HK4EhXhNhDI/maxresdefault.jpg?v=6",
-    "viewers": 800
+    "thumb": "https://i.ytimg.com/vi/HK4EhXhNhDI/maxresdefault.jpg?v=9",
+    "viewers": 895
+   },
+   "-RokSMKAg48": {
+    "vid": "-RokSMKAg48",
+    "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
+    "name": "Герман Ягодка",
+    "start": "2026-12-01T21:30:01Z",
+    "peak": 18,
+    "has_viewers": true,
+    "title": "с Миледи",
+    "thumb": "https://i.ytimg.com/vi/-RokSMKAg48/maxresdefault.jpg",
+    "viewers": 18
    }
   },
   "ended": [
@@ -235,7 +246,7 @@
     "dur": "24 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/HK4EhXhNhDI\">Гундос</a></b> · 800 👁 · 30 мин\n└ Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/HK4EhXhNhDI\">Гундос</a></b> · 895 👁 · 45 мин\n└ Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ\n\n<b><a href=\"https://youtu.be/-RokSMKAg48\">Герман Ягодка</a></b> · 18 👁 · 0 мин\n└ с Миледи",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
