@@ -40,32 +40,8 @@
  "day": "2026-12-01",
  "board": {
   "msg": 146,
-  "streams": {
-   "zAzibQphBfc": {
-    "vid": "zAzibQphBfc",
-    "cid": "UCDxns5jCJ09P4zCe_Kpyblg",
-    "name": "Демон",
-    "start": "2026-12-01T07:45:35Z",
-    "peak": 558,
-    "has_viewers": true,
-    "title": "у гостях Игонь(Гроу)",
-    "thumb": "https://i.ytimg.com/vi/zAzibQphBfc/maxresdefault.jpg?v=4c",
-    "viewers": 303
-   }
-  },
+  "streams": {},
   "ended": [
-   {
-    "vid": "WRGq_7-e-MA",
-    "cid": "UC3pO5gXAlD9FQdHNbu7gTtQ",
-    "name": "Федук",
-    "start": "2026-11-30T07:25:15Z",
-    "peak": 55,
-    "has_viewers": true,
-    "title": "французское кино",
-    "thumb": "https://i.ytimg.com/vi/WRGq_7-e-MA/maxresdefault.jpg?v=6b0d24d2",
-    "viewers": 35,
-    "dur": "2 ч 21 мин"
-   },
    {
     "vid": "OerBg-kuFyI",
     "cid": "UCNGYRZ90q-Go600_RlUsyEg",
@@ -233,9 +209,21 @@
     "thumb": "https://i.ytimg.com/vi/21rvzx8H1bw/maxresdefault.jpg?v=6b0eb7e5",
     "viewers": 101,
     "dur": "1 ч 35 мин"
+   },
+   {
+    "vid": "zAzibQphBfc",
+    "cid": "UCDxns5jCJ09P4zCe_Kpyblg",
+    "name": "Демон",
+    "start": "2026-12-01T07:45:35Z",
+    "peak": 558,
+    "has_viewers": true,
+    "title": "у гостях Игонь(Гроу)",
+    "thumb": "https://i.ytimg.com/vi/zAzibQphBfc/maxresdefault.jpg?v=4c",
+    "viewers": 303,
+    "dur": "6 ч 38 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/zAzibQphBfc\">Демон</a></b> · 303 👁 · 6 ч 29 мин\n└ у гостях Игонь(Гроу)",
+  "text": "⚫️ <b>Сейчас никого нет в эфире</b>",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
