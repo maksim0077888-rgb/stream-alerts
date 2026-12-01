@@ -49,8 +49,8 @@
     "peak": 623,
     "has_viewers": true,
     "title": "Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ",
-    "thumb": "https://i.ytimg.com/vi/UnKwQKO2pAQ/maxresdefault.jpg?v=4",
-    "viewers": 9
+    "thumb": "https://i.ytimg.com/vi/UnKwQKO2pAQ/maxresdefault.jpg?v=7",
+    "viewers": 357
    },
    "xJIP1mM-VVs": {
     "vid": "xJIP1mM-VVs",
@@ -61,7 +61,7 @@
     "has_viewers": true,
     "title": "СТРИМ У ПОДРУГИ ГУФА #2",
     "thumb": "https://i.ytimg.com/vi/xJIP1mM-VVs/maxresdefault.jpg?v=6b0eee43",
-    "viewers": 425
+    "viewers": 307
    },
    "PaehFjNSI3k": {
     "vid": "PaehFjNSI3k",
@@ -73,6 +73,28 @@
     "title": "французское кино 4",
     "thumb": "https://i.ytimg.com/vi/PaehFjNSI3k/maxresdefault.jpg?v=6b0ef0bc",
     "viewers": 2
+   },
+   "7fPH-A-i2fk": {
+    "vid": "7fPH-A-i2fk",
+    "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
+    "name": "Герман Ягодка",
+    "start": "2026-12-01T17:33:00Z",
+    "peak": 173,
+    "has_viewers": true,
+    "title": "на час",
+    "thumb": "https://i.ytimg.com/vi/7fPH-A-i2fk/maxresdefault.jpg?v=2",
+    "viewers": 173
+   },
+   "ESM-wNDE4K0": {
+    "vid": "ESM-wNDE4K0",
+    "cid": "UC3pO5gXAlD9FQdHNbu7gTtQ",
+    "name": "Федук",
+    "start": "2026-12-01T17:43:29Z",
+    "peak": 7,
+    "has_viewers": true,
+    "title": "французское кино 5",
+    "thumb": "https://i.ytimg.com/vi/ESM-wNDE4K0/maxresdefault.jpg?v=6b0f0738",
+    "viewers": 7
    }
   },
   "ended": [
@@ -257,7 +279,7 @@
     "dur": "6 ч 38 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 3</b>\n\n<b><a href=\"https://youtu.be/xJIP1mM-VVs\">Рифляй</a></b> · 425 👁 · 1 ч 33 мин\n└ СТРИМ У ПОДРУГИ ГУФА #2\n\n<b><a href=\"https://youtu.be/UnKwQKO2pAQ\">Гундос</a></b> · 9 👁 · 2 ч 03 мин\n└ Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ\n\n<b><a href=\"https://youtu.be/PaehFjNSI3k\">Федук</a></b> · 2 👁 · 1 ч 23 мин\n└ французское кино 4",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 5</b>\n\n<b><a href=\"https://youtu.be/UnKwQKO2pAQ\">Гундос</a></b> · 357 👁 · 2 ч 17 мин\n└ Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ\n\n<b><a href=\"https://youtu.be/xJIP1mM-VVs\">Рифляй</a></b> · 307 👁 · 1 ч 48 мин\n└ СТРИМ У ПОДРУГИ ГУФА #2\n\n<b><a href=\"https://youtu.be/7fPH-A-i2fk\">Герман Ягодка</a></b> · 173 👁 · 12 мин\n└ на час\n\n<b><a href=\"https://youtu.be/ESM-wNDE4K0\">Федук</a></b> · 7 👁 · 2 мин\n└ французское кино 5\n\n<b><a href=\"https://youtu.be/PaehFjNSI3k\">Федук</a></b> · 2 👁 · 1 ч 37 мин\n└ французское кино 4",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
