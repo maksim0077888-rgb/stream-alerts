@@ -40,7 +40,19 @@
  "day": "2026-12-01",
  "board": {
   "msg": 146,
-  "streams": {},
+  "streams": {
+   "HK4EhXhNhDI": {
+    "vid": "HK4EhXhNhDI",
+    "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
+    "name": "Гундос",
+    "start": "2026-12-01T20:44:38Z",
+    "peak": 17,
+    "has_viewers": true,
+    "title": "Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ",
+    "thumb": "https://i.ytimg.com/vi/HK4EhXhNhDI/maxresdefault.jpg?v=1",
+    "viewers": 17
+   }
+  },
   "ended": [
    {
     "vid": "3CCR__gxylw",
@@ -223,7 +235,7 @@
     "dur": "24 мин"
    }
   ],
-  "text": "⚫️ <b>Сейчас никого нет в эфире</b>",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/HK4EhXhNhDI\">Гундос</a></b> · 17 👁 · 0 мин\n└ Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
