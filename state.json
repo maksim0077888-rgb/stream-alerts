@@ -46,11 +46,11 @@
     "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
     "name": "Гундос",
     "start": "2026-12-01T15:27:36Z",
-    "peak": 683,
+    "peak": 871,
     "has_viewers": true,
     "title": "Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ",
-    "thumb": "https://i.ytimg.com/vi/UnKwQKO2pAQ/maxresdefault.jpg?v=c",
-    "viewers": 683
+    "thumb": "https://i.ytimg.com/vi/UnKwQKO2pAQ/maxresdefault.jpg?v=f",
+    "viewers": 871
    },
    "xJIP1mM-VVs": {
     "vid": "xJIP1mM-VVs",
@@ -61,7 +61,7 @@
     "has_viewers": true,
     "title": "СТРИМ У ПОДРУГИ ГУФА #2",
     "thumb": "https://i.ytimg.com/vi/xJIP1mM-VVs/maxresdefault.jpg?v=6b0eee43",
-    "viewers": 283
+    "viewers": 239
    },
    "7fPH-A-i2fk": {
     "vid": "7fPH-A-i2fk",
@@ -71,34 +71,11 @@
     "peak": 187,
     "has_viewers": true,
     "title": "на час",
-    "thumb": "https://i.ytimg.com/vi/7fPH-A-i2fk/maxresdefault.jpg?v=8",
-    "viewers": 149
-   },
-   "ESM-wNDE4K0": {
-    "vid": "ESM-wNDE4K0",
-    "cid": "UC3pO5gXAlD9FQdHNbu7gTtQ",
-    "name": "Федук",
-    "start": "2026-12-01T17:43:29Z",
-    "peak": 11,
-    "has_viewers": true,
-    "title": "французское кино 5",
-    "thumb": "https://i.ytimg.com/vi/ESM-wNDE4K0/maxresdefault.jpg?v=6b0f0738",
-    "viewers": 11
+    "thumb": "https://i.ytimg.com/vi/7fPH-A-i2fk/maxresdefault.jpg?v=b",
+    "viewers": 158
    }
   },
   "ended": [
-   {
-    "vid": "nXCBTNzqdJ8",
-    "cid": "UCNGYRZ90q-Go600_RlUsyEg",
-    "name": "Ахиллес",
-    "start": "2026-11-30T12:13:49Z",
-    "peak": 295,
-    "has_viewers": true,
-    "title": "СЛАВА ГЕЙ",
-    "thumb": "https://i.ytimg.com/vi/nXCBTNzqdJ8/maxresdefault.jpg?v=3",
-    "viewers": 295,
-    "dur": "21 мин"
-   },
    {
     "vid": "SSwpWniO7RA",
     "cid": "UCxuWNVixWyudDP0j0SChQnw",
@@ -266,9 +243,21 @@
     "thumb": "https://i.ytimg.com/vi/PaehFjNSI3k/maxresdefault.jpg?v=6b0ef0bc",
     "viewers": 2,
     "dur": "1 ч 53 мин"
+   },
+   {
+    "vid": "ESM-wNDE4K0",
+    "cid": "UC3pO5gXAlD9FQdHNbu7gTtQ",
+    "name": "Федук",
+    "start": "2026-12-01T17:43:29Z",
+    "peak": 11,
+    "has_viewers": true,
+    "title": "французское кино 5",
+    "thumb": "https://i.ytimg.com/vi/ESM-wNDE4K0/maxresdefault.jpg?v=6b0f0738",
+    "viewers": 11,
+    "dur": "42 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 4</b>\n\n<b><a href=\"https://youtu.be/UnKwQKO2pAQ\">Гундос</a></b> · 683 👁 · 2 ч 47 мин\n└ Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ\n\n<b><a href=\"https://youtu.be/xJIP1mM-VVs\">Рифляй</a></b> · 283 👁 · 2 ч 18 мин\n└ СТРИМ У ПОДРУГИ ГУФА #2\n\n<b><a href=\"https://youtu.be/7fPH-A-i2fk\">Герман Ягодка</a></b> · 149 👁 · 42 мин\n└ на час\n\n<b><a href=\"https://youtu.be/ESM-wNDE4K0\">Федук</a></b> · 11 👁 · 31 мин\n└ французское кино 5",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 3</b>\n\n<b><a href=\"https://youtu.be/UnKwQKO2pAQ\">Гундос</a></b> · 871 👁 · 3 ч 03 мин\n└ Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ\n\n<b><a href=\"https://youtu.be/xJIP1mM-VVs\">Рифляй</a></b> · 239 👁 · 2 ч 33 мин\n└ СТРИМ У ПОДРУГИ ГУФА #2\n\n<b><a href=\"https://youtu.be/7fPH-A-i2fk\">Герман Ягодка</a></b> · 158 👁 · 57 мин\n└ на час",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
