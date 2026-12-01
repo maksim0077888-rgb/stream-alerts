@@ -46,11 +46,11 @@
     "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
     "name": "Гундос",
     "start": "2026-12-01T15:27:36Z",
-    "peak": 871,
+    "peak": 965,
     "has_viewers": true,
     "title": "Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ",
-    "thumb": "https://i.ytimg.com/vi/UnKwQKO2pAQ/maxresdefault.jpg?v=f",
-    "viewers": 871
+    "thumb": "https://i.ytimg.com/vi/UnKwQKO2pAQ/maxresdefault.jpg?v=12",
+    "viewers": 965
    },
    "xJIP1mM-VVs": {
     "vid": "xJIP1mM-VVs",
@@ -61,33 +61,10 @@
     "has_viewers": true,
     "title": "СТРИМ У ПОДРУГИ ГУФА #2",
     "thumb": "https://i.ytimg.com/vi/xJIP1mM-VVs/maxresdefault.jpg?v=6b0eee43",
-    "viewers": 239
-   },
-   "7fPH-A-i2fk": {
-    "vid": "7fPH-A-i2fk",
-    "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
-    "name": "Герман Ягодка",
-    "start": "2026-12-01T17:33:00Z",
-    "peak": 187,
-    "has_viewers": true,
-    "title": "на час",
-    "thumb": "https://i.ytimg.com/vi/7fPH-A-i2fk/maxresdefault.jpg?v=b",
-    "viewers": 158
+    "viewers": 280
    }
   },
   "ended": [
-   {
-    "vid": "SSwpWniO7RA",
-    "cid": "UCxuWNVixWyudDP0j0SChQnw",
-    "name": "Школа Сук",
-    "start": "2026-11-30T08:04:47Z",
-    "peak": 29,
-    "has_viewers": true,
-    "title": "э",
-    "thumb": "https://i.ytimg.com/vi/SSwpWniO7RA/maxresdefault.jpg?v=60",
-    "viewers": 8,
-    "dur": "8 ч 10 мин"
-   },
    {
     "vid": "vbtvhAzNZTU",
     "cid": "UCNGYRZ90q-Go600_RlUsyEg",
@@ -255,9 +232,21 @@
     "thumb": "https://i.ytimg.com/vi/ESM-wNDE4K0/maxresdefault.jpg?v=6b0f0738",
     "viewers": 11,
     "dur": "42 мин"
+   },
+   {
+    "vid": "7fPH-A-i2fk",
+    "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
+    "name": "Герман Ягодка",
+    "start": "2026-12-01T17:33:00Z",
+    "peak": 187,
+    "has_viewers": true,
+    "title": "на час",
+    "thumb": "https://i.ytimg.com/vi/7fPH-A-i2fk/maxresdefault.jpg?v=b",
+    "viewers": 158,
+    "dur": "1 ч 10 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 3</b>\n\n<b><a href=\"https://youtu.be/UnKwQKO2pAQ\">Гундос</a></b> · 871 👁 · 3 ч 03 мин\n└ Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ\n\n<b><a href=\"https://youtu.be/xJIP1mM-VVs\">Рифляй</a></b> · 239 👁 · 2 ч 33 мин\n└ СТРИМ У ПОДРУГИ ГУФА #2\n\n<b><a href=\"https://youtu.be/7fPH-A-i2fk\">Герман Ягодка</a></b> · 158 👁 · 57 мин\n└ на час",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/UnKwQKO2pAQ\">Гундос</a></b> · 965 👁 · 3 ч 17 мин\n└ Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ\n\n<b><a href=\"https://youtu.be/xJIP1mM-VVs\">Рифляй</a></b> · 280 👁 · 2 ч 48 мин\n└ СТРИМ У ПОДРУГИ ГУФА #2",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
