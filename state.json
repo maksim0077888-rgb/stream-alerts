@@ -50,7 +50,18 @@
     "has_viewers": true,
     "title": "СЛАВА ГЕЙ",
     "thumb": "https://i.ytimg.com/vi/RRVbrzq3Axw/maxresdefault.jpg?v=6b0e14b0",
-    "viewers": 47
+    "viewers": 7
+   },
+   "tAImt9Tq5Mw": {
+    "vid": "tAImt9Tq5Mw",
+    "cid": "UCNGYRZ90q-Go600_RlUsyEg",
+    "name": "Ахиллес",
+    "start": "2026-12-01T05:14:24Z",
+    "peak": 0,
+    "has_viewers": false,
+    "title": "flaco в прямом эфире!",
+    "thumb": "https://i.ytimg.com/vi/tAImt9Tq5Mw/maxresdefault.jpg?v=6b0e5794",
+    "viewers": 0
    }
   },
   "ended": [
@@ -235,7 +246,7 @@
     "dur": "3 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/RRVbrzq3Axw\">Ахиллес</a></b> · 47 👁 · 4 ч 31 мин\n└ СЛАВА ГЕЙ",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/RRVbrzq3Axw\">Ахиллес</a></b> · 7 👁 · 4 ч 46 мин\n└ СЛАВА ГЕЙ\n\n<b><a href=\"https://youtu.be/tAImt9Tq5Mw\">Ахиллес</a></b> · 1 мин\n└ flaco в прямом эфире!",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
