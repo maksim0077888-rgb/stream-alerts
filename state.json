@@ -61,18 +61,18 @@
     "has_viewers": true,
     "title": "flaco в прямом эфире!",
     "thumb": "https://i.ytimg.com/vi/tAImt9Tq5Mw/maxresdefault.jpg?v=6b0e5794",
-    "viewers": 11
+    "viewers": 0
    },
    "tuWOlaRQK98": {
     "vid": "tuWOlaRQK98",
     "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
     "name": "Герман Ягодка",
     "start": "2026-12-01T05:23:50Z",
-    "peak": 77,
+    "peak": 145,
     "has_viewers": true,
     "title": "поля утро",
-    "thumb": "https://i.ytimg.com/vi/tuWOlaRQK98/maxresdefault.jpg?v=1",
-    "viewers": 77
+    "thumb": "https://i.ytimg.com/vi/tuWOlaRQK98/maxresdefault.jpg?v=4",
+    "viewers": 145
    }
   },
   "ended": [
@@ -257,7 +257,7 @@
     "dur": "3 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 3</b>\n\n<b><a href=\"https://youtu.be/tuWOlaRQK98\">Герман Ягодка</a></b> · 77 👁 · 6 мин\n└ поля утро\n\n<b><a href=\"https://youtu.be/tAImt9Tq5Mw\">Ахиллес</a></b> · 11 👁 · 16 мин\n└ flaco в прямом эфире!\n\n<b><a href=\"https://youtu.be/RRVbrzq3Axw\">Ахиллес</a></b> · 4 👁 · 5 ч 01 мин\n└ СЛАВА ГЕЙ",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 3</b>\n\n<b><a href=\"https://youtu.be/tuWOlaRQK98\">Герман Ягодка</a></b> · 145 👁 · 21 мин\n└ поля утро\n\n<b><a href=\"https://youtu.be/RRVbrzq3Axw\">Ахиллес</a></b> · 4 👁 · 5 ч 16 мин\n└ СЛАВА ГЕЙ\n\n<b><a href=\"https://youtu.be/tAImt9Tq5Mw\">Ахиллес</a></b> · 0 👁 · 31 мин\n└ flaco в прямом эфире!",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
