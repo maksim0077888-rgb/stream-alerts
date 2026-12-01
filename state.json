@@ -50,7 +50,18 @@
     "has_viewers": true,
     "title": "СТРИМ У ПОДРУГИ ГУФА #2",
     "thumb": "https://i.ytimg.com/vi/xJIP1mM-VVs/maxresdefault.jpg?v=6b0eee43",
-    "viewers": 373
+    "viewers": 189
+   },
+   "ebn5JXk0DjM": {
+    "vid": "ebn5JXk0DjM",
+    "cid": "UCyOxBkR6oD17PzazUVYYm4g",
+    "name": "Селянин",
+    "start": "2026-12-01T19:49:43Z",
+    "peak": 631,
+    "has_viewers": true,
+    "title": "УсадьбаТВ",
+    "thumb": "https://i.ytimg.com/vi/ebn5JXk0DjM/maxresdefault.jpg?v=2",
+    "viewers": 631
    }
   },
   "ended": [
@@ -235,7 +246,7 @@
     "dur": "3 ч 46 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/xJIP1mM-VVs\">Рифляй</a></b> · 373 👁 · 3 ч 48 мин\n└ СТРИМ У ПОДРУГИ ГУФА #2",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/ebn5JXk0DjM\">Селянин</a></b> · 631 👁 · 11 мин\n└ УсадьбаТВ\n\n<b><a href=\"https://youtu.be/xJIP1mM-VVs\">Рифляй</a></b> · 189 👁 · 4 ч 03 мин\n└ СТРИМ У ПОДРУГИ ГУФА #2",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
