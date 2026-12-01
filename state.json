@@ -46,37 +46,14 @@
     "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
     "name": "Гундос",
     "start": "2026-12-01T20:44:38Z",
-    "peak": 895,
+    "peak": 2308,
     "has_viewers": true,
     "title": "Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ",
-    "thumb": "https://i.ytimg.com/vi/HK4EhXhNhDI/maxresdefault.jpg?v=c",
-    "viewers": 763
-   },
-   "-RokSMKAg48": {
-    "vid": "-RokSMKAg48",
-    "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
-    "name": "Герман Ягодка",
-    "start": "2026-12-01T21:30:01Z",
-    "peak": 52,
-    "has_viewers": true,
-    "title": "с Миледи",
-    "thumb": "https://i.ytimg.com/vi/-RokSMKAg48/maxresdefault.jpg?v=3",
-    "viewers": 52
+    "thumb": "https://i.ytimg.com/vi/HK4EhXhNhDI/maxresdefault.jpg?v=f",
+    "viewers": 2308
    }
   },
   "ended": [
-   {
-    "vid": "3CCR__gxylw",
-    "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
-    "name": "Герман Ягодка",
-    "start": "2026-11-30T21:53:07Z",
-    "peak": 432,
-    "has_viewers": true,
-    "title": "сТАРАЯ 3АЛyПa  СТРИМИТ",
-    "thumb": "https://i.ytimg.com/vi/3CCR__gxylw/maxresdefault.jpg?v=7",
-    "viewers": 432,
-    "dur": "42 мин"
-   },
    {
     "vid": "nXeIV7ENcv4",
     "cid": "UC3pO5gXAlD9FQdHNbu7gTtQ",
@@ -244,9 +221,21 @@
     "thumb": "https://i.ytimg.com/vi/pS13u7o3c7Y/maxresdefault.jpg?v=2",
     "viewers": 656,
     "dur": "24 мин"
+   },
+   {
+    "vid": "-RokSMKAg48",
+    "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
+    "name": "Герман Ягодка",
+    "start": "2026-12-01T21:30:01Z",
+    "peak": 52,
+    "has_viewers": true,
+    "title": "с Миледи",
+    "thumb": "https://i.ytimg.com/vi/-RokSMKAg48/maxresdefault.jpg?v=3",
+    "viewers": 52,
+    "dur": "30 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/HK4EhXhNhDI\">Гундос</a></b> · 763 👁 · 1 ч 00 мин\n└ Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ\n\n<b><a href=\"https://youtu.be/-RokSMKAg48\">Герман Ягодка</a></b> · 52 👁 · 15 мин\n└ с Миледи",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/HK4EhXhNhDI\">Гундос</a></b> · 2308 👁 · 1 ч 16 мин\n└ Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
