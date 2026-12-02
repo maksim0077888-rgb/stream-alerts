@@ -49,8 +49,19 @@
     "peak": 1874,
     "has_viewers": true,
     "title": "УсадьбаТВ",
-    "thumb": "https://i.ytimg.com/vi/jcHmf4pRaWY/maxresdefault.jpg?v=3a",
-    "viewers": 1874
+    "thumb": "https://i.ytimg.com/vi/jcHmf4pRaWY/maxresdefault.jpg?v=3d",
+    "viewers": 1869
+   },
+   "n1jKECU6yrc": {
+    "vid": "n1jKECU6yrc",
+    "cid": "UCGZvpQlc9dMl30uqbx7scHA",
+    "name": "Рифляй",
+    "start": "2026-12-02T18:31:30Z",
+    "peak": 108,
+    "has_viewers": true,
+    "title": "СТРИМ, НИКИТА ЛИТВИНКОВ И ПОДРУГА ГУФА #2",
+    "thumb": "https://i.ytimg.com/vi/n1jKECU6yrc/maxresdefault.jpg?v=6b1063f1",
+    "viewers": 108
    }
   },
   "ended": [
@@ -235,7 +246,7 @@
     "dur": "4 ч 56 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/jcHmf4pRaWY\">Селянин</a></b> · 1874 👁 · 4 ч 37 мин\n└ УсадьбаТВ",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/jcHmf4pRaWY\">Селянин</a></b> · 1869 👁 · 4 ч 52 мин\n└ УсадьбаТВ\n\n<b><a href=\"https://youtu.be/n1jKECU6yrc\">Рифляй</a></b> · 108 👁 · 13 мин\n└ СТРИМ, НИКИТА ЛИТВИНКОВ И ПОДРУГА ГУФА #2",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
