@@ -41,42 +41,19 @@
  "board": {
   "msg": 146,
   "streams": {
-   "ZBYX_WMdoqE": {
-    "vid": "ZBYX_WMdoqE",
-    "cid": "UCxuWNVixWyudDP0j0SChQnw",
-    "name": "Школа Сук",
-    "start": "2026-12-02T12:49:05Z",
-    "peak": 35,
-    "has_viewers": true,
-    "title": "э",
-    "thumb": "https://i.ytimg.com/vi/ZBYX_WMdoqE/maxresdefault.jpg?v=38",
-    "viewers": 10
-   },
    "jcHmf4pRaWY": {
     "vid": "jcHmf4pRaWY",
     "cid": "UCyOxBkR6oD17PzazUVYYm4g",
     "name": "Селянин",
     "start": "2026-12-02T13:53:26Z",
-    "peak": 1195,
+    "peak": 1232,
     "has_viewers": true,
     "title": "УсадьбаТВ",
-    "thumb": "https://i.ytimg.com/vi/jcHmf4pRaWY/maxresdefault.jpg?v=2e",
-    "viewers": 1195
+    "thumb": "https://i.ytimg.com/vi/jcHmf4pRaWY/maxresdefault.jpg?v=31",
+    "viewers": 1232
    }
   },
   "ended": [
-   {
-    "vid": "tuWOlaRQK98",
-    "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
-    "name": "Герман Ягодка",
-    "start": "2026-12-01T05:23:50Z",
-    "peak": 239,
-    "has_viewers": true,
-    "title": "поля утро",
-    "thumb": "https://i.ytimg.com/vi/tuWOlaRQK98/maxresdefault.jpg?v=10",
-    "viewers": 239,
-    "dur": "1 ч 33 мин"
-   },
    {
     "vid": "21rvzx8H1bw",
     "cid": "UCZF2JeZLsEv0cOASy2bC51g",
@@ -244,9 +221,21 @@
     "thumb": "https://i.ytimg.com/vi/SDXPHRkKPgA/maxresdefault.jpg?v=6b1037ca",
     "viewers": 12,
     "dur": "1 ч 18 мин"
+   },
+   {
+    "vid": "ZBYX_WMdoqE",
+    "cid": "UCxuWNVixWyudDP0j0SChQnw",
+    "name": "Школа Сук",
+    "start": "2026-12-02T12:49:05Z",
+    "peak": 35,
+    "has_viewers": true,
+    "title": "э",
+    "thumb": "https://i.ytimg.com/vi/ZBYX_WMdoqE/maxresdefault.jpg?v=38",
+    "viewers": 10,
+    "dur": "4 ч 56 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/jcHmf4pRaWY\">Селянин</a></b> · 1195 👁 · 3 ч 37 мин\n└ УсадьбаТВ\n\n<b><a href=\"https://youtu.be/ZBYX_WMdoqE\">Школа Сук</a></b> · 10 👁 · 4 ч 41 мин\n└ э",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/jcHmf4pRaWY\">Селянин</a></b> · 1232 👁 · 3 ч 52 мин\n└ УсадьбаТВ",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
