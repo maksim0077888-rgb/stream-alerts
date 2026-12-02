@@ -49,8 +49,8 @@
     "peak": 35,
     "has_viewers": true,
     "title": "э",
-    "thumb": "https://i.ytimg.com/vi/ZBYX_WMdoqE/maxresdefault.jpg?v=2e",
-    "viewers": 7
+    "thumb": "https://i.ytimg.com/vi/ZBYX_WMdoqE/maxresdefault.jpg?v=2f",
+    "viewers": 10
    },
    "jcHmf4pRaWY": {
     "vid": "jcHmf4pRaWY",
@@ -60,34 +60,11 @@
     "peak": 1111,
     "has_viewers": true,
     "title": "УсадьбаТВ",
-    "thumb": "https://i.ytimg.com/vi/jcHmf4pRaWY/maxresdefault.jpg?v=24",
-    "viewers": 1111
-   },
-   "SDXPHRkKPgA": {
-    "vid": "SDXPHRkKPgA",
-    "cid": "UC3pO5gXAlD9FQdHNbu7gTtQ",
-    "name": "Федук",
-    "start": "2026-12-02T15:22:59Z",
-    "peak": 21,
-    "has_viewers": true,
-    "title": "французское кино 5",
-    "thumb": "https://i.ytimg.com/vi/SDXPHRkKPgA/maxresdefault.jpg?v=6b1037ca",
-    "viewers": 12
+    "thumb": "https://i.ytimg.com/vi/jcHmf4pRaWY/maxresdefault.jpg?v=25",
+    "viewers": 1076
    }
   },
   "ended": [
-   {
-    "vid": "tAImt9Tq5Mw",
-    "cid": "UCNGYRZ90q-Go600_RlUsyEg",
-    "name": "Ахиллес",
-    "start": "2026-12-01T05:14:24Z",
-    "peak": 11,
-    "has_viewers": true,
-    "title": "flaco в прямом эфире!",
-    "thumb": "https://i.ytimg.com/vi/tAImt9Tq5Mw/maxresdefault.jpg?v=6b0e5794",
-    "viewers": 0,
-    "dur": "16 мин"
-   },
    {
     "vid": "tuWOlaRQK98",
     "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
@@ -255,9 +232,21 @@
     "thumb": "https://i.ytimg.com/vi/LpuGX_2ggK8/maxresdefault.jpg?v=66",
     "viewers": 947,
     "dur": "3 ч 04 мин"
+   },
+   {
+    "vid": "SDXPHRkKPgA",
+    "cid": "UC3pO5gXAlD9FQdHNbu7gTtQ",
+    "name": "Федук",
+    "start": "2026-12-02T15:22:59Z",
+    "peak": 21,
+    "has_viewers": true,
+    "title": "французское кино 5",
+    "thumb": "https://i.ytimg.com/vi/SDXPHRkKPgA/maxresdefault.jpg?v=6b1037ca",
+    "viewers": 12,
+    "dur": "1 ч 18 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 3</b>\n\n<b><a href=\"https://youtu.be/jcHmf4pRaWY\">Селянин</a></b> · 1111 👁 · 2 ч 46 мин\n└ УсадьбаТВ\n\n<b><a href=\"https://youtu.be/SDXPHRkKPgA\">Федук</a></b> · 12 👁 · 1 ч 17 мин\n└ французское кино 5\n\n<b><a href=\"https://youtu.be/ZBYX_WMdoqE\">Школа Сук</a></b> · 7 👁 · 3 ч 51 мин\n└ э",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/jcHmf4pRaWY\">Селянин</a></b> · 1076 👁 · 2 ч 52 мин\n└ УсадьбаТВ\n\n<b><a href=\"https://youtu.be/ZBYX_WMdoqE\">Школа Сук</a></b> · 10 👁 · 3 ч 56 мин\n└ э",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
