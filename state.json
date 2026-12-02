@@ -41,42 +41,19 @@
  "board": {
   "msg": 146,
   "streams": {
-   "LpuGX_2ggK8": {
-    "vid": "LpuGX_2ggK8",
-    "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
-    "name": "Гундос",
-    "start": "2026-12-02T10:38:20Z",
-    "peak": 947,
-    "has_viewers": true,
-    "title": "Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ",
-    "thumb": "https://i.ytimg.com/vi/LpuGX_2ggK8/maxresdefault.jpg?v=66",
-    "viewers": 947
-   },
    "ZBYX_WMdoqE": {
     "vid": "ZBYX_WMdoqE",
     "cid": "UCxuWNVixWyudDP0j0SChQnw",
     "name": "Школа Сук",
     "start": "2026-12-02T12:49:05Z",
-    "peak": 13,
+    "peak": 35,
     "has_viewers": true,
     "title": "э",
-    "thumb": "https://i.ytimg.com/vi/ZBYX_WMdoqE/maxresdefault.jpg?v=8",
-    "viewers": 13
+    "thumb": "https://i.ytimg.com/vi/ZBYX_WMdoqE/maxresdefault.jpg?v=c",
+    "viewers": 35
    }
   },
   "ended": [
-   {
-    "vid": "RRVbrzq3Axw",
-    "cid": "UCNGYRZ90q-Go600_RlUsyEg",
-    "name": "Ахиллес",
-    "start": "2026-12-01T00:29:11Z",
-    "peak": 47,
-    "has_viewers": true,
-    "title": "СЛАВА ГЕЙ",
-    "thumb": "https://i.ytimg.com/vi/RRVbrzq3Axw/maxresdefault.jpg?v=6b0e14b0",
-    "viewers": 4,
-    "dur": "4 ч 35 мин"
-   },
    {
     "vid": "tAImt9Tq5Mw",
     "cid": "UCNGYRZ90q-Go600_RlUsyEg",
@@ -244,9 +221,21 @@
     "thumb": "https://i.ytimg.com/vi/Qdlg9B-c-_U/maxresdefault.jpg?v=16",
     "viewers": 303,
     "dur": "1 ч 47 мин"
+   },
+   {
+    "vid": "LpuGX_2ggK8",
+    "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
+    "name": "Гундос",
+    "start": "2026-12-02T10:38:20Z",
+    "peak": 947,
+    "has_viewers": true,
+    "title": "Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ",
+    "thumb": "https://i.ytimg.com/vi/LpuGX_2ggK8/maxresdefault.jpg?v=66",
+    "viewers": 947,
+    "dur": "3 ч 04 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/LpuGX_2ggK8\">Гундос</a></b> · 947 👁 · 2 ч 52 мин\n└ Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ\n\n<b><a href=\"https://youtu.be/ZBYX_WMdoqE\">Школа Сук</a></b> · 13 👁 · 41 мин\n└ э",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/ZBYX_WMdoqE\">Школа Сук</a></b> · 35 👁 · 56 мин\n└ э",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
