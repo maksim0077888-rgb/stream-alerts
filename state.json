@@ -50,18 +50,18 @@
     "has_viewers": true,
     "title": "Прямой эфир 03.12.2026",
     "thumb": "https://i.ytimg.com/vi/KS3zjh3I3N0/maxresdefault.jpg?v=6b11387f",
-    "viewers": 90
+    "viewers": 82
    },
    "2313_mDxNZM": {
     "vid": "2313_mDxNZM",
     "cid": "UCbt5BCs0aUDgNwRaUnKtXwA",
     "name": "ПАПИЧ",
     "start": "2026-12-03T14:01:29Z",
-    "peak": 5894,
+    "peak": 6979,
     "has_viewers": true,
     "title": "Проэкт Калоид!",
-    "thumb": "https://i.ytimg.com/vi/2313_mDxNZM/maxresdefault.jpg?v=3",
-    "viewers": 5894
+    "thumb": "https://i.ytimg.com/vi/2313_mDxNZM/maxresdefault.jpg?v=6",
+    "viewers": 6979
    }
   },
   "ended": [
@@ -246,7 +246,7 @@
     "dur": "1 ч 35 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/2313_mDxNZM\">ПАПИЧ</a></b> · 5894 👁 · 14 мин\n└ Проэкт Калоид!\n\n<b><a href=\"https://youtu.be/KS3zjh3I3N0\">Депутат</a></b> · 90 👁 · 3 ч 14 мин\n└ Прямой эфир 03.12.2026",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/2313_mDxNZM\">ПАПИЧ</a></b> · 6979 👁 · 29 мин\n└ Проэкт Калоид!\n\n<b><a href=\"https://youtu.be/KS3zjh3I3N0\">Депутат</a></b> · 82 👁 · 3 ч 29 мин\n└ Прямой эфир 03.12.2026",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
