@@ -41,17 +41,6 @@
  "board": {
   "msg": 146,
   "streams": {
-   "n1jKECU6yrc": {
-    "vid": "n1jKECU6yrc",
-    "cid": "UCGZvpQlc9dMl30uqbx7scHA",
-    "name": "Рифляй",
-    "start": "2026-12-02T18:31:30Z",
-    "peak": 272,
-    "has_viewers": true,
-    "title": "СТРИМ, НИКИТА ЛИТВИНКОВ И ПОДРУГА ГУФА #2",
-    "thumb": "https://i.ytimg.com/vi/n1jKECU6yrc/maxresdefault.jpg?v=6b1063f1",
-    "viewers": 122
-   },
    "xkmSpxYajCw": {
     "vid": "xkmSpxYajCw",
     "cid": "UCyOxBkR6oD17PzazUVYYm4g",
@@ -60,23 +49,11 @@
     "peak": 1835,
     "has_viewers": true,
     "title": "УсадьбаТВ",
-    "thumb": "https://i.ytimg.com/vi/xkmSpxYajCw/maxresdefault.jpg?v=43",
-    "viewers": 208
+    "thumb": "https://i.ytimg.com/vi/xkmSpxYajCw/maxresdefault.jpg?v=46",
+    "viewers": 183
    }
   },
   "ended": [
-   {
-    "vid": "ESM-wNDE4K0",
-    "cid": "UC3pO5gXAlD9FQdHNbu7gTtQ",
-    "name": "Федук",
-    "start": "2026-12-01T17:43:29Z",
-    "peak": 11,
-    "has_viewers": true,
-    "title": "французское кино 5",
-    "thumb": "https://i.ytimg.com/vi/ESM-wNDE4K0/maxresdefault.jpg?v=6b0f0738",
-    "viewers": 11,
-    "dur": "42 мин"
-   },
    {
     "vid": "7fPH-A-i2fk",
     "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
@@ -244,9 +221,21 @@
     "thumb": "https://i.ytimg.com/vi/XXevTp5iSxA/maxresdefault.jpg?v=12",
     "viewers": 0,
     "dur": "1 ч 43 мин"
+   },
+   {
+    "vid": "n1jKECU6yrc",
+    "cid": "UCGZvpQlc9dMl30uqbx7scHA",
+    "name": "Рифляй",
+    "start": "2026-12-02T18:31:30Z",
+    "peak": 272,
+    "has_viewers": true,
+    "title": "СТРИМ, НИКИТА ЛИТВИНКОВ И ПОДРУГА ГУФА #2",
+    "thumb": "https://i.ytimg.com/vi/n1jKECU6yrc/maxresdefault.jpg?v=6b1063f1",
+    "viewers": 122,
+    "dur": "6 ч 22 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/xkmSpxYajCw\">Селянин</a></b> · 208 👁 · 5 ч 31 мин\n└ УсадьбаТВ\n\n<b><a href=\"https://youtu.be/n1jKECU6yrc\">Рифляй</a></b> · 122 👁 · 6 ч 13 мин\n└ СТРИМ, НИКИТА ЛИТВИНКОВ И ПОДРУГА ГУФА #2",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/xkmSpxYajCw\">Селянин</a></b> · 183 👁 · 5 ч 46 мин\n└ УсадьбаТВ",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
