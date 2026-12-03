@@ -41,31 +41,19 @@
  "board": {
   "msg": 146,
   "streams": {
-   "xkmSpxYajCw": {
-    "vid": "xkmSpxYajCw",
-    "cid": "UCyOxBkR6oD17PzazUVYYm4g",
-    "name": "Селянин",
-    "start": "2026-12-02T19:13:54Z",
-    "peak": 1835,
+   "IHdTFA6MWTg": {
+    "vid": "IHdTFA6MWTg",
+    "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
+    "name": "Гундос",
+    "start": "2026-12-03T08:59:02Z",
+    "peak": 102,
     "has_viewers": true,
-    "title": "УсадьбаТВ",
-    "thumb": "https://i.ytimg.com/vi/xkmSpxYajCw/maxresdefault.jpg?v=a3",
-    "viewers": 1675
+    "title": "Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ",
+    "thumb": "https://i.ytimg.com/vi/IHdTFA6MWTg/sddefault.jpg",
+    "viewers": 102
    }
   },
   "ended": [
-   {
-    "vid": "7fPH-A-i2fk",
-    "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
-    "name": "Герман Ягодка",
-    "start": "2026-12-01T17:33:00Z",
-    "peak": 187,
-    "has_viewers": true,
-    "title": "на час",
-    "thumb": "https://i.ytimg.com/vi/7fPH-A-i2fk/maxresdefault.jpg?v=b",
-    "viewers": 158,
-    "dur": "1 ч 10 мин"
-   },
    {
     "vid": "UnKwQKO2pAQ",
     "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
@@ -233,9 +221,21 @@
     "thumb": "https://i.ytimg.com/vi/n1jKECU6yrc/maxresdefault.jpg?v=6b1063f1",
     "viewers": 122,
     "dur": "6 ч 22 мин"
+   },
+   {
+    "vid": "xkmSpxYajCw",
+    "cid": "UCyOxBkR6oD17PzazUVYYm4g",
+    "name": "Селянин",
+    "start": "2026-12-02T19:13:54Z",
+    "peak": 1835,
+    "has_viewers": true,
+    "title": "УсадьбаТВ",
+    "thumb": "https://i.ytimg.com/vi/xkmSpxYajCw/maxresdefault.jpg?v=a3",
+    "viewers": 1675,
+    "dur": "13 ч 35 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/xkmSpxYajCw\">Селянин</a></b> · 1675 👁 · 13 ч 31 мин\n└ УсадьбаТВ",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/IHdTFA6MWTg\">Гундос</a></b> · 102 👁 · 1 мин\n└ Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
