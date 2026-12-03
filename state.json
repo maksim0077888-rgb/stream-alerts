@@ -41,17 +41,6 @@
  "board": {
   "msg": 146,
   "streams": {
-   "2313_mDxNZM": {
-    "vid": "2313_mDxNZM",
-    "cid": "UCbt5BCs0aUDgNwRaUnKtXwA",
-    "name": "ПАПИЧ",
-    "start": "2026-12-03T14:01:29Z",
-    "peak": 8787,
-    "has_viewers": true,
-    "title": "Проэкт Калоид!",
-    "thumb": "https://i.ytimg.com/vi/2313_mDxNZM/maxresdefault.jpg?v=27",
-    "viewers": 6555
-   },
    "YE8Bs6eLyaY": {
     "vid": "YE8Bs6eLyaY",
     "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
@@ -60,23 +49,11 @@
     "peak": 818,
     "has_viewers": true,
     "title": "Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ",
-    "thumb": "https://i.ytimg.com/vi/YE8Bs6eLyaY/maxresdefault.jpg?v=1a",
-    "viewers": 818
+    "thumb": "https://i.ytimg.com/vi/YE8Bs6eLyaY/maxresdefault.jpg?v=1d",
+    "viewers": 798
    }
   },
   "ended": [
-   {
-    "vid": "ebn5JXk0DjM",
-    "cid": "UCyOxBkR6oD17PzazUVYYm4g",
-    "name": "Селянин",
-    "start": "2026-12-01T19:49:43Z",
-    "peak": 631,
-    "has_viewers": true,
-    "title": "УсадьбаТВ",
-    "thumb": "https://i.ytimg.com/vi/ebn5JXk0DjM/maxresdefault.jpg?v=2",
-    "viewers": 631,
-    "dur": "12 мин"
-   },
    {
     "vid": "pS13u7o3c7Y",
     "cid": "UCyOxBkR6oD17PzazUVYYm4g",
@@ -244,9 +221,21 @@
     "thumb": "https://i.ytimg.com/vi/KS3zjh3I3N0/maxresdefault.jpg?v=6b11387f",
     "viewers": 52,
     "dur": "4 ч 44 мин"
+   },
+   {
+    "vid": "2313_mDxNZM",
+    "cid": "UCbt5BCs0aUDgNwRaUnKtXwA",
+    "name": "ПАПИЧ",
+    "start": "2026-12-03T14:01:29Z",
+    "peak": 8787,
+    "has_viewers": true,
+    "title": "Проэкт Калоид!",
+    "thumb": "https://i.ytimg.com/vi/2313_mDxNZM/maxresdefault.jpg?v=27",
+    "viewers": 6555,
+    "dur": "3 ч 22 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/2313_mDxNZM\">ПАПИЧ</a></b> · 6555 👁 · 3 ч 14 мин\n└ Проэкт Калоид!\n\n<b><a href=\"https://youtu.be/YE8Bs6eLyaY\">Гундос</a></b> · 818 👁 · 2 ч 10 мин\n└ Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/YE8Bs6eLyaY\">Гундос</a></b> · 798 👁 · 2 ч 25 мин\n└ Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
