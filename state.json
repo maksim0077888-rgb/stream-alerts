@@ -41,17 +41,6 @@
  "board": {
   "msg": 146,
   "streams": {
-   "KS3zjh3I3N0": {
-    "vid": "KS3zjh3I3N0",
-    "cid": "UCCcEQ8Wwy8XliMS-vyXEyzw",
-    "name": "Депутат",
-    "start": "2026-12-03T11:00:44Z",
-    "peak": 132,
-    "has_viewers": true,
-    "title": "Прямой эфир 03.12.2026",
-    "thumb": "https://i.ytimg.com/vi/KS3zjh3I3N0/maxresdefault.jpg?v=6b11387f",
-    "viewers": 52
-   },
    "2313_mDxNZM": {
     "vid": "2313_mDxNZM",
     "cid": "UCbt5BCs0aUDgNwRaUnKtXwA",
@@ -60,34 +49,22 @@
     "peak": 8787,
     "has_viewers": true,
     "title": "Проэкт Калоид!",
-    "thumb": "https://i.ytimg.com/vi/2313_mDxNZM/maxresdefault.jpg?v=12",
-    "viewers": 8428
+    "thumb": "https://i.ytimg.com/vi/2313_mDxNZM/maxresdefault.jpg?v=15",
+    "viewers": 8276
    },
    "YE8Bs6eLyaY": {
     "vid": "YE8Bs6eLyaY",
     "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
     "name": "Гундос",
     "start": "2026-12-03T15:05:19Z",
-    "peak": 524,
+    "peak": 642,
     "has_viewers": true,
     "title": "Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ",
-    "thumb": "https://i.ytimg.com/vi/YE8Bs6eLyaY/maxresdefault.jpg?v=5",
-    "viewers": 524
+    "thumb": "https://i.ytimg.com/vi/YE8Bs6eLyaY/maxresdefault.jpg?v=8",
+    "viewers": 642
    }
   },
   "ended": [
-   {
-    "vid": "xJIP1mM-VVs",
-    "cid": "UCGZvpQlc9dMl30uqbx7scHA",
-    "name": "Рифляй",
-    "start": "2026-12-01T15:57:00Z",
-    "peak": 2701,
-    "has_viewers": true,
-    "title": "СТРИМ У ПОДРУГИ ГУФА #2",
-    "thumb": "https://i.ytimg.com/vi/xJIP1mM-VVs/maxresdefault.jpg?v=6b0eee43",
-    "viewers": 189,
-    "dur": "4 ч 10 мин"
-   },
    {
     "vid": "ebn5JXk0DjM",
     "cid": "UCyOxBkR6oD17PzazUVYYm4g",
@@ -255,9 +232,21 @@
     "thumb": "https://i.ytimg.com/vi/IHdTFA6MWTg/maxresdefault.jpg?v=12",
     "viewers": 1494,
     "dur": "1 ч 35 мин"
+   },
+   {
+    "vid": "KS3zjh3I3N0",
+    "cid": "UCCcEQ8Wwy8XliMS-vyXEyzw",
+    "name": "Депутат",
+    "start": "2026-12-03T11:00:44Z",
+    "peak": 132,
+    "has_viewers": true,
+    "title": "Прямой эфир 03.12.2026",
+    "thumb": "https://i.ytimg.com/vi/KS3zjh3I3N0/maxresdefault.jpg?v=6b11387f",
+    "viewers": 52,
+    "dur": "4 ч 44 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 3</b>\n\n<b><a href=\"https://youtu.be/2313_mDxNZM\">ПАПИЧ</a></b> · 8428 👁 · 1 ч 29 мин\n└ Проэкт Калоид!\n\n<b><a href=\"https://youtu.be/YE8Bs6eLyaY\">Гундос</a></b> · 524 👁 · 25 мин\n└ Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ\n\n<b><a href=\"https://youtu.be/KS3zjh3I3N0\">Депутат</a></b> · 52 👁 · 4 ч 29 мин\n└ Прямой эфир 03.12.2026",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/2313_mDxNZM\">ПАПИЧ</a></b> · 8276 👁 · 1 ч 43 мин\n└ Проэкт Калоид!\n\n<b><a href=\"https://youtu.be/YE8Bs6eLyaY\">Гундос</a></b> · 642 👁 · 40 мин\n└ Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
