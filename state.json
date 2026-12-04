@@ -40,32 +40,8 @@
  "day": "2026-12-04",
  "board": {
   "msg": 146,
-  "streams": {
-   "HJt2kZHkWZA": {
-    "vid": "HJt2kZHkWZA",
-    "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
-    "name": "Гундос",
-    "start": "2026-12-04T00:48:13Z",
-    "peak": 55,
-    "has_viewers": true,
-    "title": "Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ",
-    "thumb": "https://i.ytimg.com/vi/HJt2kZHkWZA/maxresdefault.jpg?v=2",
-    "viewers": 55
-   }
-  },
+  "streams": {},
   "ended": [
-   {
-    "vid": "LpuGX_2ggK8",
-    "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
-    "name": "Гундос",
-    "start": "2026-12-02T10:38:20Z",
-    "peak": 947,
-    "has_viewers": true,
-    "title": "Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ",
-    "thumb": "https://i.ytimg.com/vi/LpuGX_2ggK8/maxresdefault.jpg?v=66",
-    "viewers": 947,
-    "dur": "3 ч 04 мин"
-   },
    {
     "vid": "SDXPHRkKPgA",
     "cid": "UC3pO5gXAlD9FQdHNbu7gTtQ",
@@ -233,9 +209,21 @@
     "thumb": "https://i.ytimg.com/vi/0UrhaBRcXc0/maxresdefault.jpg?v=1",
     "viewers": 3,
     "dur": "12 мин"
+   },
+   {
+    "vid": "HJt2kZHkWZA",
+    "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
+    "name": "Гундос",
+    "start": "2026-12-04T00:48:13Z",
+    "peak": 55,
+    "has_viewers": true,
+    "title": "Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ",
+    "thumb": "https://i.ytimg.com/vi/HJt2kZHkWZA/maxresdefault.jpg?v=2",
+    "viewers": 55,
+    "dur": "20 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/HJt2kZHkWZA\">Гундос</a></b> · 55 👁 · 13 мин\n└ Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ",
+  "text": "⚫️ <b>Сейчас никого нет в эфире</b>",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
