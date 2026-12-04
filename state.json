@@ -50,7 +50,18 @@
     "has_viewers": true,
     "title": "Прямой эфир 04.12.2026",
     "thumb": "https://i.ytimg.com/vi/xSX1LgcpnKU/maxresdefault.jpg?v=6b12b4ba",
-    "viewers": 67
+    "viewers": 48
+   },
+   "k38isuZXXLQ": {
+    "vid": "k38isuZXXLQ",
+    "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
+    "name": "Гундос",
+    "start": "2026-12-04T16:02:16Z",
+    "peak": 369,
+    "has_viewers": true,
+    "title": "Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ",
+    "thumb": "https://i.ytimg.com/vi/k38isuZXXLQ/maxresdefault.jpg?v=2",
+    "viewers": 369
    }
   },
   "ended": [
@@ -235,7 +246,7 @@
     "dur": "17 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/xSX1LgcpnKU\">Депутат</a></b> · 67 👁 · 2 ч 26 мин\n└ Прямой эфир 04.12.2026",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/k38isuZXXLQ\">Гундос</a></b> · 369 👁 · 13 мин\n└ Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ\n\n<b><a href=\"https://youtu.be/xSX1LgcpnKU\">Депутат</a></b> · 48 👁 · 2 ч 41 мин\n└ Прямой эфир 04.12.2026",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
