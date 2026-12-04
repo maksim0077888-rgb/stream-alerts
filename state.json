@@ -37,7 +37,7 @@
   "https://www.youtube.com/channel/UCSVKrRZ6viFK3C9diKAkw6g": "UCSVKrRZ6viFK3C9diKAkw6g",
   "https://www.youtube.com/watch?v=hn69kR7KNv8": "UCZF2JeZLsEv0cOASy2bC51g"
  },
- "day": "2026-12-03",
+ "day": "2026-12-04",
  "board": {
   "msg": 146,
   "streams": {
@@ -49,34 +49,11 @@
     "peak": 963,
     "has_viewers": true,
     "title": "Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ",
-    "thumb": "https://i.ytimg.com/vi/6BBbLE8qfZ8/maxresdefault.jpg?v=38",
-    "viewers": 586
-   },
-   "maZTEkcLQz0": {
-    "vid": "maZTEkcLQz0",
-    "cid": "UCNGYRZ90q-Go600_RlUsyEg",
-    "name": "Ахиллес",
-    "start": "2026-12-03T22:09:08Z",
-    "peak": 10,
-    "has_viewers": true,
-    "title": "flaco в прямом эфире!",
-    "thumb": "https://i.ytimg.com/vi/maZTEkcLQz0/maxresdefault.jpg?v=6b11e86d",
-    "viewers": 0
+    "thumb": "https://i.ytimg.com/vi/6BBbLE8qfZ8/maxresdefault.jpg?v=3b",
+    "viewers": 551
    }
   },
   "ended": [
-   {
-    "vid": "-RokSMKAg48",
-    "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
-    "name": "Герман Ягодка",
-    "start": "2026-12-01T21:30:01Z",
-    "peak": 52,
-    "has_viewers": true,
-    "title": "с Миледи",
-    "thumb": "https://i.ytimg.com/vi/-RokSMKAg48/maxresdefault.jpg?v=3",
-    "viewers": 52,
-    "dur": "30 мин"
-   },
    {
     "vid": "HK4EhXhNhDI",
     "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
@@ -244,9 +221,21 @@
     "thumb": "https://i.ytimg.com/vi/YE8Bs6eLyaY/maxresdefault.jpg?v=26",
     "viewers": 738,
     "dur": "3 ч 20 мин"
+   },
+   {
+    "vid": "maZTEkcLQz0",
+    "cid": "UCNGYRZ90q-Go600_RlUsyEg",
+    "name": "Ахиллес",
+    "start": "2026-12-03T22:09:08Z",
+    "peak": 10,
+    "has_viewers": true,
+    "title": "flaco в прямом эфире!",
+    "thumb": "https://i.ytimg.com/vi/maZTEkcLQz0/maxresdefault.jpg?v=6b11e86d",
+    "viewers": 0,
+    "dur": "1 ч 02 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/6BBbLE8qfZ8\">Гундос</a></b> · 586 👁 · 4 ч 43 мин\n└ Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ\n\n<b><a href=\"https://youtu.be/maZTEkcLQz0\">Ахиллес</a></b> · 0 👁 · 1 ч 36 мин\n└ flaco в прямом эфире!",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/6BBbLE8qfZ8\">Гундос</a></b> · 551 👁 · 4 ч 59 мин\n└ Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
