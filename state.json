@@ -57,11 +57,22 @@
     "cid": "UCGZvpQlc9dMl30uqbx7scHA",
     "name": "Рифляй",
     "start": "2026-12-04T22:00:38Z",
-    "peak": 183,
+    "peak": 192,
     "has_viewers": true,
     "title": "не понятно где",
     "thumb": "https://i.ytimg.com/vi/ZFWnmzkXApc/maxresdefault.jpg?v=6b1337fc",
-    "viewers": 183
+    "viewers": 192
+   },
+   "OdYtSBi1Xds": {
+    "vid": "OdYtSBi1Xds",
+    "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
+    "name": "Гундос",
+    "start": "2026-12-04T22:44:46Z",
+    "peak": 32,
+    "has_viewers": true,
+    "title": "Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ",
+    "thumb": "https://i.ytimg.com/vi/OdYtSBi1Xds/sddefault.jpg",
+    "viewers": 32
    }
   },
   "ended": [
@@ -246,7 +257,7 @@
     "dur": "6 ч 30 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/ZFWnmzkXApc\">Рифляй</a></b> · 183 👁 · 29 мин\n└ не понятно где\n\n<b><a href=\"https://youtu.be/k38isuZXXLQ\">Гундос</a></b> · 2 👁 · 6 ч 28 мин\n└ Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 3</b>\n\n<b><a href=\"https://youtu.be/ZFWnmzkXApc\">Рифляй</a></b> · 192 👁 · 44 мин\n└ не понятно где\n\n<b><a href=\"https://youtu.be/OdYtSBi1Xds\">Гундос</a></b> · 32 👁 · 0 мин\n└ Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ\n\n<b><a href=\"https://youtu.be/k38isuZXXLQ\">Гундос</a></b> · 2 👁 · 6 ч 43 мин\n└ Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
