@@ -41,65 +41,19 @@
  "board": {
   "msg": 146,
   "streams": {
-   "k38isuZXXLQ": {
-    "vid": "k38isuZXXLQ",
-    "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
-    "name": "Гундос",
-    "start": "2026-12-04T16:02:16Z",
-    "peak": 451,
-    "has_viewers": true,
-    "title": "Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ",
-    "thumb": "https://i.ytimg.com/vi/k38isuZXXLQ/maxresdefault.jpg?v=6",
-    "viewers": 2
-   },
    "ZFWnmzkXApc": {
     "vid": "ZFWnmzkXApc",
     "cid": "UCGZvpQlc9dMl30uqbx7scHA",
     "name": "Рифляй",
     "start": "2026-12-04T22:00:38Z",
-    "peak": 192,
+    "peak": 195,
     "has_viewers": true,
     "title": "не понятно где",
     "thumb": "https://i.ytimg.com/vi/ZFWnmzkXApc/maxresdefault.jpg?v=6b1337fc",
-    "viewers": 192
-   },
-   "OdYtSBi1Xds": {
-    "vid": "OdYtSBi1Xds",
-    "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
-    "name": "Гундос",
-    "start": "2026-12-04T22:44:46Z",
-    "peak": 32,
-    "has_viewers": true,
-    "title": "Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ",
-    "thumb": "https://i.ytimg.com/vi/OdYtSBi1Xds/sddefault.jpg",
-    "viewers": 32
+    "viewers": 195
    }
   },
   "ended": [
-   {
-    "vid": "jcHmf4pRaWY",
-    "cid": "UCyOxBkR6oD17PzazUVYYm4g",
-    "name": "Селянин",
-    "start": "2026-12-02T13:53:26Z",
-    "peak": 1874,
-    "has_viewers": true,
-    "title": "УсадьбаТВ",
-    "thumb": "https://i.ytimg.com/vi/jcHmf4pRaWY/maxresdefault.jpg?v=40",
-    "viewers": 1863,
-    "dur": "5 ч 08 мин"
-   },
-   {
-    "vid": "r6jBHxqfZr0",
-    "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
-    "name": "Герман Ягодка",
-    "start": "2026-12-02T18:55:13Z",
-    "peak": 205,
-    "has_viewers": true,
-    "title": "Скучный стрим",
-    "thumb": "https://i.ytimg.com/vi/r6jBHxqfZr0/maxresdefault.jpg?v=d",
-    "viewers": 120,
-    "dur": "1 ч 07 мин"
-   },
    {
     "vid": "XXevTp5iSxA",
     "cid": "UCxuWNVixWyudDP0j0SChQnw",
@@ -255,9 +209,33 @@
     "thumb": "https://i.ytimg.com/vi/xSX1LgcpnKU/maxresdefault.jpg?v=6b12b4ba",
     "viewers": 27,
     "dur": "6 ч 30 мин"
+   },
+   {
+    "vid": "k38isuZXXLQ",
+    "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
+    "name": "Гундос",
+    "start": "2026-12-04T16:02:16Z",
+    "peak": 451,
+    "has_viewers": true,
+    "title": "Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ",
+    "thumb": "https://i.ytimg.com/vi/k38isuZXXLQ/maxresdefault.jpg?v=6",
+    "viewers": 2,
+    "dur": "30 мин"
+   },
+   {
+    "vid": "OdYtSBi1Xds",
+    "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
+    "name": "Гундос",
+    "start": "2026-12-04T22:44:46Z",
+    "peak": 32,
+    "has_viewers": true,
+    "title": "Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ",
+    "thumb": "https://i.ytimg.com/vi/OdYtSBi1Xds/sddefault.jpg",
+    "viewers": 32,
+    "dur": "1 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 3</b>\n\n<b><a href=\"https://youtu.be/ZFWnmzkXApc\">Рифляй</a></b> · 192 👁 · 44 мин\n└ не понятно где\n\n<b><a href=\"https://youtu.be/OdYtSBi1Xds\">Гундос</a></b> · 32 👁 · 0 мин\n└ Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ\n\n<b><a href=\"https://youtu.be/k38isuZXXLQ\">Гундос</a></b> · 2 👁 · 6 ч 43 мин\n└ Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/ZFWnmzkXApc\">Рифляй</a></b> · 195 👁 · 1 ч 00 мин\n└ не понятно где",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
