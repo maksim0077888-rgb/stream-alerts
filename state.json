@@ -41,17 +41,6 @@
  "board": {
   "msg": 146,
   "streams": {
-   "uxtbrDkDucQ": {
-    "vid": "uxtbrDkDucQ",
-    "cid": "UCNGYRZ90q-Go600_RlUsyEg",
-    "name": "Ахиллес",
-    "start": "2026-12-05T13:38:56Z",
-    "peak": 82,
-    "has_viewers": true,
-    "title": "СЛАВА ГЕЙ",
-    "thumb": "https://i.ytimg.com/vi/uxtbrDkDucQ/maxresdefault.jpg?v=3a",
-    "viewers": 55
-   },
    "videgcCJfIE": {
     "vid": "videgcCJfIE",
     "cid": "UCGZvpQlc9dMl30uqbx7scHA",
@@ -61,22 +50,10 @@
     "has_viewers": true,
     "title": "прекрасный вечер с миледи",
     "thumb": "https://i.ytimg.com/vi/videgcCJfIE/maxresdefault.jpg?v=6b14196f",
-    "viewers": 158
+    "viewers": 150
    }
   },
   "ended": [
-   {
-    "vid": "IHdTFA6MWTg",
-    "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
-    "name": "Гундос",
-    "start": "2026-12-03T08:59:02Z",
-    "peak": 9899,
-    "has_viewers": true,
-    "title": "Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ",
-    "thumb": "https://i.ytimg.com/vi/IHdTFA6MWTg/maxresdefault.jpg?v=12",
-    "viewers": 1494,
-    "dur": "1 ч 35 мин"
-   },
    {
     "vid": "KS3zjh3I3N0",
     "cid": "UCCcEQ8Wwy8XliMS-vyXEyzw",
@@ -244,9 +221,21 @@
     "thumb": "https://i.ytimg.com/vi/QGDTqJxmACo/maxresdefault.jpg?v=3d",
     "viewers": 6929,
     "dur": "2 ч 47 мин"
+   },
+   {
+    "vid": "uxtbrDkDucQ",
+    "cid": "UCNGYRZ90q-Go600_RlUsyEg",
+    "name": "Ахиллес",
+    "start": "2026-12-05T13:38:56Z",
+    "peak": 82,
+    "has_viewers": true,
+    "title": "СЛАВА ГЕЙ",
+    "thumb": "https://i.ytimg.com/vi/uxtbrDkDucQ/maxresdefault.jpg?v=3a",
+    "viewers": 55,
+    "dur": "5 ч 05 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/videgcCJfIE\">Рифляй</a></b> · 158 👁 · 4 ч 28 мин\n└ прекрасный вечер с миледи\n\n<b><a href=\"https://youtu.be/uxtbrDkDucQ\">Ахиллес</a></b> · 55 👁 · 4 ч 51 мин\n└ СЛАВА ГЕЙ",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/videgcCJfIE\">Рифляй</a></b> · 150 👁 · 4 ч 42 мин\n└ прекрасный вечер с миледи",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
