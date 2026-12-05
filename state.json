@@ -37,7 +37,7 @@
   "https://www.youtube.com/channel/UCSVKrRZ6viFK3C9diKAkw6g": "UCSVKrRZ6viFK3C9diKAkw6g",
   "https://www.youtube.com/watch?v=hn69kR7KNv8": "UCZF2JeZLsEv0cOASy2bC51g"
  },
- "day": "2026-12-04",
+ "day": "2026-12-05",
  "board": {
   "msg": 146,
   "streams": {
@@ -50,7 +50,7 @@
     "has_viewers": true,
     "title": "не понятно где",
     "thumb": "https://i.ytimg.com/vi/ZFWnmzkXApc/maxresdefault.jpg?v=6b1337fc",
-    "viewers": 197
+    "viewers": 198
    }
   },
   "ended": [
@@ -235,7 +235,7 @@
     "dur": "1 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/ZFWnmzkXApc\">Рифляй</a></b> · 197 👁 · 1 ч 44 мин\n└ не понятно где",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/ZFWnmzkXApc\">Рифляй</a></b> · 198 👁 · 2 ч 00 мин\n└ не понятно где",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
