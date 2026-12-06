@@ -41,17 +41,6 @@
  "board": {
   "msg": 146,
   "streams": {
-   "Fa676D-09hs": {
-    "vid": "Fa676D-09hs",
-    "cid": "UCNGYRZ90q-Go600_RlUsyEg",
-    "name": "Ахиллес",
-    "start": "2026-12-05T18:47:57Z",
-    "peak": 89,
-    "has_viewers": true,
-    "title": "СЛАВА ГЕЙ",
-    "thumb": "https://i.ytimg.com/vi/Fa676D-09hs/maxresdefault.jpg?v=8c",
-    "viewers": 0
-   },
    "47wda8Vgxy0": {
     "vid": "47wda8Vgxy0",
     "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
@@ -60,23 +49,22 @@
     "peak": 154,
     "has_viewers": true,
     "title": "Скучный стрим... пока усадьба спит",
-    "thumb": "https://i.ytimg.com/vi/47wda8Vgxy0/maxresdefault.jpg?v=a",
-    "viewers": 138
+    "thumb": "https://i.ytimg.com/vi/47wda8Vgxy0/maxresdefault.jpg?v=d",
+    "viewers": 131
+   },
+   "W2KBTfVw83E": {
+    "vid": "W2KBTfVw83E",
+    "cid": "UCNGYRZ90q-Go600_RlUsyEg",
+    "name": "Ахиллес",
+    "start": "2026-12-06T08:07:34Z",
+    "peak": 21,
+    "has_viewers": true,
+    "title": "Я КОСТЯ И Я ГЕЙ",
+    "thumb": "https://i.ytimg.com/vi/W2KBTfVw83E/maxresdefault.jpg?v=1",
+    "viewers": 21
    }
   },
   "ended": [
-   {
-    "vid": "2313_mDxNZM",
-    "cid": "UCbt5BCs0aUDgNwRaUnKtXwA",
-    "name": "ПАПИЧ",
-    "start": "2026-12-03T14:01:29Z",
-    "peak": 8787,
-    "has_viewers": true,
-    "title": "Проэкт Калоид!",
-    "thumb": "https://i.ytimg.com/vi/2313_mDxNZM/maxresdefault.jpg?v=27",
-    "viewers": 6555,
-    "dur": "3 ч 22 мин"
-   },
    {
     "vid": "YE8Bs6eLyaY",
     "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
@@ -244,9 +232,21 @@
     "thumb": "https://i.ytimg.com/vi/videgcCJfIE/maxresdefault.jpg?v=6b14196f",
     "viewers": 97,
     "dur": "12 ч 49 мин"
+   },
+   {
+    "vid": "Fa676D-09hs",
+    "cid": "UCNGYRZ90q-Go600_RlUsyEg",
+    "name": "Ахиллес",
+    "start": "2026-12-05T18:47:57Z",
+    "peak": 89,
+    "has_viewers": true,
+    "title": "СЛАВА ГЕЙ",
+    "thumb": "https://i.ytimg.com/vi/Fa676D-09hs/maxresdefault.jpg?v=8c",
+    "viewers": 0,
+    "dur": "13 ч 27 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/47wda8Vgxy0\">Герман Ягодка</a></b> · 138 👁 · 49 мин\n└ Скучный стрим... пока усадьба спит\n\n<b><a href=\"https://youtu.be/Fa676D-09hs\">Ахиллес</a></b> · 0 👁 · 13 ч 12 мин\n└ СЛАВА ГЕЙ",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/47wda8Vgxy0\">Герман Ягодка</a></b> · 131 👁 · 1 ч 04 мин\n└ Скучный стрим... пока усадьба спит\n\n<b><a href=\"https://youtu.be/W2KBTfVw83E\">Ахиллес</a></b> · 21 👁 · 7 мин\n└ Я КОСТЯ И Я ГЕЙ",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
