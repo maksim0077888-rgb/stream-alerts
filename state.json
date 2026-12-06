@@ -49,8 +49,8 @@
     "peak": 17,
     "has_viewers": true,
     "title": "э",
-    "thumb": "https://i.ytimg.com/vi/nhZpG0Zxl3s/maxresdefault.jpg?v=13",
-    "viewers": 8
+    "thumb": "https://i.ytimg.com/vi/nhZpG0Zxl3s/maxresdefault.jpg?v=16",
+    "viewers": 16
    },
    "u_BU3rWQLOE": {
     "vid": "u_BU3rWQLOE",
@@ -60,34 +60,11 @@
     "peak": 203,
     "has_viewers": true,
     "title": "e*bal",
-    "thumb": "https://i.ytimg.com/vi/u_BU3rWQLOE/maxresdefault.jpg?v=11",
-    "viewers": 97
-   },
-   "VKsy5DVuoKE": {
-    "vid": "VKsy5DVuoKE",
-    "cid": "UCNGYRZ90q-Go600_RlUsyEg",
-    "name": "Ахиллес",
-    "start": "2026-12-06T13:00:32Z",
-    "peak": 0,
-    "has_viewers": false,
-    "title": "Прямая трансляция flaco",
-    "thumb": "https://i.ytimg.com/vi/VKsy5DVuoKE/maxresdefault.jpg",
-    "viewers": 0
+    "thumb": "https://i.ytimg.com/vi/u_BU3rWQLOE/maxresdefault.jpg?v=14",
+    "viewers": 92
    }
   },
   "ended": [
-   {
-    "vid": "xSX1LgcpnKU",
-    "cid": "UCCcEQ8Wwy8XliMS-vyXEyzw",
-    "name": "Депутат",
-    "start": "2026-12-04T13:33:48Z",
-    "peak": 82,
-    "has_viewers": true,
-    "title": "Прямой эфир 04.12.2026",
-    "thumb": "https://i.ytimg.com/vi/xSX1LgcpnKU/maxresdefault.jpg?v=6b12b4ba",
-    "viewers": 27,
-    "dur": "6 ч 30 мин"
-   },
    {
     "vid": "k38isuZXXLQ",
     "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
@@ -255,9 +232,21 @@
     "thumb": "https://i.ytimg.com/vi/YiBLNO-A9aE/maxresdefault.jpg?v=6b1551f8",
     "viewers": 50,
     "dur": "2 ч 24 мин"
+   },
+   {
+    "vid": "VKsy5DVuoKE",
+    "cid": "UCNGYRZ90q-Go600_RlUsyEg",
+    "name": "Ахиллес",
+    "start": "2026-12-06T13:00:32Z",
+    "peak": 0,
+    "has_viewers": false,
+    "title": "Прямая трансляция flaco",
+    "thumb": "https://i.ytimg.com/vi/VKsy5DVuoKE/maxresdefault.jpg",
+    "viewers": 0,
+    "dur": "0 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 3</b>\n\n<b><a href=\"https://youtu.be/u_BU3rWQLOE\">Демон</a></b> · 97 👁 · 1 ч 26 мин\n└ e*bal\n\n<b><a href=\"https://youtu.be/nhZpG0Zxl3s\">Школа Сук</a></b> · 8 👁 · 1 ч 36 мин\n└ э\n\n<b><a href=\"https://youtu.be/VKsy5DVuoKE\">Ахиллес</a></b> · 0 мин\n└ Прямая трансляция flaco",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/u_BU3rWQLOE\">Демон</a></b> · 92 👁 · 1 ч 41 мин\n└ e*bal\n\n<b><a href=\"https://youtu.be/nhZpG0Zxl3s\">Школа Сук</a></b> · 16 👁 · 1 ч 50 мин\n└ э",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
