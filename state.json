@@ -49,19 +49,19 @@
     "peak": 19,
     "has_viewers": true,
     "title": "э",
-    "thumb": "https://i.ytimg.com/vi/nhZpG0Zxl3s/maxresdefault.jpg?v=81",
-    "viewers": 3
+    "thumb": "https://i.ytimg.com/vi/nhZpG0Zxl3s/maxresdefault.jpg?v=84",
+    "viewers": 2
    },
    "LN6ubsWZLFo": {
     "vid": "LN6ubsWZLFo",
     "cid": "UCDxns5jCJ09P4zCe_Kpyblg",
     "name": "Демон",
     "start": "2026-12-06T17:09:56Z",
-    "peak": 232,
+    "peak": 253,
     "has_viewers": true,
     "title": "Lil Post решил что",
-    "thumb": "https://i.ytimg.com/vi/LN6ubsWZLFo/maxresdefault.jpg?v=3d",
-    "viewers": 232
+    "thumb": "https://i.ytimg.com/vi/LN6ubsWZLFo/maxresdefault.jpg?v=40",
+    "viewers": 253
    },
    "-uhK1crHnsA": {
     "vid": "-uhK1crHnsA",
@@ -72,18 +72,18 @@
     "has_viewers": true,
     "title": "прекрасный вечер с миледи",
     "thumb": "https://i.ytimg.com/vi/-uhK1crHnsA/sddefault.jpg?v=6b15b3e7",
-    "viewers": 7
+    "viewers": 10
    },
    "b_IueO_3ahA": {
     "vid": "b_IueO_3ahA",
     "cid": "UCNGYRZ90q-Go600_RlUsyEg",
     "name": "Ахиллес",
     "start": "2026-12-06T22:15:09Z",
-    "peak": 0,
-    "has_viewers": false,
+    "peak": 16,
+    "has_viewers": true,
     "title": "да хз",
-    "thumb": "https://i.ytimg.com/vi/b_IueO_3ahA/maxresdefault.jpg",
-    "viewers": 0
+    "thumb": "https://i.ytimg.com/vi/b_IueO_3ahA/maxresdefault.jpg?v=3",
+    "viewers": 16
    }
   },
   "ended": [
@@ -268,7 +268,7 @@
     "dur": "34 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 4</b>\n\n<b><a href=\"https://youtu.be/LN6ubsWZLFo\">Демон</a></b> · 232 👁 · 5 ч 05 мин\n└ Lil Post решил что\n\n<b><a href=\"https://youtu.be/-uhK1crHnsA\">Рифляй</a></b> · 7 👁 · 3 ч 01 мин\n└ прекрасный вечер с миледи\n\n<b><a href=\"https://youtu.be/nhZpG0Zxl3s\">Школа Сук</a></b> · 3 👁 · 10 ч 50 мин\n└ э\n\n<b><a href=\"https://youtu.be/b_IueO_3ahA\">Ахиллес</a></b> · 0 мин\n└ да хз",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 4</b>\n\n<b><a href=\"https://youtu.be/LN6ubsWZLFo\">Демон</a></b> · 253 👁 · 5 ч 20 мин\n└ Lil Post решил что\n\n<b><a href=\"https://youtu.be/b_IueO_3ahA\">Ахиллес</a></b> · 16 👁 · 15 мин\n└ да хз\n\n<b><a href=\"https://youtu.be/-uhK1crHnsA\">Рифляй</a></b> · 10 👁 · 3 ч 16 мин\n└ прекрасный вечер с миледи\n\n<b><a href=\"https://youtu.be/nhZpG0Zxl3s\">Школа Сук</a></b> · 2 👁 · 11 ч 06 мин\n└ э",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
