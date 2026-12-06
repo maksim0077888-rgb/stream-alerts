@@ -49,19 +49,30 @@
     "peak": 247,
     "has_viewers": true,
     "title": "rgmkjekrlgjnwrlh",
-    "thumb": "https://i.ytimg.com/vi/RJlZJUulrds/maxresdefault.jpg?v=14",
-    "viewers": 183
+    "thumb": "https://i.ytimg.com/vi/RJlZJUulrds/maxresdefault.jpg?v=17",
+    "viewers": 189
    },
    "6aaQ8pibXSY": {
     "vid": "6aaQ8pibXSY",
     "cid": "UCGZvpQlc9dMl30uqbx7scHA",
     "name": "Рифляй",
     "start": "2026-12-06T10:06:46Z",
-    "peak": 84,
+    "peak": 124,
     "has_viewers": true,
     "title": "прекрасный вечер с миледи",
-    "thumb": "https://i.ytimg.com/vi/6aaQ8pibXSY/maxresdefault.jpg?v=4",
-    "viewers": 84
+    "thumb": "https://i.ytimg.com/vi/6aaQ8pibXSY/maxresdefault.jpg?v=7",
+    "viewers": 124
+   },
+   "YiBLNO-A9aE": {
+    "vid": "YiBLNO-A9aE",
+    "cid": "UCNGYRZ90q-Go600_RlUsyEg",
+    "name": "Ахиллес",
+    "start": "2026-12-06T10:35:48Z",
+    "peak": 19,
+    "has_viewers": true,
+    "title": "Я КОСТЯ И Я ГЕЙ",
+    "thumb": "https://i.ytimg.com/vi/YiBLNO-A9aE/maxresdefault.jpg?v=2",
+    "viewers": 19
    }
   },
   "ended": [
@@ -246,7 +257,7 @@
     "dur": "2 ч 16 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/RJlZJUulrds\">Демон</a></b> · 183 👁 · 1 ч 37 мин\n└ rgmkjekrlgjnwrlh\n\n<b><a href=\"https://youtu.be/6aaQ8pibXSY\">Рифляй</a></b> · 84 👁 · 23 мин\n└ прекрасный вечер с миледи",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 3</b>\n\n<b><a href=\"https://youtu.be/RJlZJUulrds\">Демон</a></b> · 189 👁 · 1 ч 52 мин\n└ rgmkjekrlgjnwrlh\n\n<b><a href=\"https://youtu.be/6aaQ8pibXSY\">Рифляй</a></b> · 124 👁 · 38 мин\n└ прекрасный вечер с миледи\n\n<b><a href=\"https://youtu.be/YiBLNO-A9aE\">Ахиллес</a></b> · 19 👁 · 9 мин\n└ Я КОСТЯ И Я ГЕЙ",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
