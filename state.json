@@ -41,17 +41,6 @@
  "board": {
   "msg": 146,
   "streams": {
-   "nhZpG0Zxl3s": {
-    "vid": "nhZpG0Zxl3s",
-    "cid": "UCxuWNVixWyudDP0j0SChQnw",
-    "name": "Школа Сук",
-    "start": "2026-12-06T11:24:29Z",
-    "peak": 19,
-    "has_viewers": true,
-    "title": "э",
-    "thumb": "https://i.ytimg.com/vi/nhZpG0Zxl3s/maxresdefault.jpg?v=87",
-    "viewers": 3
-   },
    "LN6ubsWZLFo": {
     "vid": "LN6ubsWZLFo",
     "cid": "UCDxns5jCJ09P4zCe_Kpyblg",
@@ -60,8 +49,8 @@
     "peak": 253,
     "has_viewers": true,
     "title": "Lil Post решил что",
-    "thumb": "https://i.ytimg.com/vi/LN6ubsWZLFo/maxresdefault.jpg?v=43",
-    "viewers": 226
+    "thumb": "https://i.ytimg.com/vi/LN6ubsWZLFo/maxresdefault.jpg?v=46",
+    "viewers": 224
    },
    "-uhK1crHnsA": {
     "vid": "-uhK1crHnsA",
@@ -72,7 +61,7 @@
     "has_viewers": true,
     "title": "прекрасный вечер с миледи",
     "thumb": "https://i.ytimg.com/vi/-uhK1crHnsA/sddefault.jpg?v=6b15b3e7",
-    "viewers": 10
+    "viewers": 13
    },
    "b_IueO_3ahA": {
     "vid": "b_IueO_3ahA",
@@ -82,23 +71,11 @@
     "peak": 25,
     "has_viewers": true,
     "title": "да хз",
-    "thumb": "https://i.ytimg.com/vi/b_IueO_3ahA/maxresdefault.jpg?v=5",
+    "thumb": "https://i.ytimg.com/vi/b_IueO_3ahA/maxresdefault.jpg?v=8",
     "viewers": 25
    }
   },
   "ended": [
-   {
-    "vid": "uxtbrDkDucQ",
-    "cid": "UCNGYRZ90q-Go600_RlUsyEg",
-    "name": "Ахиллес",
-    "start": "2026-12-05T13:38:56Z",
-    "peak": 82,
-    "has_viewers": true,
-    "title": "СЛАВА ГЕЙ",
-    "thumb": "https://i.ytimg.com/vi/uxtbrDkDucQ/maxresdefault.jpg?v=3a",
-    "viewers": 55,
-    "dur": "5 ч 05 мин"
-   },
    {
     "vid": "videgcCJfIE",
     "cid": "UCGZvpQlc9dMl30uqbx7scHA",
@@ -266,9 +243,21 @@
     "thumb": "https://i.ytimg.com/vi/2LEaKbjka4w/maxresdefault.jpg?v=4",
     "viewers": 14,
     "dur": "34 мин"
+   },
+   {
+    "vid": "nhZpG0Zxl3s",
+    "cid": "UCxuWNVixWyudDP0j0SChQnw",
+    "name": "Школа Сук",
+    "start": "2026-12-06T11:24:29Z",
+    "peak": 19,
+    "has_viewers": true,
+    "title": "э",
+    "thumb": "https://i.ytimg.com/vi/nhZpG0Zxl3s/maxresdefault.jpg?v=87",
+    "viewers": 3,
+    "dur": "11 ч 36 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 4</b>\n\n<b><a href=\"https://youtu.be/LN6ubsWZLFo\">Демон</a></b> · 226 👁 · 5 ч 35 мин\n└ Lil Post решил что\n\n<b><a href=\"https://youtu.be/b_IueO_3ahA\">Ахиллес</a></b> · 25 👁 · 30 мин\n└ да хз\n\n<b><a href=\"https://youtu.be/-uhK1crHnsA\">Рифляй</a></b> · 10 👁 · 3 ч 31 мин\n└ прекрасный вечер с миледи\n\n<b><a href=\"https://youtu.be/nhZpG0Zxl3s\">Школа Сук</a></b> · 3 👁 · 11 ч 20 мин\n└ э",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 3</b>\n\n<b><a href=\"https://youtu.be/LN6ubsWZLFo\">Демон</a></b> · 224 👁 · 5 ч 50 мин\n└ Lil Post решил что\n\n<b><a href=\"https://youtu.be/b_IueO_3ahA\">Ахиллес</a></b> · 25 👁 · 45 мин\n└ да хз\n\n<b><a href=\"https://youtu.be/-uhK1crHnsA\">Рифляй</a></b> · 13 👁 · 3 ч 46 мин\n└ прекрасный вечер с миледи",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
