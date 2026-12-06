@@ -49,8 +49,8 @@
     "peak": 247,
     "has_viewers": true,
     "title": "rgmkjekrlgjnwrlh",
-    "thumb": "https://i.ytimg.com/vi/RJlZJUulrds/maxresdefault.jpg?v=17",
-    "viewers": 189
+    "thumb": "https://i.ytimg.com/vi/RJlZJUulrds/maxresdefault.jpg?v=1a",
+    "viewers": 162
    },
    "6aaQ8pibXSY": {
     "vid": "6aaQ8pibXSY",
@@ -60,19 +60,30 @@
     "peak": 124,
     "has_viewers": true,
     "title": "прекрасный вечер с миледи",
-    "thumb": "https://i.ytimg.com/vi/6aaQ8pibXSY/maxresdefault.jpg?v=7",
-    "viewers": 124
+    "thumb": "https://i.ytimg.com/vi/6aaQ8pibXSY/maxresdefault.jpg?v=a",
+    "viewers": 114
    },
    "YiBLNO-A9aE": {
     "vid": "YiBLNO-A9aE",
     "cid": "UCNGYRZ90q-Go600_RlUsyEg",
     "name": "Ахиллес",
     "start": "2026-12-06T10:35:48Z",
-    "peak": 19,
+    "peak": 22,
     "has_viewers": true,
     "title": "Я КОСТЯ И Я ГЕЙ",
-    "thumb": "https://i.ytimg.com/vi/YiBLNO-A9aE/maxresdefault.jpg?v=2",
-    "viewers": 19
+    "thumb": "https://i.ytimg.com/vi/YiBLNO-A9aE/maxresdefault.jpg?v=6b153f1c",
+    "viewers": 22
+   },
+   "XWi-b2U9FIc": {
+    "vid": "XWi-b2U9FIc",
+    "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
+    "name": "Герман Ягодка",
+    "start": "2026-12-06T10:52:05Z",
+    "peak": 67,
+    "has_viewers": true,
+    "title": "Подтяжка лица",
+    "thumb": "https://i.ytimg.com/vi/XWi-b2U9FIc/maxresdefault.jpg?v=2",
+    "viewers": 67
    }
   },
   "ended": [
@@ -257,7 +268,7 @@
     "dur": "2 ч 16 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 3</b>\n\n<b><a href=\"https://youtu.be/RJlZJUulrds\">Демон</a></b> · 189 👁 · 1 ч 52 мин\n└ rgmkjekrlgjnwrlh\n\n<b><a href=\"https://youtu.be/6aaQ8pibXSY\">Рифляй</a></b> · 124 👁 · 38 мин\n└ прекрасный вечер с миледи\n\n<b><a href=\"https://youtu.be/YiBLNO-A9aE\">Ахиллес</a></b> · 19 👁 · 9 мин\n└ Я КОСТЯ И Я ГЕЙ",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 4</b>\n\n<b><a href=\"https://youtu.be/RJlZJUulrds\">Демон</a></b> · 162 👁 · 2 ч 07 мин\n└ rgmkjekrlgjnwrlh\n\n<b><a href=\"https://youtu.be/6aaQ8pibXSY\">Рифляй</a></b> · 114 👁 · 54 мин\n└ прекрасный вечер с миледи\n\n<b><a href=\"https://youtu.be/XWi-b2U9FIc\">Герман Ягодка</a></b> · 67 👁 · 8 мин\n└ Подтяжка лица\n\n<b><a href=\"https://youtu.be/YiBLNO-A9aE\">Ахиллес</a></b> · 22 👁 · 25 мин\n└ Я КОСТЯ И Я ГЕЙ",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
