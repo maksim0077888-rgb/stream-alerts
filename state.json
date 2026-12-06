@@ -37,7 +37,7 @@
   "https://www.youtube.com/channel/UCSVKrRZ6viFK3C9diKAkw6g": "UCSVKrRZ6viFK3C9diKAkw6g",
   "https://www.youtube.com/watch?v=hn69kR7KNv8": "UCZF2JeZLsEv0cOASy2bC51g"
  },
- "day": "2026-12-05",
+ "day": "2026-12-06",
  "board": {
   "msg": 146,
   "streams": {
@@ -46,11 +46,11 @@
     "cid": "UCGZvpQlc9dMl30uqbx7scHA",
     "name": "Рифляй",
     "start": "2026-12-05T14:02:32Z",
-    "peak": 161,
+    "peak": 164,
     "has_viewers": true,
     "title": "прекрасный вечер с миледи",
     "thumb": "https://i.ytimg.com/vi/videgcCJfIE/maxresdefault.jpg?v=6b14196f",
-    "viewers": 155
+    "viewers": 164
    },
    "Fa676D-09hs": {
     "vid": "Fa676D-09hs",
@@ -60,8 +60,8 @@
     "peak": 48,
     "has_viewers": true,
     "title": "ба",
-    "thumb": "https://i.ytimg.com/vi/Fa676D-09hs/maxresdefault.jpg?v=30",
-    "viewers": 19
+    "thumb": "https://i.ytimg.com/vi/Fa676D-09hs/maxresdefault.jpg?v=33",
+    "viewers": 22
    }
   },
   "ended": [
@@ -246,7 +246,7 @@
     "dur": "5 ч 05 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/videgcCJfIE\">Рифляй</a></b> · 155 👁 · 9 ч 42 мин\n└ прекрасный вечер с миледи\n\n<b><a href=\"https://youtu.be/Fa676D-09hs\">Ахиллес</a></b> · 19 👁 · 4 ч 57 мин\n└ ба",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/videgcCJfIE\">Рифляй</a></b> · 164 👁 · 9 ч 58 мин\n└ прекрасный вечер с миледи\n\n<b><a href=\"https://youtu.be/Fa676D-09hs\">Ахиллес</a></b> · 22 👁 · 5 ч 12 мин\n└ ба",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
