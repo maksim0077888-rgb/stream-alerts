@@ -41,17 +41,6 @@
  "board": {
   "msg": 146,
   "streams": {
-   "YiBLNO-A9aE": {
-    "vid": "YiBLNO-A9aE",
-    "cid": "UCNGYRZ90q-Go600_RlUsyEg",
-    "name": "Ахиллес",
-    "start": "2026-12-06T10:35:48Z",
-    "peak": 50,
-    "has_viewers": true,
-    "title": "Я КОСТЯ И Я ГЕЙ",
-    "thumb": "https://i.ytimg.com/vi/YiBLNO-A9aE/maxresdefault.jpg?v=6b1551f8",
-    "viewers": 50
-   },
    "nhZpG0Zxl3s": {
     "vid": "nhZpG0Zxl3s",
     "cid": "UCxuWNVixWyudDP0j0SChQnw",
@@ -60,8 +49,8 @@
     "peak": 17,
     "has_viewers": true,
     "title": "э",
-    "thumb": "https://i.ytimg.com/vi/nhZpG0Zxl3s/maxresdefault.jpg?v=10",
-    "viewers": 6
+    "thumb": "https://i.ytimg.com/vi/nhZpG0Zxl3s/maxresdefault.jpg?v=13",
+    "viewers": 8
    },
    "u_BU3rWQLOE": {
     "vid": "u_BU3rWQLOE",
@@ -71,23 +60,22 @@
     "peak": 203,
     "has_viewers": true,
     "title": "e*bal",
-    "thumb": "https://i.ytimg.com/vi/u_BU3rWQLOE/maxresdefault.jpg?v=e",
-    "viewers": 203
+    "thumb": "https://i.ytimg.com/vi/u_BU3rWQLOE/maxresdefault.jpg?v=11",
+    "viewers": 97
+   },
+   "VKsy5DVuoKE": {
+    "vid": "VKsy5DVuoKE",
+    "cid": "UCNGYRZ90q-Go600_RlUsyEg",
+    "name": "Ахиллес",
+    "start": "2026-12-06T13:00:32Z",
+    "peak": 0,
+    "has_viewers": false,
+    "title": "Прямая трансляция flaco",
+    "thumb": "https://i.ytimg.com/vi/VKsy5DVuoKE/maxresdefault.jpg",
+    "viewers": 0
    }
   },
   "ended": [
-   {
-    "vid": "iMLgYGRfqQs",
-    "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
-    "name": "Гундос",
-    "start": "2026-12-04T08:11:43Z",
-    "peak": 43,
-    "has_viewers": true,
-    "title": "Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ",
-    "thumb": "https://i.ytimg.com/vi/iMLgYGRfqQs/maxresdefault.jpg?v=1",
-    "viewers": 43,
-    "dur": "17 мин"
-   },
    {
     "vid": "xSX1LgcpnKU",
     "cid": "UCCcEQ8Wwy8XliMS-vyXEyzw",
@@ -255,9 +243,21 @@
     "thumb": "https://i.ytimg.com/vi/XWi-b2U9FIc/maxresdefault.jpg?v=8",
     "viewers": 108,
     "dur": "53 мин"
+   },
+   {
+    "vid": "YiBLNO-A9aE",
+    "cid": "UCNGYRZ90q-Go600_RlUsyEg",
+    "name": "Ахиллес",
+    "start": "2026-12-06T10:35:48Z",
+    "peak": 50,
+    "has_viewers": true,
+    "title": "Я КОСТЯ И Я ГЕЙ",
+    "thumb": "https://i.ytimg.com/vi/YiBLNO-A9aE/maxresdefault.jpg?v=6b1551f8",
+    "viewers": 50,
+    "dur": "2 ч 24 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 3</b>\n\n<b><a href=\"https://youtu.be/u_BU3rWQLOE\">Демон</a></b> · 203 👁 · 1 ч 11 мин\n└ e*bal\n\n<b><a href=\"https://youtu.be/YiBLNO-A9aE\">Ахиллес</a></b> · 50 👁 · 2 ч 09 мин\n└ Я КОСТЯ И Я ГЕЙ\n\n<b><a href=\"https://youtu.be/nhZpG0Zxl3s\">Школа Сук</a></b> · 6 👁 · 1 ч 20 мин\n└ э",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 3</b>\n\n<b><a href=\"https://youtu.be/u_BU3rWQLOE\">Демон</a></b> · 97 👁 · 1 ч 26 мин\n└ e*bal\n\n<b><a href=\"https://youtu.be/nhZpG0Zxl3s\">Школа Сук</a></b> · 8 👁 · 1 ч 36 мин\n└ э\n\n<b><a href=\"https://youtu.be/VKsy5DVuoKE\">Ахиллес</a></b> · 0 мин\n└ Прямая трансляция flaco",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
