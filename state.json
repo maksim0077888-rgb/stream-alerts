@@ -49,19 +49,30 @@
     "peak": 154,
     "has_viewers": true,
     "title": "Скучный стрим... пока усадьба спит",
-    "thumb": "https://i.ytimg.com/vi/47wda8Vgxy0/maxresdefault.jpg?v=13",
-    "viewers": 129
+    "thumb": "https://i.ytimg.com/vi/47wda8Vgxy0/maxresdefault.jpg?v=16",
+    "viewers": 89
    },
    "W2KBTfVw83E": {
     "vid": "W2KBTfVw83E",
     "cid": "UCNGYRZ90q-Go600_RlUsyEg",
     "name": "Ахиллес",
     "start": "2026-12-06T08:07:34Z",
-    "peak": 46,
+    "peak": 62,
     "has_viewers": true,
     "title": "Я КОСТЯ И Я ГЕЙ",
-    "thumb": "https://i.ytimg.com/vi/W2KBTfVw83E/maxresdefault.jpg?v=7",
-    "viewers": 46
+    "thumb": "https://i.ytimg.com/vi/W2KBTfVw83E/maxresdefault.jpg?v=a",
+    "viewers": 62
+   },
+   "RJlZJUulrds": {
+    "vid": "RJlZJUulrds",
+    "cid": "UCDxns5jCJ09P4zCe_Kpyblg",
+    "name": "Демон",
+    "start": "2026-12-06T08:52:57Z",
+    "peak": 130,
+    "has_viewers": true,
+    "title": "rgmkjekrlgjnwrlh",
+    "thumb": "https://i.ytimg.com/vi/RJlZJUulrds/maxresdefault.jpg?v=2",
+    "viewers": 130
    }
   },
   "ended": [
@@ -246,7 +257,7 @@
     "dur": "13 ч 27 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/47wda8Vgxy0\">Герман Ягодка</a></b> · 129 👁 · 1 ч 34 мин\n└ Скучный стрим... пока усадьба спит\n\n<b><a href=\"https://youtu.be/W2KBTfVw83E\">Ахиллес</a></b> · 46 👁 · 37 мин\n└ Я КОСТЯ И Я ГЕЙ",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 3</b>\n\n<b><a href=\"https://youtu.be/RJlZJUulrds\">Демон</a></b> · 130 👁 · 7 мин\n└ rgmkjekrlgjnwrlh\n\n<b><a href=\"https://youtu.be/47wda8Vgxy0\">Герман Ягодка</a></b> · 89 👁 · 1 ч 49 мин\n└ Скучный стрим... пока усадьба спит\n\n<b><a href=\"https://youtu.be/W2KBTfVw83E\">Ахиллес</a></b> · 62 👁 · 53 мин\n└ Я КОСТЯ И Я ГЕЙ",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
