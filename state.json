@@ -49,30 +49,41 @@
     "peak": 19,
     "has_viewers": true,
     "title": "э",
-    "thumb": "https://i.ytimg.com/vi/nhZpG0Zxl3s/maxresdefault.jpg?v=5a",
-    "viewers": 9
+    "thumb": "https://i.ytimg.com/vi/nhZpG0Zxl3s/maxresdefault.jpg?v=5d",
+    "viewers": 8
    },
    "_rIFb8Phhx0": {
     "vid": "_rIFb8Phhx0",
     "cid": "UCNGYRZ90q-Go600_RlUsyEg",
     "name": "Ахиллес",
     "start": "2026-12-06T16:11:27Z",
-    "peak": 43,
+    "peak": 44,
     "has_viewers": true,
     "title": "СЛАВА СУПЕР ГЕЙ",
-    "thumb": "https://i.ytimg.com/vi/_rIFb8Phhx0/maxresdefault.jpg?v=20",
-    "viewers": 42
+    "thumb": "https://i.ytimg.com/vi/_rIFb8Phhx0/maxresdefault.jpg?v=23",
+    "viewers": 44
    },
    "LN6ubsWZLFo": {
     "vid": "LN6ubsWZLFo",
     "cid": "UCDxns5jCJ09P4zCe_Kpyblg",
     "name": "Демон",
     "start": "2026-12-06T17:09:56Z",
-    "peak": 157,
+    "peak": 186,
     "has_viewers": true,
     "title": "Lil Post решил что",
-    "thumb": "https://i.ytimg.com/vi/LN6ubsWZLFo/maxresdefault.jpg?v=16",
-    "viewers": 119
+    "thumb": "https://i.ytimg.com/vi/LN6ubsWZLFo/maxresdefault.jpg?v=18",
+    "viewers": 186
+   },
+   "-uhK1crHnsA": {
+    "vid": "-uhK1crHnsA",
+    "cid": "UCGZvpQlc9dMl30uqbx7scHA",
+    "name": "Рифляй",
+    "start": "2026-12-06T19:13:53Z",
+    "peak": 79,
+    "has_viewers": true,
+    "title": "прекрасный вечер с миледи",
+    "thumb": "https://i.ytimg.com/vi/-uhK1crHnsA/sddefault.jpg?v=6b15b3e7",
+    "viewers": 79
    }
   },
   "ended": [
@@ -257,7 +268,7 @@
     "dur": "4 ч 37 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 3</b>\n\n<b><a href=\"https://youtu.be/LN6ubsWZLFo\">Демон</a></b> · 119 👁 · 1 ч 50 мин\n└ Lil Post решил что\n\n<b><a href=\"https://youtu.be/_rIFb8Phhx0\">Ахиллес</a></b> · 42 👁 · 2 ч 49 мин\n└ СЛАВА СУПЕР ГЕЙ\n\n<b><a href=\"https://youtu.be/nhZpG0Zxl3s\">Школа Сук</a></b> · 9 👁 · 7 ч 36 мин\n└ э",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 4</b>\n\n<b><a href=\"https://youtu.be/LN6ubsWZLFo\">Демон</a></b> · 186 👁 · 2 ч 05 мин\n└ Lil Post решил что\n\n<b><a href=\"https://youtu.be/-uhK1crHnsA\">Рифляй</a></b> · 79 👁 · 1 мин\n└ прекрасный вечер с миледи\n\n<b><a href=\"https://youtu.be/_rIFb8Phhx0\">Ахиллес</a></b> · 44 👁 · 3 ч 04 мин\n└ СЛАВА СУПЕР ГЕЙ\n\n<b><a href=\"https://youtu.be/nhZpG0Zxl3s\">Школа Сук</a></b> · 8 👁 · 7 ч 50 мин\n└ э",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
