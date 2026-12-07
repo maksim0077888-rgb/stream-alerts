@@ -49,8 +49,19 @@
     "peak": 255,
     "has_viewers": true,
     "title": "Lil Post решил что",
-    "thumb": "https://i.ytimg.com/vi/LN6ubsWZLFo/maxresdefault.jpg?v=ac",
-    "viewers": 92
+    "thumb": "https://i.ytimg.com/vi/LN6ubsWZLFo/maxresdefault.jpg?v=ae",
+    "viewers": 86
+   },
+   "HEu9QUjx1Z4": {
+    "vid": "HEu9QUjx1Z4",
+    "cid": "UCxuWNVixWyudDP0j0SChQnw",
+    "name": "Школа Сук",
+    "start": "2026-12-07T07:31:10Z",
+    "peak": 37,
+    "has_viewers": true,
+    "title": "э",
+    "thumb": "https://i.ytimg.com/vi/HEu9QUjx1Z4/maxresdefault.jpg?v=2",
+    "viewers": 37
    }
   },
   "ended": [
@@ -235,7 +246,7 @@
     "dur": "6 ч 01 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/LN6ubsWZLFo\">Демон</a></b> · 92 👁 · 14 ч 20 мин\n└ Lil Post решил что",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/LN6ubsWZLFo\">Демон</a></b> · 86 👁 · 14 ч 29 мин\n└ Lil Post решил что\n\n<b><a href=\"https://youtu.be/HEu9QUjx1Z4\">Школа Сук</a></b> · 37 👁 · 8 мин\n└ э",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
