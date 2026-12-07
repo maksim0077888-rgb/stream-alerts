@@ -50,7 +50,7 @@
     "has_viewers": true,
     "title": "отдыхаю",
     "thumb": "https://i.ytimg.com/vi/LOh-upcICvE/maxresdefault.jpg?v=5d",
-    "viewers": 1
+    "viewers": 0
    },
    "ONCBnl788q4": {
     "vid": "ONCBnl788q4",
@@ -61,7 +61,7 @@
     "has_viewers": true,
     "title": "Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ",
     "thumb": "https://i.ytimg.com/vi/ONCBnl788q4/maxresdefault.jpg?v=25",
-    "viewers": 64
+    "viewers": 59
    },
    "nUGxMmsqMhQ": {
     "vid": "nUGxMmsqMhQ",
@@ -72,7 +72,7 @@
     "has_viewers": true,
     "title": "бельвьми",
     "thumb": "https://i.ytimg.com/vi/nUGxMmsqMhQ/maxresdefault.jpg?v=4",
-    "viewers": 7
+    "viewers": 2
    },
    "P8LDVLsCK6w": {
     "vid": "P8LDVLsCK6w",
@@ -82,34 +82,11 @@
     "peak": 177,
     "has_viewers": true,
     "title": "Хари Кришна",
-    "thumb": "https://i.ytimg.com/vi/P8LDVLsCK6w/maxresdefault.jpg?v=6",
-    "viewers": 177
-   },
-   "Z7ka4wiades": {
-    "vid": "Z7ka4wiades",
-    "cid": "UCNGYRZ90q-Go600_RlUsyEg",
-    "name": "Ахиллес",
-    "start": "2026-12-07T20:36:40Z",
-    "peak": 6,
-    "has_viewers": true,
-    "title": "flaco в прямом эфире!",
-    "thumb": "https://i.ytimg.com/vi/Z7ka4wiades/maxresdefault.jpg?v=6b1718bf",
-    "viewers": 6
+    "thumb": "https://i.ytimg.com/vi/P8LDVLsCK6w/maxresdefault.jpg?v=9",
+    "viewers": 168
    }
   },
   "ended": [
-   {
-    "vid": "2LEaKbjka4w",
-    "cid": "UCNGYRZ90q-Go600_RlUsyEg",
-    "name": "Ахиллес",
-    "start": "2026-12-06T21:40:56Z",
-    "peak": 14,
-    "has_viewers": true,
-    "title": "Прямая трансляция flaco",
-    "thumb": "https://i.ytimg.com/vi/2LEaKbjka4w/maxresdefault.jpg?v=4",
-    "viewers": 14,
-    "dur": "34 мин"
-   },
    {
     "vid": "nhZpG0Zxl3s",
     "cid": "UCxuWNVixWyudDP0j0SChQnw",
@@ -277,9 +254,21 @@
     "thumb": "https://i.ytimg.com/vi/DEIzEiYJSoY/maxresdefault.jpg?v=2a",
     "viewers": 128,
     "dur": "3 ч 38 мин"
+   },
+   {
+    "vid": "Z7ka4wiades",
+    "cid": "UCNGYRZ90q-Go600_RlUsyEg",
+    "name": "Ахиллес",
+    "start": "2026-12-07T20:36:40Z",
+    "peak": 6,
+    "has_viewers": true,
+    "title": "flaco в прямом эфире!",
+    "thumb": "https://i.ytimg.com/vi/Z7ka4wiades/maxresdefault.jpg?v=6b1718bf",
+    "viewers": 6,
+    "dur": "10 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 5</b>\n\n<b><a href=\"https://youtu.be/P8LDVLsCK6w\">Герман Ягодка</a></b> · 177 👁 · 30 мин\n└ Хари Кришна\n\n<b><a href=\"https://youtu.be/ONCBnl788q4\">Гундос</a></b> · 64 👁 · 3 ч 38 мин\n└ Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ\n\n<b><a href=\"https://youtu.be/nUGxMmsqMhQ\">Герман Ягодка</a></b> · 7 👁 · 2 ч 33 мин\n└ бельвьми\n\n<b><a href=\"https://youtu.be/Z7ka4wiades\">Ахиллес</a></b> · 6 👁 · 8 мин\n└ flaco в прямом эфире!\n\n<b><a href=\"https://youtu.be/LOh-upcICvE\">Герман Ягодка</a></b> · 1 👁 · 11 ч 02 мин\n└ отдыхаю",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 4</b>\n\n<b><a href=\"https://youtu.be/P8LDVLsCK6w\">Герман Ягодка</a></b> · 168 👁 · 45 мин\n└ Хари Кришна\n\n<b><a href=\"https://youtu.be/ONCBnl788q4\">Гундос</a></b> · 59 👁 · 3 ч 54 мин\n└ Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ\n\n<b><a href=\"https://youtu.be/nUGxMmsqMhQ\">Герман Ягодка</a></b> · 2 👁 · 2 ч 49 мин\n└ бельвьми\n\n<b><a href=\"https://youtu.be/LOh-upcICvE\">Герман Ягодка</a></b> · 0 👁 · 11 ч 17 мин\n└ отдыхаю",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
