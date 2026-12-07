@@ -49,8 +49,8 @@
     "peak": 423,
     "has_viewers": true,
     "title": "Lil Post решил что",
-    "thumb": "https://i.ytimg.com/vi/LN6ubsWZLFo/maxresdefault.jpg?v=cf",
-    "viewers": 285
+    "thumb": "https://i.ytimg.com/vi/LN6ubsWZLFo/maxresdefault.jpg?v=d2",
+    "viewers": 336
    },
    "HEu9QUjx1Z4": {
     "vid": "HEu9QUjx1Z4",
@@ -61,7 +61,7 @@
     "has_viewers": true,
     "title": "э",
     "thumb": "https://i.ytimg.com/vi/HEu9QUjx1Z4/maxresdefault.jpg?v=24",
-    "viewers": 13
+    "viewers": 5
    },
    "LOh-upcICvE": {
     "vid": "LOh-upcICvE",
@@ -71,30 +71,41 @@
     "peak": 165,
     "has_viewers": true,
     "title": "отдыхаю",
-    "thumb": "https://i.ytimg.com/vi/LOh-upcICvE/maxresdefault.jpg?v=9",
-    "viewers": 135
+    "thumb": "https://i.ytimg.com/vi/LOh-upcICvE/maxresdefault.jpg?v=a",
+    "viewers": 26
    },
    "ZRQiJDHDhi8": {
     "vid": "ZRQiJDHDhi8",
     "cid": "UCCcEQ8Wwy8XliMS-vyXEyzw",
     "name": "Депутат",
     "start": "2026-12-07T10:03:48Z",
-    "peak": 1334,
+    "peak": 1462,
     "has_viewers": true,
     "title": "Прямой эфир 07.12.2026",
     "thumb": "https://i.ytimg.com/vi/ZRQiJDHDhi8/maxresdefault.jpg?v=6b167cf0",
-    "viewers": 1334
+    "viewers": 1462
    },
    "xun79MSNd1Q": {
     "vid": "xun79MSNd1Q",
     "cid": "UCNGYRZ90q-Go600_RlUsyEg",
     "name": "Ахиллес",
     "start": "2026-12-07T10:18:35Z",
-    "peak": 34,
+    "peak": 43,
     "has_viewers": true,
     "title": "покушать",
-    "thumb": "https://i.ytimg.com/vi/xun79MSNd1Q/maxresdefault.jpg?v=2",
-    "viewers": 34
+    "thumb": "https://i.ytimg.com/vi/xun79MSNd1Q/maxresdefault.jpg?v=5",
+    "viewers": 43
+   },
+   "jtiG1flAzdw": {
+    "vid": "jtiG1flAzdw",
+    "cid": "UCxuWNVixWyudDP0j0SChQnw",
+    "name": "Школа Сук",
+    "start": "2026-12-07T10:37:06Z",
+    "peak": 7,
+    "has_viewers": true,
+    "title": "э",
+    "thumb": "https://i.ytimg.com/vi/jtiG1flAzdw/maxresdefault.jpg?v=1",
+    "viewers": 7
    }
   },
   "ended": [
@@ -279,7 +290,7 @@
     "dur": "6 ч 01 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 5</b>\n\n<b><a href=\"https://youtu.be/ZRQiJDHDhi8\">Депутат</a></b> · 1334 👁 · 26 мин\n└ Прямой эфир 07.12.2026\n\n<b><a href=\"https://youtu.be/LN6ubsWZLFo\">Демон</a></b> · 285 👁 · 17 ч 20 мин\n└ Lil Post решил что\n\n<b><a href=\"https://youtu.be/LOh-upcICvE\">Герман Ягодка</a></b> · 135 👁 · 47 мин\n└ отдыхаю\n\n<b><a href=\"https://youtu.be/xun79MSNd1Q\">Ахиллес</a></b> · 34 👁 · 12 мин\n└ покушать\n\n<b><a href=\"https://youtu.be/HEu9QUjx1Z4\">Школа Сук</a></b> · 13 👁 · 2 ч 59 мин\n└ э",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 6</b>\n\n<b><a href=\"https://youtu.be/ZRQiJDHDhi8\">Депутат</a></b> · 1462 👁 · 41 мин\n└ Прямой эфир 07.12.2026\n\n<b><a href=\"https://youtu.be/LN6ubsWZLFo\">Демон</a></b> · 336 👁 · 17 ч 35 мин\n└ Lil Post решил что\n\n<b><a href=\"https://youtu.be/xun79MSNd1Q\">Ахиллес</a></b> · 43 👁 · 26 мин\n└ покушать\n\n<b><a href=\"https://youtu.be/LOh-upcICvE\">Герман Ягодка</a></b> · 26 👁 · 1 ч 02 мин\n└ отдыхаю\n\n<b><a href=\"https://youtu.be/jtiG1flAzdw\">Школа Сук</a></b> · 7 👁 · 8 мин\n└ э\n\n<b><a href=\"https://youtu.be/HEu9QUjx1Z4\">Школа Сук</a></b> · 5 👁 · 3 ч 14 мин\n└ э",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
