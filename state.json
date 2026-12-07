@@ -49,34 +49,11 @@
     "peak": 255,
     "has_viewers": true,
     "title": "Lil Post решил что",
-    "thumb": "https://i.ytimg.com/vi/LN6ubsWZLFo/maxresdefault.jpg?v=85",
-    "viewers": 119
-   },
-   "b_IueO_3ahA": {
-    "vid": "b_IueO_3ahA",
-    "cid": "UCNGYRZ90q-Go600_RlUsyEg",
-    "name": "Ахиллес",
-    "start": "2026-12-06T22:15:09Z",
-    "peak": 25,
-    "has_viewers": true,
-    "title": "да хз",
-    "thumb": "https://i.ytimg.com/vi/b_IueO_3ahA/maxresdefault.jpg?v=46",
-    "viewers": 7
+    "thumb": "https://i.ytimg.com/vi/LN6ubsWZLFo/maxresdefault.jpg?v=88",
+    "viewers": 91
    }
   },
   "ended": [
-   {
-    "vid": "47wda8Vgxy0",
-    "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
-    "name": "Герман Ягодка",
-    "start": "2026-12-06T07:11:18Z",
-    "peak": 154,
-    "has_viewers": true,
-    "title": "Скучный стрим... пока усадьба спит",
-    "thumb": "https://i.ytimg.com/vi/47wda8Vgxy0/maxresdefault.jpg?v=16",
-    "viewers": 89,
-    "dur": "1 ч 56 мин"
-   },
    {
     "vid": "W2KBTfVw83E",
     "cid": "UCNGYRZ90q-Go600_RlUsyEg",
@@ -244,9 +221,21 @@
     "thumb": "https://i.ytimg.com/vi/-uhK1crHnsA/sddefault.jpg?v=6b15b3e7",
     "viewers": 9,
     "dur": "1 ч 08 мин"
+   },
+   {
+    "vid": "b_IueO_3ahA",
+    "cid": "UCNGYRZ90q-Go600_RlUsyEg",
+    "name": "Ахиллес",
+    "start": "2026-12-06T22:15:09Z",
+    "peak": 25,
+    "has_viewers": true,
+    "title": "да хз",
+    "thumb": "https://i.ytimg.com/vi/b_IueO_3ahA/maxresdefault.jpg?v=46",
+    "viewers": 7,
+    "dur": "6 ч 01 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/LN6ubsWZLFo\">Демон</a></b> · 119 👁 · 11 ч 05 мин\n└ Lil Post решил что\n\n<b><a href=\"https://youtu.be/b_IueO_3ahA\">Ахиллес</a></b> · 7 👁 · 6 ч 00 мин\n└ да хз",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/LN6ubsWZLFo\">Демон</a></b> · 91 👁 · 11 ч 20 мин\n└ Lil Post решил что",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
