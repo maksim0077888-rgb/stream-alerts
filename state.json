@@ -49,8 +49,8 @@
     "peak": 423,
     "has_viewers": true,
     "title": "Lil Post решил что",
-    "thumb": "https://i.ytimg.com/vi/LN6ubsWZLFo/maxresdefault.jpg?v=112",
-    "viewers": 391
+    "thumb": "https://i.ytimg.com/vi/LN6ubsWZLFo/maxresdefault.jpg?v=115",
+    "viewers": 358
    },
    "HEu9QUjx1Z4": {
     "vid": "HEu9QUjx1Z4",
@@ -61,7 +61,7 @@
     "has_viewers": true,
     "title": "э",
     "thumb": "https://i.ytimg.com/vi/HEu9QUjx1Z4/maxresdefault.jpg?v=24",
-    "viewers": 1
+    "viewers": 0
    },
    "LOh-upcICvE": {
     "vid": "LOh-upcICvE",
@@ -71,8 +71,8 @@
     "peak": 269,
     "has_viewers": true,
     "title": "отдыхаю",
-    "thumb": "https://i.ytimg.com/vi/LOh-upcICvE/maxresdefault.jpg?v=45",
-    "viewers": 260
+    "thumb": "https://i.ytimg.com/vi/LOh-upcICvE/maxresdefault.jpg?v=48",
+    "viewers": 255
    },
    "xun79MSNd1Q": {
     "vid": "xun79MSNd1Q",
@@ -82,8 +82,8 @@
     "peak": 66,
     "has_viewers": true,
     "title": "МЕНЯ ЗАБИЛА МАТУШКА И БРОСИЛА ЭВЕЛИНА. СЛАВА ГЕЙ",
-    "thumb": "https://i.ytimg.com/vi/xun79MSNd1Q/maxresdefault.jpg?v=40",
-    "viewers": 20
+    "thumb": "https://i.ytimg.com/vi/xun79MSNd1Q/maxresdefault.jpg?v=43",
+    "viewers": 32
    },
    "jtiG1flAzdw": {
     "vid": "jtiG1flAzdw",
@@ -93,8 +93,19 @@
     "peak": 14,
     "has_viewers": true,
     "title": "э",
-    "thumb": "https://i.ytimg.com/vi/jtiG1flAzdw/maxresdefault.jpg?v=40",
-    "viewers": 14
+    "thumb": "https://i.ytimg.com/vi/jtiG1flAzdw/maxresdefault.jpg?v=43",
+    "viewers": 10
+   },
+   "1V3dJps_VMg": {
+    "vid": "1V3dJps_VMg",
+    "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
+    "name": "Гундос",
+    "start": "2026-12-07T16:07:27Z",
+    "peak": 768,
+    "has_viewers": true,
+    "title": "УсадьбаТВ 2026-12-07",
+    "thumb": "https://i.ytimg.com/vi/1V3dJps_VMg/maxresdefault.jpg?v=3",
+    "viewers": 768
    }
   },
   "ended": [
@@ -279,7 +290,7 @@
     "dur": "1 ч 25 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 5</b>\n\n<b><a href=\"https://youtu.be/LN6ubsWZLFo\">Демон</a></b> · 391 👁 · 22 ч 50 мин\n└ Lil Post решил что\n\n<b><a href=\"https://youtu.be/LOh-upcICvE\">Герман Ягодка</a></b> · 260 👁 · 6 ч 17 мин\n└ отдыхаю\n\n<b><a href=\"https://youtu.be/xun79MSNd1Q\">Ахиллес</a></b> · 20 👁 · 5 ч 42 мин\n└ МЕНЯ ЗАБИЛА МАТУШКА И БРОСИЛА ЭВЕЛИНА. СЛАВА ГЕЙ\n\n<b><a href=\"https://youtu.be/jtiG1flAzdw\">Школа Сук</a></b> · 14 👁 · 5 ч 23 мин\n└ э\n\n<b><a href=\"https://youtu.be/HEu9QUjx1Z4\">Школа Сук</a></b> · 1 👁 · 8 ч 29 мин\n└ э",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 6</b>\n\n<b><a href=\"https://youtu.be/1V3dJps_VMg\">Гундос</a></b> · 768 👁 · 8 мин\n└ УсадьбаТВ 2026-12-07\n\n<b><a href=\"https://youtu.be/LN6ubsWZLFo\">Демон</a></b> · 358 👁 · 23 ч 05 мин\n└ Lil Post решил что\n\n<b><a href=\"https://youtu.be/LOh-upcICvE\">Герман Ягодка</a></b> · 255 👁 · 6 ч 32 мин\n└ отдыхаю\n\n<b><a href=\"https://youtu.be/xun79MSNd1Q\">Ахиллес</a></b> · 32 👁 · 5 ч 56 мин\n└ МЕНЯ ЗАБИЛА МАТУШКА И БРОСИЛА ЭВЕЛИНА. СЛАВА ГЕЙ\n\n<b><a href=\"https://youtu.be/jtiG1flAzdw\">Школа Сук</a></b> · 10 👁 · 5 ч 38 мин\n└ э\n\n<b><a href=\"https://youtu.be/HEu9QUjx1Z4\">Школа Сук</a></b> · 0 👁 · 8 ч 44 мин\n└ э",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
