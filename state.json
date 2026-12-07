@@ -37,7 +37,7 @@
   "https://www.youtube.com/channel/UCSVKrRZ6viFK3C9diKAkw6g": "UCSVKrRZ6viFK3C9diKAkw6g",
   "https://www.youtube.com/watch?v=hn69kR7KNv8": "UCZF2JeZLsEv0cOASy2bC51g"
  },
- "day": "2026-12-06",
+ "day": "2026-12-07",
  "board": {
   "msg": 146,
   "streams": {
@@ -49,8 +49,8 @@
     "peak": 253,
     "has_viewers": true,
     "title": "Lil Post решил что",
-    "thumb": "https://i.ytimg.com/vi/LN6ubsWZLFo/maxresdefault.jpg?v=4f",
-    "viewers": 196
+    "thumb": "https://i.ytimg.com/vi/LN6ubsWZLFo/maxresdefault.jpg?v=52",
+    "viewers": 205
    },
    "-uhK1crHnsA": {
     "vid": "-uhK1crHnsA",
@@ -61,7 +61,7 @@
     "has_viewers": true,
     "title": "прекрасный вечер с миледи",
     "thumb": "https://i.ytimg.com/vi/-uhK1crHnsA/sddefault.jpg?v=6b15b3e7",
-    "viewers": 12
+    "viewers": 4
    },
    "b_IueO_3ahA": {
     "vid": "b_IueO_3ahA",
@@ -71,8 +71,8 @@
     "peak": 25,
     "has_viewers": true,
     "title": "да хз",
-    "thumb": "https://i.ytimg.com/vi/b_IueO_3ahA/maxresdefault.jpg?v=10",
-    "viewers": 8
+    "thumb": "https://i.ytimg.com/vi/b_IueO_3ahA/maxresdefault.jpg?v=13",
+    "viewers": 3
    }
   },
   "ended": [
@@ -257,7 +257,7 @@
     "dur": "23 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 3</b>\n\n<b><a href=\"https://youtu.be/LN6ubsWZLFo\">Демон</a></b> · 196 👁 · 6 ч 35 мин\n└ Lil Post решил что\n\n<b><a href=\"https://youtu.be/-uhK1crHnsA\">Рифляй</a></b> · 12 👁 · 4 ч 31 мин\n└ прекрасный вечер с миледи\n\n<b><a href=\"https://youtu.be/b_IueO_3ahA\">Ахиллес</a></b> · 8 👁 · 1 ч 30 мин\n└ да хз",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 3</b>\n\n<b><a href=\"https://youtu.be/LN6ubsWZLFo\">Демон</a></b> · 205 👁 · 6 ч 50 мин\n└ Lil Post решил что\n\n<b><a href=\"https://youtu.be/-uhK1crHnsA\">Рифляй</a></b> · 4 👁 · 4 ч 46 мин\n└ прекрасный вечер с миледи\n\n<b><a href=\"https://youtu.be/b_IueO_3ahA\">Ахиллес</a></b> · 3 👁 · 1 ч 45 мин\n└ да хз",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
