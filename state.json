@@ -52,17 +52,6 @@
     "thumb": "https://i.ytimg.com/vi/LOh-upcICvE/maxresdefault.jpg?v=5d",
     "viewers": 0
    },
-   "ONCBnl788q4": {
-    "vid": "ONCBnl788q4",
-    "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
-    "name": "Гундос",
-    "start": "2026-12-07T17:06:44Z",
-    "peak": 2003,
-    "has_viewers": true,
-    "title": "Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ",
-    "thumb": "https://i.ytimg.com/vi/ONCBnl788q4/maxresdefault.jpg?v=25",
-    "viewers": 53
-   },
    "nUGxMmsqMhQ": {
     "vid": "nUGxMmsqMhQ",
     "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
@@ -72,45 +61,10 @@
     "has_viewers": true,
     "title": "бельвьми",
     "thumb": "https://i.ytimg.com/vi/nUGxMmsqMhQ/maxresdefault.jpg?v=4",
-    "viewers": 4
-   },
-   "P8LDVLsCK6w": {
-    "vid": "P8LDVLsCK6w",
-    "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
-    "name": "Герман Ягодка",
-    "start": "2026-12-07T20:15:14Z",
-    "peak": 254,
-    "has_viewers": true,
-    "title": "Хари Кришна",
-    "thumb": "https://i.ytimg.com/vi/P8LDVLsCK6w/maxresdefault.jpg?v=16",
-    "viewers": 254
+    "viewers": 3
    }
   },
   "ended": [
-   {
-    "vid": "nhZpG0Zxl3s",
-    "cid": "UCxuWNVixWyudDP0j0SChQnw",
-    "name": "Школа Сук",
-    "start": "2026-12-06T11:24:29Z",
-    "peak": 19,
-    "has_viewers": true,
-    "title": "э",
-    "thumb": "https://i.ytimg.com/vi/nhZpG0Zxl3s/maxresdefault.jpg?v=87",
-    "viewers": 3,
-    "dur": "11 ч 36 мин"
-   },
-   {
-    "vid": "zmUSSZLG-pc",
-    "cid": "UCxuWNVixWyudDP0j0SChQnw",
-    "name": "Школа Сук",
-    "start": "2026-12-06T23:06:41Z",
-    "peak": 5,
-    "has_viewers": true,
-    "title": "э",
-    "thumb": "https://i.ytimg.com/vi/zmUSSZLG-pc/maxresdefault.jpg?v=6",
-    "viewers": 5,
-    "dur": "23 мин"
-   },
    {
     "vid": "-uhK1crHnsA",
     "cid": "UCGZvpQlc9dMl30uqbx7scHA",
@@ -266,9 +220,33 @@
     "thumb": "https://i.ytimg.com/vi/Z7ka4wiades/maxresdefault.jpg?v=6b1718bf",
     "viewers": 6,
     "dur": "10 мин"
+   },
+   {
+    "vid": "ONCBnl788q4",
+    "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
+    "name": "Гундос",
+    "start": "2026-12-07T17:06:44Z",
+    "peak": 2003,
+    "has_viewers": true,
+    "title": "Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ",
+    "thumb": "https://i.ytimg.com/vi/ONCBnl788q4/maxresdefault.jpg?v=25",
+    "viewers": 53,
+    "dur": "5 ч 08 мин"
+   },
+   {
+    "vid": "P8LDVLsCK6w",
+    "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
+    "name": "Герман Ягодка",
+    "start": "2026-12-07T20:15:14Z",
+    "peak": 254,
+    "has_viewers": true,
+    "title": "Хари Кришна",
+    "thumb": "https://i.ytimg.com/vi/P8LDVLsCK6w/maxresdefault.jpg?v=16",
+    "viewers": 254,
+    "dur": "2 ч 00 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 4</b>\n\n<b><a href=\"https://youtu.be/P8LDVLsCK6w\">Герман Ягодка</a></b> · 254 👁 · 1 ч 45 мин\n└ Хари Кришна\n\n<b><a href=\"https://youtu.be/ONCBnl788q4\">Гундос</a></b> · 53 👁 · 4 ч 53 мин\n└ Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ\n\n<b><a href=\"https://youtu.be/nUGxMmsqMhQ\">Герман Ягодка</a></b> · 4 👁 · 3 ч 49 мин\n└ бельвьми\n\n<b><a href=\"https://youtu.be/LOh-upcICvE\">Герман Ягодка</a></b> · 0 👁 · 12 ч 17 мин\n└ отдыхаю",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/nUGxMmsqMhQ\">Герман Ягодка</a></b> · 3 👁 · 4 ч 03 мин\n└ бельвьми\n\n<b><a href=\"https://youtu.be/LOh-upcICvE\">Герман Ягодка</a></b> · 0 👁 · 12 ч 32 мин\n└ отдыхаю",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
