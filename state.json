@@ -49,8 +49,8 @@
     "peak": 423,
     "has_viewers": true,
     "title": "Lil Post решил что",
-    "thumb": "https://i.ytimg.com/vi/LN6ubsWZLFo/maxresdefault.jpg?v=c7",
-    "viewers": 423
+    "thumb": "https://i.ytimg.com/vi/LN6ubsWZLFo/maxresdefault.jpg?v=ca",
+    "viewers": 312
    },
    "HEu9QUjx1Z4": {
     "vid": "HEu9QUjx1Z4",
@@ -60,19 +60,19 @@
     "peak": 37,
     "has_viewers": true,
     "title": "э",
-    "thumb": "https://i.ytimg.com/vi/HEu9QUjx1Z4/maxresdefault.jpg?v=1b",
-    "viewers": 28
+    "thumb": "https://i.ytimg.com/vi/HEu9QUjx1Z4/maxresdefault.jpg?v=1e",
+    "viewers": 21
    },
    "LOh-upcICvE": {
     "vid": "LOh-upcICvE",
     "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
     "name": "Герман Ягодка",
     "start": "2026-12-07T09:43:19Z",
-    "peak": 83,
+    "peak": 160,
     "has_viewers": true,
     "title": "отдыхаю",
-    "thumb": "https://i.ytimg.com/vi/LOh-upcICvE/maxresdefault.jpg",
-    "viewers": 83
+    "thumb": "https://i.ytimg.com/vi/LOh-upcICvE/maxresdefault.jpg?v=3",
+    "viewers": 160
    }
   },
   "ended": [
@@ -257,7 +257,7 @@
     "dur": "6 ч 01 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 3</b>\n\n<b><a href=\"https://youtu.be/LN6ubsWZLFo\">Демон</a></b> · 423 👁 · 16 ч 35 мин\n└ Lil Post решил что\n\n<b><a href=\"https://youtu.be/LOh-upcICvE\">Герман Ягодка</a></b> · 83 👁 · 2 мин\n└ отдыхаю\n\n<b><a href=\"https://youtu.be/HEu9QUjx1Z4\">Школа Сук</a></b> · 28 👁 · 2 ч 14 мин\n└ э",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 3</b>\n\n<b><a href=\"https://youtu.be/LN6ubsWZLFo\">Демон</a></b> · 312 👁 · 16 ч 50 мин\n└ Lil Post решил что\n\n<b><a href=\"https://youtu.be/LOh-upcICvE\">Герман Ягодка</a></b> · 160 👁 · 17 мин\n└ отдыхаю\n\n<b><a href=\"https://youtu.be/HEu9QUjx1Z4\">Школа Сук</a></b> · 21 👁 · 2 ч 29 мин\n└ э",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
