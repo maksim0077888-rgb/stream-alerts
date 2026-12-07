@@ -49,19 +49,8 @@
     "peak": 255,
     "has_viewers": true,
     "title": "Lil Post решил что",
-    "thumb": "https://i.ytimg.com/vi/LN6ubsWZLFo/maxresdefault.jpg?v=73",
-    "viewers": 232
-   },
-   "-uhK1crHnsA": {
-    "vid": "-uhK1crHnsA",
-    "cid": "UCGZvpQlc9dMl30uqbx7scHA",
-    "name": "Рифляй",
-    "start": "2026-12-06T19:13:53Z",
-    "peak": 442,
-    "has_viewers": true,
-    "title": "прекрасный вечер с миледи",
-    "thumb": "https://i.ytimg.com/vi/-uhK1crHnsA/sddefault.jpg?v=6b15b3e7",
-    "viewers": 9
+    "thumb": "https://i.ytimg.com/vi/LN6ubsWZLFo/maxresdefault.jpg?v=76",
+    "viewers": 226
    },
    "b_IueO_3ahA": {
     "vid": "b_IueO_3ahA",
@@ -71,23 +60,11 @@
     "peak": 25,
     "has_viewers": true,
     "title": "да хз",
-    "thumb": "https://i.ytimg.com/vi/b_IueO_3ahA/maxresdefault.jpg?v=34",
-    "viewers": 3
+    "thumb": "https://i.ytimg.com/vi/b_IueO_3ahA/maxresdefault.jpg?v=37",
+    "viewers": 2
    }
   },
   "ended": [
-   {
-    "vid": "Fa676D-09hs",
-    "cid": "UCNGYRZ90q-Go600_RlUsyEg",
-    "name": "Ахиллес",
-    "start": "2026-12-05T18:47:57Z",
-    "peak": 89,
-    "has_viewers": true,
-    "title": "СЛАВА ГЕЙ",
-    "thumb": "https://i.ytimg.com/vi/Fa676D-09hs/maxresdefault.jpg?v=8c",
-    "viewers": 0,
-    "dur": "13 ч 27 мин"
-   },
    {
     "vid": "47wda8Vgxy0",
     "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
@@ -255,9 +232,21 @@
     "thumb": "https://i.ytimg.com/vi/zmUSSZLG-pc/maxresdefault.jpg?v=6",
     "viewers": 5,
     "dur": "23 мин"
+   },
+   {
+    "vid": "-uhK1crHnsA",
+    "cid": "UCGZvpQlc9dMl30uqbx7scHA",
+    "name": "Рифляй",
+    "start": "2026-12-06T19:13:53Z",
+    "peak": 442,
+    "has_viewers": true,
+    "title": "прекрасный вечер с миледи",
+    "thumb": "https://i.ytimg.com/vi/-uhK1crHnsA/sddefault.jpg?v=6b15b3e7",
+    "viewers": 9,
+    "dur": "1 ч 08 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 3</b>\n\n<b><a href=\"https://youtu.be/LN6ubsWZLFo\">Демон</a></b> · 232 👁 · 9 ч 35 мин\n└ Lil Post решил что\n\n<b><a href=\"https://youtu.be/-uhK1crHnsA\">Рифляй</a></b> · 9 👁 · 7 ч 31 мин\n└ прекрасный вечер с миледи\n\n<b><a href=\"https://youtu.be/b_IueO_3ahA\">Ахиллес</a></b> · 3 👁 · 4 ч 30 мин\n└ да хз",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/LN6ubsWZLFo\">Демон</a></b> · 226 👁 · 9 ч 50 мин\n└ Lil Post решил что\n\n<b><a href=\"https://youtu.be/b_IueO_3ahA\">Ахиллес</a></b> · 2 👁 · 4 ч 45 мин\n└ да хз",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
