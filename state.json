@@ -50,7 +50,7 @@
     "has_viewers": true,
     "title": "отдыхаю",
     "thumb": "https://i.ytimg.com/vi/LOh-upcICvE/maxresdefault.jpg?v=5d",
-    "viewers": 2
+    "viewers": 1
    },
    "ONCBnl788q4": {
     "vid": "ONCBnl788q4",
@@ -60,19 +60,19 @@
     "peak": 2003,
     "has_viewers": true,
     "title": "Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ",
-    "thumb": "https://i.ytimg.com/vi/ONCBnl788q4/maxresdefault.jpg?v=24",
-    "viewers": 897
+    "thumb": "https://i.ytimg.com/vi/ONCBnl788q4/maxresdefault.jpg?v=25",
+    "viewers": 104
    },
    "DEIzEiYJSoY": {
     "vid": "DEIzEiYJSoY",
     "cid": "UCNGYRZ90q-Go600_RlUsyEg",
     "name": "Ахиллес",
     "start": "2026-12-07T17:01:20Z",
-    "peak": 67,
+    "peak": 86,
     "has_viewers": true,
     "title": "МЕНЯ ЗАБИЛА МАТУШКА И БРОСИЛА ЭВЕЛИНА. СЛАВА ГЕЙ",
-    "thumb": "https://i.ytimg.com/vi/DEIzEiYJSoY/maxresdefault.jpg?v=24",
-    "viewers": 43
+    "thumb": "https://i.ytimg.com/vi/DEIzEiYJSoY/maxresdefault.jpg?v=27",
+    "viewers": 86
    },
    "nUGxMmsqMhQ": {
     "vid": "nUGxMmsqMhQ",
@@ -83,7 +83,18 @@
     "has_viewers": true,
     "title": "бельвьми",
     "thumb": "https://i.ytimg.com/vi/nUGxMmsqMhQ/maxresdefault.jpg?v=4",
-    "viewers": 8
+    "viewers": 3
+   },
+   "P8LDVLsCK6w": {
+    "vid": "P8LDVLsCK6w",
+    "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
+    "name": "Герман Ягодка",
+    "start": "2026-12-07T20:15:14Z",
+    "peak": 2,
+    "has_viewers": true,
+    "title": "Хари Кришна",
+    "thumb": "https://i.ytimg.com/vi/P8LDVLsCK6w/maxresdefault.jpg",
+    "viewers": 2
    }
   },
   "ended": [
@@ -268,7 +279,7 @@
     "dur": "6 ч 49 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 4</b>\n\n<b><a href=\"https://youtu.be/ONCBnl788q4\">Гундос</a></b> · 897 👁 · 2 ч 53 мин\n└ Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ\n\n<b><a href=\"https://youtu.be/DEIzEiYJSoY\">Ахиллес</a></b> · 43 👁 · 2 ч 59 мин\n└ МЕНЯ ЗАБИЛА МАТУШКА И БРОСИЛА ЭВЕЛИНА. СЛАВА ГЕЙ\n\n<b><a href=\"https://youtu.be/nUGxMmsqMhQ\">Герман Ягодка</a></b> · 8 👁 · 1 ч 49 мин\n└ бельвьми\n\n<b><a href=\"https://youtu.be/LOh-upcICvE\">Герман Ягодка</a></b> · 2 👁 · 10 ч 17 мин\n└ отдыхаю",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 5</b>\n\n<b><a href=\"https://youtu.be/ONCBnl788q4\">Гундос</a></b> · 104 👁 · 3 ч 08 мин\n└ Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ\n\n<b><a href=\"https://youtu.be/DEIzEiYJSoY\">Ахиллес</a></b> · 86 👁 · 3 ч 14 мин\n└ МЕНЯ ЗАБИЛА МАТУШКА И БРОСИЛА ЭВЕЛИНА. СЛАВА ГЕЙ\n\n<b><a href=\"https://youtu.be/nUGxMmsqMhQ\">Герман Ягодка</a></b> · 3 👁 · 2 ч 03 мин\n└ бельвьми\n\n<b><a href=\"https://youtu.be/P8LDVLsCK6w\">Герман Ягодка</a></b> · 2 👁 · 0 мин\n└ Хари Кришна\n\n<b><a href=\"https://youtu.be/LOh-upcICvE\">Герман Ягодка</a></b> · 1 👁 · 10 ч 32 мин\n└ отдыхаю",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
