@@ -40,32 +40,8 @@
  "day": "2026-12-08",
  "board": {
   "msg": 146,
-  "streams": {
-   "8Aoq3SVuq2U": {
-    "vid": "8Aoq3SVuq2U",
-    "cid": "UCNGYRZ90q-Go600_RlUsyEg",
-    "name": "Ахиллес",
-    "start": "2026-12-07T23:00:28Z",
-    "peak": 48,
-    "has_viewers": true,
-    "title": "flaco в прямом эфире!",
-    "thumb": "https://i.ytimg.com/vi/8Aoq3SVuq2U/maxresdefault.jpg?v=6b173a70",
-    "viewers": 43
-   }
-  },
+  "streams": {},
   "ended": [
-   {
-    "vid": "ZRQiJDHDhi8",
-    "cid": "UCCcEQ8Wwy8XliMS-vyXEyzw",
-    "name": "Депутат",
-    "start": "2026-12-07T10:03:48Z",
-    "peak": 1462,
-    "has_viewers": true,
-    "title": "Прямой эфир 07.12.2026",
-    "thumb": "https://i.ytimg.com/vi/ZRQiJDHDhi8/maxresdefault.jpg?v=6b167cf0",
-    "viewers": 37,
-    "dur": "3 ч 46 мин"
-   },
    {
     "vid": "4iu7e68aybs",
     "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
@@ -233,9 +209,21 @@
     "thumb": "https://i.ytimg.com/vi/nUGxMmsqMhQ/maxresdefault.jpg?v=4",
     "viewers": 1,
     "dur": "18 мин"
+   },
+   {
+    "vid": "8Aoq3SVuq2U",
+    "cid": "UCNGYRZ90q-Go600_RlUsyEg",
+    "name": "Ахиллес",
+    "start": "2026-12-07T23:00:28Z",
+    "peak": 48,
+    "has_viewers": true,
+    "title": "flaco в прямом эфире!",
+    "thumb": "https://i.ytimg.com/vi/8Aoq3SVuq2U/maxresdefault.jpg?v=6b173a70",
+    "viewers": 43,
+    "dur": "6 ч 22 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/8Aoq3SVuq2U\">Ахиллес</a></b> · 43 👁 · 6 ч 15 мин\n└ flaco в прямом эфире!",
+  "text": "⚫️ <b>Сейчас никого нет в эфире</b>",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
