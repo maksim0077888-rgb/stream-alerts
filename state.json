@@ -46,22 +46,22 @@
     "cid": "UCDxns5jCJ09P4zCe_Kpyblg",
     "name": "Демон",
     "start": "2026-12-08T11:10:31Z",
-    "peak": 500,
+    "peak": 517,
     "has_viewers": true,
     "title": "Lil Post порешал ЧТО",
-    "thumb": "https://i.ytimg.com/vi/ZdBg-Fhvjf0/maxresdefault.jpg?v=20",
-    "viewers": 441
+    "thumb": "https://i.ytimg.com/vi/ZdBg-Fhvjf0/maxresdefault.jpg?v=24",
+    "viewers": 517
    },
    "1qhFhglE_DM": {
     "vid": "1qhFhglE_DM",
     "cid": "UCbt5BCs0aUDgNwRaUnKtXwA",
     "name": "ПАПИЧ",
     "start": "2026-12-08T13:00:54Z",
-    "peak": 6623,
+    "peak": 6954,
     "has_viewers": true,
     "title": "Проэкт Микрозатык",
-    "thumb": "https://i.ytimg.com/vi/1qhFhglE_DM/maxresdefault.jpg?v=9",
-    "viewers": 6623
+    "thumb": "https://i.ytimg.com/vi/1qhFhglE_DM/maxresdefault.jpg?v=c",
+    "viewers": 6954
    }
   },
   "ended": [
@@ -246,7 +246,7 @@
     "dur": "2 ч 03 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/1qhFhglE_DM\">ПАПИЧ</a></b> · 6623 👁 · 44 мин\n└ Проэкт Микрозатык\n\n<b><a href=\"https://youtu.be/ZdBg-Fhvjf0\">Демон</a></b> · 441 👁 · 2 ч 34 мин\n└ Lil Post порешал ЧТО",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/1qhFhglE_DM\">ПАПИЧ</a></b> · 6954 👁 · 59 мин\n└ Проэкт Микрозатык\n\n<b><a href=\"https://youtu.be/ZdBg-Fhvjf0\">Демон</a></b> · 517 👁 · 2 ч 50 мин\n└ Lil Post порешал ЧТО",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
