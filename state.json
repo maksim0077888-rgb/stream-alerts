@@ -49,45 +49,22 @@
     "peak": 528,
     "has_viewers": true,
     "title": "Lil Post порешал ЧТО",
-    "thumb": "https://i.ytimg.com/vi/ZdBg-Fhvjf0/maxresdefault.jpg?v=32",
-    "viewers": 528
-   },
-   "1qhFhglE_DM": {
-    "vid": "1qhFhglE_DM",
-    "cid": "UCbt5BCs0aUDgNwRaUnKtXwA",
-    "name": "ПАПИЧ",
-    "start": "2026-12-08T13:00:54Z",
-    "peak": 7879,
-    "has_viewers": true,
-    "title": "Проэкт Микрозатык",
-    "thumb": "https://i.ytimg.com/vi/1qhFhglE_DM/maxresdefault.jpg?v=1b",
-    "viewers": 7568
+    "thumb": "https://i.ytimg.com/vi/ZdBg-Fhvjf0/maxresdefault.jpg?v=35",
+    "viewers": 498
    },
    "0haDlXfLsT8": {
     "vid": "0haDlXfLsT8",
     "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
     "name": "Гундос",
     "start": "2026-12-08T15:01:51Z",
-    "peak": 351,
+    "peak": 462,
     "has_viewers": true,
     "title": "Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ",
-    "thumb": "https://i.ytimg.com/vi/0haDlXfLsT8/maxresdefault.jpg?v=2",
-    "viewers": 351
+    "thumb": "https://i.ytimg.com/vi/0haDlXfLsT8/maxresdefault.jpg?v=5",
+    "viewers": 462
    }
   },
   "ended": [
-   {
-    "vid": "RTGiIVNbr0A",
-    "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
-    "name": "Гундос",
-    "start": "2026-12-07T14:20:30Z",
-    "peak": 1744,
-    "has_viewers": true,
-    "title": "УсадьбаТВ 2026-12-07",
-    "thumb": "https://i.ytimg.com/vi/RTGiIVNbr0A/maxresdefault.jpg?v=14",
-    "viewers": 1326,
-    "dur": "1 ч 25 мин"
-   },
    {
     "vid": "1V3dJps_VMg",
     "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
@@ -255,9 +232,21 @@
     "thumb": "https://i.ytimg.com/vi/65loHPznqs4/maxresdefault.jpg?v=17",
     "viewers": 598,
     "dur": "2 ч 03 мин"
+   },
+   {
+    "vid": "1qhFhglE_DM",
+    "cid": "UCbt5BCs0aUDgNwRaUnKtXwA",
+    "name": "ПАПИЧ",
+    "start": "2026-12-08T13:00:54Z",
+    "peak": 7879,
+    "has_viewers": true,
+    "title": "Проэкт Микрозатык",
+    "thumb": "https://i.ytimg.com/vi/1qhFhglE_DM/maxresdefault.jpg?v=1b",
+    "viewers": 7568,
+    "dur": "2 ч 29 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 3</b>\n\n<b><a href=\"https://youtu.be/1qhFhglE_DM\">ПАПИЧ</a></b> · 7568 👁 · 2 ч 14 мин\n└ Проэкт Микрозатык\n\n<b><a href=\"https://youtu.be/ZdBg-Fhvjf0\">Демон</a></b> · 528 👁 · 4 ч 04 мин\n└ Lil Post порешал ЧТО\n\n<b><a href=\"https://youtu.be/0haDlXfLsT8\">Гундос</a></b> · 351 👁 · 13 мин\n└ Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/ZdBg-Fhvjf0\">Демон</a></b> · 498 👁 · 4 ч 20 мин\n└ Lil Post порешал ЧТО\n\n<b><a href=\"https://youtu.be/0haDlXfLsT8\">Гундос</a></b> · 462 👁 · 28 мин\n└ Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
