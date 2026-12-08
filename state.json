@@ -41,65 +41,19 @@
  "board": {
   "msg": 146,
   "streams": {
-   "LOh-upcICvE": {
-    "vid": "LOh-upcICvE",
-    "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
-    "name": "Герман Ягодка",
-    "start": "2026-12-07T09:43:19Z",
-    "peak": 340,
-    "has_viewers": true,
-    "title": "отдыхаю",
-    "thumb": "https://i.ytimg.com/vi/LOh-upcICvE/maxresdefault.jpg?v=5d",
-    "viewers": 0
-   },
-   "nUGxMmsqMhQ": {
-    "vid": "nUGxMmsqMhQ",
-    "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
-    "name": "Герман Ягодка",
-    "start": "2026-12-07T18:11:39Z",
-    "peak": 89,
-    "has_viewers": true,
-    "title": "бельвьми",
-    "thumb": "https://i.ytimg.com/vi/nUGxMmsqMhQ/maxresdefault.jpg?v=4",
-    "viewers": 1
-   },
    "8Aoq3SVuq2U": {
     "vid": "8Aoq3SVuq2U",
     "cid": "UCNGYRZ90q-Go600_RlUsyEg",
     "name": "Ахиллес",
     "start": "2026-12-07T23:00:28Z",
-    "peak": 25,
+    "peak": 28,
     "has_viewers": true,
     "title": "flaco в прямом эфире!",
     "thumb": "https://i.ytimg.com/vi/8Aoq3SVuq2U/maxresdefault.jpg?v=6b173a70",
-    "viewers": 21
+    "viewers": 28
    }
   },
   "ended": [
-   {
-    "vid": "-uhK1crHnsA",
-    "cid": "UCGZvpQlc9dMl30uqbx7scHA",
-    "name": "Рифляй",
-    "start": "2026-12-06T19:13:53Z",
-    "peak": 442,
-    "has_viewers": true,
-    "title": "прекрасный вечер с миледи",
-    "thumb": "https://i.ytimg.com/vi/-uhK1crHnsA/sddefault.jpg?v=6b15b3e7",
-    "viewers": 9,
-    "dur": "1 ч 08 мин"
-   },
-   {
-    "vid": "b_IueO_3ahA",
-    "cid": "UCNGYRZ90q-Go600_RlUsyEg",
-    "name": "Ахиллес",
-    "start": "2026-12-06T22:15:09Z",
-    "peak": 25,
-    "has_viewers": true,
-    "title": "да хз",
-    "thumb": "https://i.ytimg.com/vi/b_IueO_3ahA/maxresdefault.jpg?v=46",
-    "viewers": 7,
-    "dur": "6 ч 01 мин"
-   },
    {
     "vid": "ZRQiJDHDhi8",
     "cid": "UCCcEQ8Wwy8XliMS-vyXEyzw",
@@ -255,9 +209,33 @@
     "thumb": "https://i.ytimg.com/vi/P8LDVLsCK6w/maxresdefault.jpg?v=16",
     "viewers": 254,
     "dur": "2 ч 00 мин"
+   },
+   {
+    "vid": "LOh-upcICvE",
+    "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
+    "name": "Герман Ягодка",
+    "start": "2026-12-07T09:43:19Z",
+    "peak": 340,
+    "has_viewers": true,
+    "title": "отдыхаю",
+    "thumb": "https://i.ytimg.com/vi/LOh-upcICvE/maxresdefault.jpg?v=5d",
+    "viewers": 0,
+    "dur": "8 ч 17 мин"
+   },
+   {
+    "vid": "nUGxMmsqMhQ",
+    "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
+    "name": "Герман Ягодка",
+    "start": "2026-12-07T18:11:39Z",
+    "peak": 89,
+    "has_viewers": true,
+    "title": "бельвьми",
+    "thumb": "https://i.ytimg.com/vi/nUGxMmsqMhQ/maxresdefault.jpg?v=4",
+    "viewers": 1,
+    "dur": "18 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 3</b>\n\n<b><a href=\"https://youtu.be/8Aoq3SVuq2U\">Ахиллес</a></b> · 21 👁 · 1 ч 45 мин\n└ flaco в прямом эфире!\n\n<b><a href=\"https://youtu.be/nUGxMmsqMhQ\">Герман Ягодка</a></b> · 1 👁 · 6 ч 33 мин\n└ бельвьми\n\n<b><a href=\"https://youtu.be/LOh-upcICvE\">Герман Ягодка</a></b> · 0 👁 · 15 ч 02 мин\n└ отдыхаю",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/8Aoq3SVuq2U\">Ахиллес</a></b> · 28 👁 · 2 ч 00 мин\n└ flaco в прямом эфире!",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
