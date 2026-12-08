@@ -41,17 +41,6 @@
  "board": {
   "msg": 146,
   "streams": {
-   "ZdBg-Fhvjf0": {
-    "vid": "ZdBg-Fhvjf0",
-    "cid": "UCDxns5jCJ09P4zCe_Kpyblg",
-    "name": "Демон",
-    "start": "2026-12-08T11:10:31Z",
-    "peak": 612,
-    "has_viewers": true,
-    "title": "Lil Post порешал ЧТО",
-    "thumb": "https://i.ytimg.com/vi/ZdBg-Fhvjf0/maxresdefault.jpg?v=6e",
-    "viewers": 326
-   },
    "0haDlXfLsT8": {
     "vid": "0haDlXfLsT8",
     "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
@@ -60,23 +49,11 @@
     "peak": 1060,
     "has_viewers": true,
     "title": "Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ",
-    "thumb": "https://i.ytimg.com/vi/0haDlXfLsT8/maxresdefault.jpg?v=3d",
-    "viewers": 717
+    "thumb": "https://i.ytimg.com/vi/0haDlXfLsT8/maxresdefault.jpg?v=40",
+    "viewers": 796
    }
   },
   "ended": [
-   {
-    "vid": "1V3dJps_VMg",
-    "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
-    "name": "Гундос",
-    "start": "2026-12-07T16:07:27Z",
-    "peak": 768,
-    "has_viewers": true,
-    "title": "УсадьбаТВ 2026-12-07",
-    "thumb": "https://i.ytimg.com/vi/1V3dJps_VMg/maxresdefault.jpg?v=3",
-    "viewers": 768,
-    "dur": "11 мин"
-   },
    {
     "vid": "HEu9QUjx1Z4",
     "cid": "UCxuWNVixWyudDP0j0SChQnw",
@@ -244,9 +221,21 @@
     "thumb": "https://i.ytimg.com/vi/1qhFhglE_DM/maxresdefault.jpg?v=1b",
     "viewers": 7568,
     "dur": "2 ч 29 мин"
+   },
+   {
+    "vid": "ZdBg-Fhvjf0",
+    "cid": "UCDxns5jCJ09P4zCe_Kpyblg",
+    "name": "Демон",
+    "start": "2026-12-08T11:10:31Z",
+    "peak": 612,
+    "has_viewers": true,
+    "title": "Lil Post порешал ЧТО",
+    "thumb": "https://i.ytimg.com/vi/ZdBg-Fhvjf0/maxresdefault.jpg?v=6e",
+    "viewers": 326,
+    "dur": "9 ч 18 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/0haDlXfLsT8\">Гундос</a></b> · 717 👁 · 5 ч 13 мин\n└ Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ\n\n<b><a href=\"https://youtu.be/ZdBg-Fhvjf0\">Демон</a></b> · 326 👁 · 9 ч 04 мин\n└ Lil Post порешал ЧТО",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/0haDlXfLsT8\">Гундос</a></b> · 796 👁 · 5 ч 28 мин\n└ Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
