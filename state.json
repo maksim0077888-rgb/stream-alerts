@@ -61,18 +61,18 @@
     "has_viewers": true,
     "title": "бельвьми",
     "thumb": "https://i.ytimg.com/vi/nUGxMmsqMhQ/maxresdefault.jpg?v=4",
-    "viewers": 1
+    "viewers": 0
    },
    "8Aoq3SVuq2U": {
     "vid": "8Aoq3SVuq2U",
     "cid": "UCNGYRZ90q-Go600_RlUsyEg",
     "name": "Ахиллес",
     "start": "2026-12-07T23:00:28Z",
-    "peak": 20,
+    "peak": 25,
     "has_viewers": true,
     "title": "flaco в прямом эфире!",
     "thumb": "https://i.ytimg.com/vi/8Aoq3SVuq2U/maxresdefault.jpg?v=6b173a70",
-    "viewers": 20
+    "viewers": 25
    }
   },
   "ended": [
@@ -257,7 +257,7 @@
     "dur": "2 ч 00 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 3</b>\n\n<b><a href=\"https://youtu.be/8Aoq3SVuq2U\">Ахиллес</a></b> · 20 👁 · 1 ч 15 мин\n└ flaco в прямом эфире!\n\n<b><a href=\"https://youtu.be/nUGxMmsqMhQ\">Герман Ягодка</a></b> · 1 👁 · 6 ч 03 мин\n└ бельвьми\n\n<b><a href=\"https://youtu.be/LOh-upcICvE\">Герман Ягодка</a></b> · 0 👁 · 14 ч 32 мин\n└ отдыхаю",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 3</b>\n\n<b><a href=\"https://youtu.be/8Aoq3SVuq2U\">Ахиллес</a></b> · 25 👁 · 1 ч 30 мин\n└ flaco в прямом эфире!\n\n<b><a href=\"https://youtu.be/LOh-upcICvE\">Герман Ягодка</a></b> · 0 👁 · 14 ч 47 мин\n└ отдыхаю\n\n<b><a href=\"https://youtu.be/nUGxMmsqMhQ\">Герман Ягодка</a></b> · 0 👁 · 6 ч 18 мин\n└ бельвьми",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
