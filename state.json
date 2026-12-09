@@ -41,53 +41,30 @@
  "board": {
   "msg": 146,
   "streams": {
-   "wgB4LvfrCNw": {
-    "vid": "wgB4LvfrCNw",
-    "cid": "UCbt5BCs0aUDgNwRaUnKtXwA",
-    "name": "ПАПИЧ",
-    "start": "2026-12-09T13:31:00Z",
-    "peak": 7098,
-    "has_viewers": true,
-    "title": "Когда Дропоид?",
-    "thumb": "https://i.ytimg.com/vi/wgB4LvfrCNw/maxresdefault.jpg?v=5e",
-    "viewers": 6135
-   },
    "TojGstke5VY": {
     "vid": "TojGstke5VY",
     "cid": "UCGZvpQlc9dMl30uqbx7scHA",
     "name": "Рифляй",
     "start": "2026-12-09T15:58:54Z",
-    "peak": 166,
+    "peak": 184,
     "has_viewers": true,
     "title": "Разговорный стрим под пивко",
     "thumb": "https://i.ytimg.com/vi/TojGstke5VY/maxresdefault.jpg?v=6b19794a",
-    "viewers": 166
+    "viewers": 184
    },
    "gOuINuxrTmc": {
     "vid": "gOuINuxrTmc",
     "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
     "name": "Гундос",
     "start": "2026-12-09T16:26:13Z",
-    "peak": 136,
+    "peak": 322,
     "has_viewers": true,
     "title": "УсадьбаТВ 2026-12-09",
-    "thumb": "https://i.ytimg.com/vi/gOuINuxrTmc/maxresdefault.jpg?v=2",
-    "viewers": 136
+    "thumb": "https://i.ytimg.com/vi/gOuINuxrTmc/maxresdefault.jpg?v=6",
+    "viewers": 322
    }
   },
   "ended": [
-   {
-    "vid": "DEIzEiYJSoY",
-    "cid": "UCNGYRZ90q-Go600_RlUsyEg",
-    "name": "Ахиллес",
-    "start": "2026-12-07T17:01:20Z",
-    "peak": 128,
-    "has_viewers": true,
-    "title": "МЕНЯ ЗАБИЛА МАТУШКА И БРОСИЛА ЭВЕЛИНА. СЛАВА ГЕЙ",
-    "thumb": "https://i.ytimg.com/vi/DEIzEiYJSoY/maxresdefault.jpg?v=2a",
-    "viewers": 128,
-    "dur": "3 ч 38 мин"
-   },
    {
     "vid": "Z7ka4wiades",
     "cid": "UCNGYRZ90q-Go600_RlUsyEg",
@@ -255,9 +232,21 @@
     "thumb": "https://i.ytimg.com/vi/BnsbaATkZW0/maxresdefault.jpg?v=25",
     "viewers": 5,
     "dur": "3 ч 11 мин"
+   },
+   {
+    "vid": "wgB4LvfrCNw",
+    "cid": "UCbt5BCs0aUDgNwRaUnKtXwA",
+    "name": "ПАПИЧ",
+    "start": "2026-12-09T13:31:00Z",
+    "peak": 7098,
+    "has_viewers": true,
+    "title": "Когда Дропоид?",
+    "thumb": "https://i.ytimg.com/vi/wgB4LvfrCNw/maxresdefault.jpg?v=5e",
+    "viewers": 6135,
+    "dur": "3 ч 13 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 3</b>\n\n<b><a href=\"https://youtu.be/wgB4LvfrCNw\">ПАПИЧ</a></b> · 6135 👁 · 2 ч 59 мин\n└ Когда Дропоид?\n\n<b><a href=\"https://youtu.be/TojGstke5VY\">Рифляй</a></b> · 166 👁 · 31 мин\n└ Разговорный стрим под пивко\n\n<b><a href=\"https://youtu.be/gOuINuxrTmc\">Гундос</a></b> · 136 👁 · 4 мин\n└ УсадьбаТВ 2026-12-09",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/gOuINuxrTmc\">Гундос</a></b> · 322 👁 · 19 мин\n└ УсадьбаТВ 2026-12-09\n\n<b><a href=\"https://youtu.be/TojGstke5VY\">Рифляй</a></b> · 184 👁 · 46 мин\n└ Разговорный стрим под пивко",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
