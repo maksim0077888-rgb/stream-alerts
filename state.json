@@ -50,18 +50,29 @@
     "has_viewers": true,
     "title": "Разговорный стрим под пивко",
     "thumb": "https://i.ytimg.com/vi/TojGstke5VY/maxresdefault.jpg?v=6b19794a",
-    "viewers": 137
+    "viewers": 104
    },
    "y4yWAAnXFlE": {
     "vid": "y4yWAAnXFlE",
     "cid": "UC3pO5gXAlD9FQdHNbu7gTtQ",
     "name": "Федук",
     "start": "2026-12-09T21:56:11Z",
-    "peak": 10,
+    "peak": 14,
     "has_viewers": true,
     "title": "ФРАНЦУЗСКОЕ КИНО 7",
-    "thumb": "https://i.ytimg.com/vi/y4yWAAnXFlE/maxresdefault.jpg?v=1",
-    "viewers": 10
+    "thumb": "https://i.ytimg.com/vi/y4yWAAnXFlE/maxresdefault.jpg?v=4",
+    "viewers": 14
+   },
+   "i8IDEbxO4CQ": {
+    "vid": "i8IDEbxO4CQ",
+    "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
+    "name": "Гундос",
+    "start": "2026-12-09T22:04:13Z",
+    "peak": 78,
+    "has_viewers": true,
+    "title": "УсадьбаТВ 2026-12-09",
+    "thumb": "https://i.ytimg.com/vi/i8IDEbxO4CQ/maxresdefault.jpg?v=2",
+    "viewers": 78
    }
   },
   "ended": [
@@ -246,7 +257,7 @@
     "dur": "49 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/TojGstke5VY\">Рифляй</a></b> · 137 👁 · 6 ч 01 мин\n└ Разговорный стрим под пивко\n\n<b><a href=\"https://youtu.be/y4yWAAnXFlE\">Федук</a></b> · 10 👁 · 4 мин\n└ ФРАНЦУЗСКОЕ КИНО 7",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 3</b>\n\n<b><a href=\"https://youtu.be/TojGstke5VY\">Рифляй</a></b> · 104 👁 · 6 ч 16 мин\n└ Разговорный стрим под пивко\n\n<b><a href=\"https://youtu.be/i8IDEbxO4CQ\">Гундос</a></b> · 78 👁 · 11 мин\n└ УсадьбаТВ 2026-12-09\n\n<b><a href=\"https://youtu.be/y4yWAAnXFlE\">Федук</a></b> · 14 👁 · 19 мин\n└ ФРАНЦУЗСКОЕ КИНО 7",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
