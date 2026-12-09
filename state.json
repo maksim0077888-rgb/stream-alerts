@@ -50,33 +50,10 @@
     "has_viewers": true,
     "title": "Разговорный стрим под пивко",
     "thumb": "https://i.ytimg.com/vi/TojGstke5VY/maxresdefault.jpg?v=6b19794a",
-    "viewers": 134
-   },
-   "AYztYGnLNjA": {
-    "vid": "AYztYGnLNjA",
-    "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
-    "name": "Гундос",
-    "start": "2026-12-09T17:19:37Z",
-    "peak": 479,
-    "has_viewers": true,
-    "title": "УсадьбаТВ 2026-12-09",
-    "thumb": "https://i.ytimg.com/vi/AYztYGnLNjA/maxresdefault.jpg?v=a",
-    "viewers": 479
+    "viewers": 128
    }
   },
   "ended": [
-   {
-    "vid": "ONCBnl788q4",
-    "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
-    "name": "Гундос",
-    "start": "2026-12-07T17:06:44Z",
-    "peak": 2003,
-    "has_viewers": true,
-    "title": "Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ",
-    "thumb": "https://i.ytimg.com/vi/ONCBnl788q4/maxresdefault.jpg?v=25",
-    "viewers": 53,
-    "dur": "5 ч 08 мин"
-   },
    {
     "vid": "P8LDVLsCK6w",
     "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
@@ -244,9 +221,21 @@
     "thumb": "https://i.ytimg.com/vi/gOuINuxrTmc/maxresdefault.jpg?v=a",
     "viewers": 422,
     "dur": "44 мин"
+   },
+   {
+    "vid": "AYztYGnLNjA",
+    "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
+    "name": "Гундос",
+    "start": "2026-12-09T17:19:37Z",
+    "peak": 479,
+    "has_viewers": true,
+    "title": "УсадьбаТВ 2026-12-09",
+    "thumb": "https://i.ytimg.com/vi/AYztYGnLNjA/maxresdefault.jpg?v=a",
+    "viewers": 479,
+    "dur": "49 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/AYztYGnLNjA\">Гундос</a></b> · 479 👁 · 41 мин\n└ УсадьбаТВ 2026-12-09\n\n<b><a href=\"https://youtu.be/TojGstke5VY\">Рифляй</a></b> · 134 👁 · 2 ч 01 мин\n└ Разговорный стрим под пивко",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/TojGstke5VY\">Рифляй</a></b> · 128 👁 · 2 ч 16 мин\n└ Разговорный стрим под пивко",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
