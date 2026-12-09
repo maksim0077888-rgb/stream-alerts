@@ -49,19 +49,19 @@
     "peak": 43,
     "has_viewers": true,
     "title": "ФРАНЦУЗСКОЕ КИНО 6",
-    "thumb": "https://i.ytimg.com/vi/BnsbaATkZW0/maxresdefault.jpg?v=7",
-    "viewers": 31
+    "thumb": "https://i.ytimg.com/vi/BnsbaATkZW0/maxresdefault.jpg?v=a",
+    "viewers": 33
    },
    "wgB4LvfrCNw": {
     "vid": "wgB4LvfrCNw",
     "cid": "UCbt5BCs0aUDgNwRaUnKtXwA",
     "name": "ПАПИЧ",
     "start": "2026-12-09T13:31:00Z",
-    "peak": 4415,
+    "peak": 5360,
     "has_viewers": true,
     "title": "Когда Дропоид?",
-    "thumb": "https://i.ytimg.com/vi/wgB4LvfrCNw/maxresdefault.jpg?v=9",
-    "viewers": 4415
+    "thumb": "https://i.ytimg.com/vi/wgB4LvfrCNw/maxresdefault.jpg?v=12",
+    "viewers": 5360
    }
   },
   "ended": [
@@ -246,7 +246,7 @@
     "dur": "2 ч 18 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/wgB4LvfrCNw\">ПАПИЧ</a></b> · 4415 👁 · 14 мин\n└ Когда Дропоид?\n\n<b><a href=\"https://youtu.be/BnsbaATkZW0\">Федук</a></b> · 31 👁 · 35 мин\n└ ФРАНЦУЗСКОЕ КИНО 6",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/wgB4LvfrCNw\">ПАПИЧ</a></b> · 5360 👁 · 29 мин\n└ Когда Дропоид?\n\n<b><a href=\"https://youtu.be/BnsbaATkZW0\">Федук</a></b> · 33 👁 · 51 мин\n└ ФРАНЦУЗСКОЕ КИНО 6",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
