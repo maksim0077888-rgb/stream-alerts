@@ -49,8 +49,8 @@
     "peak": 43,
     "has_viewers": true,
     "title": "ФРАНЦУЗСКОЕ КИНО 6",
-    "thumb": "https://i.ytimg.com/vi/BnsbaATkZW0/maxresdefault.jpg?v=22",
-    "viewers": 7
+    "thumb": "https://i.ytimg.com/vi/BnsbaATkZW0/maxresdefault.jpg?v=25",
+    "viewers": 5
    },
    "wgB4LvfrCNw": {
     "vid": "wgB4LvfrCNw",
@@ -60,45 +60,22 @@
     "peak": 7098,
     "has_viewers": true,
     "title": "Когда Дропоид?",
-    "thumb": "https://i.ytimg.com/vi/wgB4LvfrCNw/maxresdefault.jpg?v=51",
-    "viewers": 6182
-   },
-   "69VCBeppuRI": {
-    "vid": "69VCBeppuRI",
-    "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
-    "name": "Гундос",
-    "start": "2026-12-09T14:04:25Z",
-    "peak": 767,
-    "has_viewers": true,
-    "title": "Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ",
-    "thumb": "https://i.ytimg.com/vi/69VCBeppuRI/maxresdefault.jpg?v=18",
-    "viewers": 710
+    "thumb": "https://i.ytimg.com/vi/wgB4LvfrCNw/maxresdefault.jpg?v=57",
+    "viewers": 6246
    },
    "TojGstke5VY": {
     "vid": "TojGstke5VY",
     "cid": "UCGZvpQlc9dMl30uqbx7scHA",
     "name": "Рифляй",
     "start": "2026-12-09T15:58:54Z",
-    "peak": 42,
+    "peak": 125,
     "has_viewers": true,
     "title": "Разговорный стрим под пивко",
     "thumb": "https://i.ytimg.com/vi/TojGstke5VY/maxresdefault.jpg?v=6b19794a",
-    "viewers": 42
+    "viewers": 125
    }
   },
   "ended": [
-   {
-    "vid": "LN6ubsWZLFo",
-    "cid": "UCDxns5jCJ09P4zCe_Kpyblg",
-    "name": "Демон",
-    "start": "2026-12-06T17:09:56Z",
-    "peak": 423,
-    "has_viewers": true,
-    "title": "Lil Post решил что",
-    "thumb": "https://i.ytimg.com/vi/LN6ubsWZLFo/maxresdefault.jpg?v=121",
-    "viewers": 319,
-    "dur": "24 ч 06 мин"
-   },
    {
     "vid": "jtiG1flAzdw",
     "cid": "UCxuWNVixWyudDP0j0SChQnw",
@@ -266,9 +243,21 @@
     "thumb": "https://i.ytimg.com/vi/G5cxs2xMzEk/maxresdefault.jpg?v=18",
     "viewers": 691,
     "dur": "2 ч 18 мин"
+   },
+   {
+    "vid": "69VCBeppuRI",
+    "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
+    "name": "Гундос",
+    "start": "2026-12-09T14:04:25Z",
+    "peak": 767,
+    "has_viewers": true,
+    "title": "Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ",
+    "thumb": "https://i.ytimg.com/vi/69VCBeppuRI/maxresdefault.jpg?v=18",
+    "viewers": 710,
+    "dur": "2 ч 09 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 4</b>\n\n<b><a href=\"https://youtu.be/wgB4LvfrCNw\">ПАПИЧ</a></b> · 6182 👁 · 2 ч 29 мин\n└ Когда Дропоид?\n\n<b><a href=\"https://youtu.be/69VCBeppuRI\">Гундос</a></b> · 710 👁 · 1 ч 56 мин\n└ Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ\n\n<b><a href=\"https://youtu.be/TojGstke5VY\">Рифляй</a></b> · 42 👁 · 1 мин\n└ Разговорный стрим под пивко\n\n<b><a href=\"https://youtu.be/BnsbaATkZW0\">Федук</a></b> · 7 👁 · 2 ч 51 мин\n└ ФРАНЦУЗСКОЕ КИНО 6",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 3</b>\n\n<b><a href=\"https://youtu.be/wgB4LvfrCNw\">ПАПИЧ</a></b> · 6246 👁 · 2 ч 44 мин\n└ Когда Дропоид?\n\n<b><a href=\"https://youtu.be/TojGstke5VY\">Рифляй</a></b> · 125 👁 · 16 мин\n└ Разговорный стрим под пивко\n\n<b><a href=\"https://youtu.be/BnsbaATkZW0\">Федук</a></b> · 5 👁 · 3 ч 05 мин\n└ ФРАНЦУЗСКОЕ КИНО 6",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
