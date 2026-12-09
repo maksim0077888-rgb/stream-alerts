@@ -41,17 +41,6 @@
  "board": {
   "msg": 146,
   "streams": {
-   "0haDlXfLsT8": {
-    "vid": "0haDlXfLsT8",
-    "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
-    "name": "Гундос",
-    "start": "2026-12-08T15:01:51Z",
-    "peak": 1060,
-    "has_viewers": true,
-    "title": "Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ",
-    "thumb": "https://i.ytimg.com/vi/0haDlXfLsT8/maxresdefault.jpg?v=88",
-    "viewers": 329
-   },
    "Mv2R_-ekbHE": {
     "vid": "Mv2R_-ekbHE",
     "cid": "UCDxns5jCJ09P4zCe_Kpyblg",
@@ -60,23 +49,11 @@
     "peak": 238,
     "has_viewers": true,
     "title": "Лил Пост -  су*а смог решить е*учий вопрос",
-    "thumb": "https://i.ytimg.com/vi/Mv2R_-ekbHE/maxresdefault.jpg?v=44",
-    "viewers": 32
+    "thumb": "https://i.ytimg.com/vi/Mv2R_-ekbHE/maxresdefault.jpg?v=47",
+    "viewers": 38
    }
   },
   "ended": [
-   {
-    "vid": "HEu9QUjx1Z4",
-    "cid": "UCxuWNVixWyudDP0j0SChQnw",
-    "name": "Школа Сук",
-    "start": "2026-12-07T07:31:10Z",
-    "peak": 37,
-    "has_viewers": true,
-    "title": "э",
-    "thumb": "https://i.ytimg.com/vi/HEu9QUjx1Z4/maxresdefault.jpg?v=24",
-    "viewers": 0,
-    "dur": "3 ч 05 мин"
-   },
    {
     "vid": "xun79MSNd1Q",
     "cid": "UCNGYRZ90q-Go600_RlUsyEg",
@@ -244,9 +221,21 @@
     "thumb": "https://i.ytimg.com/vi/ZdBg-Fhvjf0/maxresdefault.jpg?v=6e",
     "viewers": 326,
     "dur": "9 ч 18 мин"
+   },
+   {
+    "vid": "0haDlXfLsT8",
+    "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
+    "name": "Гундос",
+    "start": "2026-12-08T15:01:51Z",
+    "peak": 1060,
+    "has_viewers": true,
+    "title": "Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ",
+    "thumb": "https://i.ytimg.com/vi/0haDlXfLsT8/maxresdefault.jpg?v=88",
+    "viewers": 329,
+    "dur": "11 ч 38 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/0haDlXfLsT8\">Гундос</a></b> · 329 👁 · 11 ч 28 мин\n└ Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ\n\n<b><a href=\"https://youtu.be/Mv2R_-ekbHE\">Демон</a></b> · 32 👁 · 5 ч 38 мин\n└ Лил Пост -  су*а смог решить е*учий вопрос",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/Mv2R_-ekbHE\">Демон</a></b> · 38 👁 · 5 ч 52 мин\n└ Лил Пост -  су*а смог решить е*учий вопрос",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
