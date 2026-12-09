@@ -50,18 +50,18 @@
     "has_viewers": true,
     "title": "Разговорный стрим под пивко",
     "thumb": "https://i.ytimg.com/vi/TojGstke5VY/maxresdefault.jpg?v=6b19794a",
-    "viewers": 180
+    "viewers": 102
    },
    "AYztYGnLNjA": {
     "vid": "AYztYGnLNjA",
     "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
     "name": "Гундос",
     "start": "2026-12-09T17:19:37Z",
-    "peak": 235,
+    "peak": 391,
     "has_viewers": true,
     "title": "УсадьбаТВ 2026-12-09",
-    "thumb": "https://i.ytimg.com/vi/AYztYGnLNjA/maxresdefault.jpg?v=3",
-    "viewers": 235
+    "thumb": "https://i.ytimg.com/vi/AYztYGnLNjA/maxresdefault.jpg?v=7",
+    "viewers": 391
    }
   },
   "ended": [
@@ -246,7 +246,7 @@
     "dur": "44 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/AYztYGnLNjA\">Гундос</a></b> · 235 👁 · 11 мин\n└ УсадьбаТВ 2026-12-09\n\n<b><a href=\"https://youtu.be/TojGstke5VY\">Рифляй</a></b> · 180 👁 · 1 ч 31 мин\n└ Разговорный стрим под пивко",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/AYztYGnLNjA\">Гундос</a></b> · 391 👁 · 25 мин\n└ УсадьбаТВ 2026-12-09\n\n<b><a href=\"https://youtu.be/TojGstke5VY\">Рифляй</a></b> · 102 👁 · 1 ч 46 мин\n└ Разговорный стрим под пивко",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
