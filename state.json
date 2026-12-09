@@ -41,17 +41,6 @@
  "board": {
   "msg": 146,
   "streams": {
-   "BnsbaATkZW0": {
-    "vid": "BnsbaATkZW0",
-    "cid": "UC3pO5gXAlD9FQdHNbu7gTtQ",
-    "name": "Федук",
-    "start": "2026-12-09T13:09:34Z",
-    "peak": 43,
-    "has_viewers": true,
-    "title": "ФРАНЦУЗСКОЕ КИНО 6",
-    "thumb": "https://i.ytimg.com/vi/BnsbaATkZW0/maxresdefault.jpg?v=25",
-    "viewers": 5
-   },
    "wgB4LvfrCNw": {
     "vid": "wgB4LvfrCNw",
     "cid": "UCbt5BCs0aUDgNwRaUnKtXwA",
@@ -60,34 +49,33 @@
     "peak": 7098,
     "has_viewers": true,
     "title": "Когда Дропоид?",
-    "thumb": "https://i.ytimg.com/vi/wgB4LvfrCNw/maxresdefault.jpg?v=57",
-    "viewers": 6246
+    "thumb": "https://i.ytimg.com/vi/wgB4LvfrCNw/maxresdefault.jpg?v=5e",
+    "viewers": 6135
    },
    "TojGstke5VY": {
     "vid": "TojGstke5VY",
     "cid": "UCGZvpQlc9dMl30uqbx7scHA",
     "name": "Рифляй",
     "start": "2026-12-09T15:58:54Z",
-    "peak": 125,
+    "peak": 166,
     "has_viewers": true,
     "title": "Разговорный стрим под пивко",
     "thumb": "https://i.ytimg.com/vi/TojGstke5VY/maxresdefault.jpg?v=6b19794a",
-    "viewers": 125
+    "viewers": 166
+   },
+   "gOuINuxrTmc": {
+    "vid": "gOuINuxrTmc",
+    "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
+    "name": "Гундос",
+    "start": "2026-12-09T16:26:13Z",
+    "peak": 136,
+    "has_viewers": true,
+    "title": "УсадьбаТВ 2026-12-09",
+    "thumb": "https://i.ytimg.com/vi/gOuINuxrTmc/maxresdefault.jpg?v=2",
+    "viewers": 136
    }
   },
   "ended": [
-   {
-    "vid": "jtiG1flAzdw",
-    "cid": "UCxuWNVixWyudDP0j0SChQnw",
-    "name": "Школа Сук",
-    "start": "2026-12-07T10:37:06Z",
-    "peak": 16,
-    "has_viewers": true,
-    "title": "э",
-    "thumb": "https://i.ytimg.com/vi/jtiG1flAzdw/maxresdefault.jpg?v=4f",
-    "viewers": 9,
-    "dur": "6 ч 49 мин"
-   },
    {
     "vid": "DEIzEiYJSoY",
     "cid": "UCNGYRZ90q-Go600_RlUsyEg",
@@ -255,9 +243,21 @@
     "thumb": "https://i.ytimg.com/vi/69VCBeppuRI/maxresdefault.jpg?v=18",
     "viewers": 710,
     "dur": "2 ч 09 мин"
+   },
+   {
+    "vid": "BnsbaATkZW0",
+    "cid": "UC3pO5gXAlD9FQdHNbu7gTtQ",
+    "name": "Федук",
+    "start": "2026-12-09T13:09:34Z",
+    "peak": 43,
+    "has_viewers": true,
+    "title": "ФРАНЦУЗСКОЕ КИНО 6",
+    "thumb": "https://i.ytimg.com/vi/BnsbaATkZW0/maxresdefault.jpg?v=25",
+    "viewers": 5,
+    "dur": "3 ч 11 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 3</b>\n\n<b><a href=\"https://youtu.be/wgB4LvfrCNw\">ПАПИЧ</a></b> · 6246 👁 · 2 ч 44 мин\n└ Когда Дропоид?\n\n<b><a href=\"https://youtu.be/TojGstke5VY\">Рифляй</a></b> · 125 👁 · 16 мин\n└ Разговорный стрим под пивко\n\n<b><a href=\"https://youtu.be/BnsbaATkZW0\">Федук</a></b> · 5 👁 · 3 ч 05 мин\n└ ФРАНЦУЗСКОЕ КИНО 6",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 3</b>\n\n<b><a href=\"https://youtu.be/wgB4LvfrCNw\">ПАПИЧ</a></b> · 6135 👁 · 2 ч 59 мин\n└ Когда Дропоид?\n\n<b><a href=\"https://youtu.be/TojGstke5VY\">Рифляй</a></b> · 166 👁 · 31 мин\n└ Разговорный стрим под пивко\n\n<b><a href=\"https://youtu.be/gOuINuxrTmc\">Гундос</a></b> · 136 👁 · 4 мин\n└ УсадьбаТВ 2026-12-09",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
