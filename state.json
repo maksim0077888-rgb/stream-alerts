@@ -40,7 +40,19 @@
  "day": "2026-12-09",
  "board": {
   "msg": 146,
-  "streams": {},
+  "streams": {
+   "BnsbaATkZW0": {
+    "vid": "BnsbaATkZW0",
+    "cid": "UC3pO5gXAlD9FQdHNbu7gTtQ",
+    "name": "Федук",
+    "start": "2026-12-09T13:09:34Z",
+    "peak": 23,
+    "has_viewers": true,
+    "title": "ФРАНЦУЗСКОЕ КИНО 6",
+    "thumb": "https://i.ytimg.com/vi/BnsbaATkZW0/maxresdefault.jpg?v=1",
+    "viewers": 23
+   }
+  },
   "ended": [
    {
     "vid": "LN6ubsWZLFo",
@@ -223,7 +235,7 @@
     "dur": "2 ч 18 мин"
    }
   ],
-  "text": "⚫️ <b>Сейчас никого нет в эфире</b>",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/BnsbaATkZW0\">Федук</a></b> · 23 👁 · 5 мин\n└ ФРАНЦУЗСКОЕ КИНО 6",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
