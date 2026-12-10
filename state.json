@@ -49,8 +49,8 @@
     "peak": 14,
     "has_viewers": true,
     "title": "ФРАНЦУЗСКОЕ КИНО 9",
-    "thumb": "https://i.ytimg.com/vi/s9VX2KWxlnU/maxresdefault.jpg?v=4f",
-    "viewers": 4
+    "thumb": "https://i.ytimg.com/vi/s9VX2KWxlnU/maxresdefault.jpg?v=52",
+    "viewers": 1
    },
    "ZwS1CR_6HUM": {
     "vid": "ZwS1CR_6HUM",
@@ -61,7 +61,7 @@
     "has_viewers": true,
     "title": "У линукса",
     "thumb": "https://i.ytimg.com/vi/ZwS1CR_6HUM/maxresdefault.jpg?v=1",
-    "viewers": 3
+    "viewers": 0
    },
    "RrpU4qm0GuM": {
     "vid": "RrpU4qm0GuM",
@@ -72,7 +72,7 @@
     "has_viewers": true,
     "title": "Прямой эфир 10.12.2026",
     "thumb": "https://i.ytimg.com/vi/RrpU4qm0GuM/maxresdefault.jpg?v=6b1aa3a5",
-    "viewers": 28
+    "viewers": 26
    },
    "mFTysXenURI": {
     "vid": "mFTysXenURI",
@@ -82,8 +82,8 @@
     "peak": 688,
     "has_viewers": true,
     "title": "УсадьбаТВ 2026-12-10",
-    "thumb": "https://i.ytimg.com/vi/mFTysXenURI/maxresdefault.jpg?v=3",
-    "viewers": 688
+    "thumb": "https://i.ytimg.com/vi/mFTysXenURI/maxresdefault.jpg?v=6",
+    "viewers": 543
    }
   },
   "ended": [
@@ -268,7 +268,7 @@
     "dur": "19 ч 27 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 4</b>\n\n<b><a href=\"https://youtu.be/mFTysXenURI\">Гундос</a></b> · 688 👁 · 11 мин\n└ УсадьбаТВ 2026-12-10\n\n<b><a href=\"https://youtu.be/RrpU4qm0GuM\">Депутат</a></b> · 28 👁 · 3 ч 41 мин\n└ Прямой эфир 10.12.2026\n\n<b><a href=\"https://youtu.be/s9VX2KWxlnU\">Федук</a></b> · 4 👁 · 6 ч 34 мин\n└ ФРАНЦУЗСКОЕ КИНО 9\n\n<b><a href=\"https://youtu.be/ZwS1CR_6HUM\">Дон Грязь</a></b> · 3 👁 · 5 ч 54 мин\n└ У линукса",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 4</b>\n\n<b><a href=\"https://youtu.be/mFTysXenURI\">Гундос</a></b> · 543 👁 · 26 мин\n└ УсадьбаТВ 2026-12-10\n\n<b><a href=\"https://youtu.be/RrpU4qm0GuM\">Депутат</a></b> · 26 👁 · 3 ч 56 мин\n└ Прямой эфир 10.12.2026\n\n<b><a href=\"https://youtu.be/s9VX2KWxlnU\">Федук</a></b> · 1 👁 · 6 ч 49 мин\n└ ФРАНЦУЗСКОЕ КИНО 9\n\n<b><a href=\"https://youtu.be/ZwS1CR_6HUM\">Дон Грязь</a></b> · 0 👁 · 6 ч 09 мин\n└ У линукса",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
