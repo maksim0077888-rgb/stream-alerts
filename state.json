@@ -49,8 +49,8 @@
     "peak": 877,
     "has_viewers": true,
     "title": "УсадьбаТВ 2026-12-09",
-    "thumb": "https://i.ytimg.com/vi/i8IDEbxO4CQ/maxresdefault.jpg?v=c2",
-    "viewers": 877
+    "thumb": "https://i.ytimg.com/vi/i8IDEbxO4CQ/maxresdefault.jpg?v=c7",
+    "viewers": 873
    },
    "s9VX2KWxlnU": {
     "vid": "s9VX2KWxlnU",
@@ -60,8 +60,8 @@
     "peak": 13,
     "has_viewers": true,
     "title": "ФРАНЦУЗСКОЕ КИНО 9",
-    "thumb": "https://i.ytimg.com/vi/s9VX2KWxlnU/maxresdefault.jpg?v=21",
-    "viewers": 1
+    "thumb": "https://i.ytimg.com/vi/s9VX2KWxlnU/maxresdefault.jpg?v=25",
+    "viewers": 2
    },
    "ZwS1CR_6HUM": {
     "vid": "ZwS1CR_6HUM",
@@ -72,7 +72,18 @@
     "has_viewers": true,
     "title": "У линукса",
     "thumb": "https://i.ytimg.com/vi/ZwS1CR_6HUM/maxresdefault.jpg?v=1",
-    "viewers": 2
+    "viewers": 3
+   },
+   "RrpU4qm0GuM": {
+    "vid": "RrpU4qm0GuM",
+    "cid": "UCCcEQ8Wwy8XliMS-vyXEyzw",
+    "name": "Депутат",
+    "start": "2026-12-10T14:04:11Z",
+    "peak": 17,
+    "has_viewers": true,
+    "title": "Прямой эфир 10.12.2026",
+    "thumb": "https://i.ytimg.com/vi/RrpU4qm0GuM/maxresdefault.jpg?v=6b1aa3a5",
+    "viewers": 17
    }
   },
   "ended": [
@@ -257,7 +268,7 @@
     "dur": "2 ч 02 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 3</b>\n\n<b><a href=\"https://youtu.be/i8IDEbxO4CQ\">Гундос</a></b> · 877 👁 · 15 ч 56 мин\n└ УсадьбаТВ 2026-12-09\n\n<b><a href=\"https://youtu.be/ZwS1CR_6HUM\">Дон Грязь</a></b> · 2 👁 · 2 ч 10 мин\n└ У линукса\n\n<b><a href=\"https://youtu.be/s9VX2KWxlnU\">Федук</a></b> · 1 👁 · 2 ч 49 мин\n└ ФРАНЦУЗСКОЕ КИНО 9",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 4</b>\n\n<b><a href=\"https://youtu.be/i8IDEbxO4CQ\">Гундос</a></b> · 873 👁 · 16 ч 11 мин\n└ УсадьбаТВ 2026-12-09\n\n<b><a href=\"https://youtu.be/RrpU4qm0GuM\">Депутат</a></b> · 17 👁 · 11 мин\n└ Прямой эфир 10.12.2026\n\n<b><a href=\"https://youtu.be/ZwS1CR_6HUM\">Дон Грязь</a></b> · 3 👁 · 2 ч 24 мин\n└ У линукса\n\n<b><a href=\"https://youtu.be/s9VX2KWxlnU\">Федук</a></b> · 2 👁 · 3 ч 04 мин\n└ ФРАНЦУЗСКОЕ КИНО 9",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
