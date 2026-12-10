@@ -41,17 +41,6 @@
  "board": {
   "msg": 146,
   "streams": {
-   "s9VX2KWxlnU": {
-    "vid": "s9VX2KWxlnU",
-    "cid": "UC3pO5gXAlD9FQdHNbu7gTtQ",
-    "name": "Федук",
-    "start": "2026-12-10T11:10:58Z",
-    "peak": 14,
-    "has_viewers": true,
-    "title": "ФРАНЦУЗСКОЕ КИНО 9",
-    "thumb": "https://i.ytimg.com/vi/s9VX2KWxlnU/maxresdefault.jpg?v=55",
-    "viewers": 2
-   },
    "ZwS1CR_6HUM": {
     "vid": "ZwS1CR_6HUM",
     "cid": "UCcUNTjgQSJU_u1ijq7IkQdw",
@@ -61,7 +50,7 @@
     "has_viewers": true,
     "title": "У линукса",
     "thumb": "https://i.ytimg.com/vi/ZwS1CR_6HUM/maxresdefault.jpg?v=1",
-    "viewers": 1
+    "viewers": 2
    },
    "RrpU4qm0GuM": {
     "vid": "RrpU4qm0GuM",
@@ -72,33 +61,21 @@
     "has_viewers": true,
     "title": "Прямой эфир 10.12.2026",
     "thumb": "https://i.ytimg.com/vi/RrpU4qm0GuM/maxresdefault.jpg?v=6b1aa3a5",
-    "viewers": 25
+    "viewers": 33
    },
    "mFTysXenURI": {
     "vid": "mFTysXenURI",
     "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
     "name": "Гундос",
     "start": "2026-12-10T17:34:22Z",
-    "peak": 688,
+    "peak": 895,
     "has_viewers": true,
     "title": "УсадьбаТВ 2026-12-10",
-    "thumb": "https://i.ytimg.com/vi/mFTysXenURI/maxresdefault.jpg?v=9",
-    "viewers": 529
+    "thumb": "https://i.ytimg.com/vi/mFTysXenURI/maxresdefault.jpg?v=f",
+    "viewers": 895
    }
   },
   "ended": [
-   {
-    "vid": "1qhFhglE_DM",
-    "cid": "UCbt5BCs0aUDgNwRaUnKtXwA",
-    "name": "ПАПИЧ",
-    "start": "2026-12-08T13:00:54Z",
-    "peak": 7879,
-    "has_viewers": true,
-    "title": "Проэкт Микрозатык",
-    "thumb": "https://i.ytimg.com/vi/1qhFhglE_DM/maxresdefault.jpg?v=1b",
-    "viewers": 7568,
-    "dur": "2 ч 29 мин"
-   },
    {
     "vid": "ZdBg-Fhvjf0",
     "cid": "UCDxns5jCJ09P4zCe_Kpyblg",
@@ -266,9 +243,21 @@
     "thumb": "https://i.ytimg.com/vi/i8IDEbxO4CQ/maxresdefault.jpg?v=f2",
     "viewers": 1313,
     "dur": "19 ч 27 мин"
+   },
+   {
+    "vid": "s9VX2KWxlnU",
+    "cid": "UC3pO5gXAlD9FQdHNbu7gTtQ",
+    "name": "Федук",
+    "start": "2026-12-10T11:10:58Z",
+    "peak": 14,
+    "has_viewers": true,
+    "title": "ФРАНЦУЗСКОЕ КИНО 9",
+    "thumb": "https://i.ytimg.com/vi/s9VX2KWxlnU/maxresdefault.jpg?v=55",
+    "viewers": 2,
+    "dur": "7 ч 05 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 4</b>\n\n<b><a href=\"https://youtu.be/mFTysXenURI\">Гундос</a></b> · 529 👁 · 41 мин\n└ УсадьбаТВ 2026-12-10\n\n<b><a href=\"https://youtu.be/RrpU4qm0GuM\">Депутат</a></b> · 25 👁 · 4 ч 11 мин\n└ Прямой эфир 10.12.2026\n\n<b><a href=\"https://youtu.be/s9VX2KWxlnU\">Федук</a></b> · 2 👁 · 7 ч 04 мин\n└ ФРАНЦУЗСКОЕ КИНО 9\n\n<b><a href=\"https://youtu.be/ZwS1CR_6HUM\">Дон Грязь</a></b> · 1 👁 · 6 ч 24 мин\n└ У линукса",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 3</b>\n\n<b><a href=\"https://youtu.be/mFTysXenURI\">Гундос</a></b> · 895 👁 · 56 мин\n└ УсадьбаТВ 2026-12-10\n\n<b><a href=\"https://youtu.be/RrpU4qm0GuM\">Депутат</a></b> · 33 👁 · 4 ч 26 мин\n└ Прямой эфир 10.12.2026\n\n<b><a href=\"https://youtu.be/ZwS1CR_6HUM\">Дон Грязь</a></b> · 2 👁 · 6 ч 39 мин\n└ У линукса",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
