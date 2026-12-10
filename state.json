@@ -40,32 +40,8 @@
  "day": "2026-12-10",
  "board": {
   "msg": 146,
-  "streams": {
-   "RrpU4qm0GuM": {
-    "vid": "RrpU4qm0GuM",
-    "cid": "UCCcEQ8Wwy8XliMS-vyXEyzw",
-    "name": "Депутат",
-    "start": "2026-12-10T14:04:11Z",
-    "peak": 63,
-    "has_viewers": true,
-    "title": "Прямой эфир 10.12.2026",
-    "thumb": "https://i.ytimg.com/vi/RrpU4qm0GuM/maxresdefault.jpg?v=6b1aa3a5",
-    "viewers": 26
-   }
-  },
+  "streams": {},
   "ended": [
-   {
-    "vid": "Mv2R_-ekbHE",
-    "cid": "UCDxns5jCJ09P4zCe_Kpyblg",
-    "name": "Демон",
-    "start": "2026-12-08T20:52:30Z",
-    "peak": 238,
-    "has_viewers": true,
-    "title": "Лил Пост -  су*а смог решить е*учий вопрос",
-    "thumb": "https://i.ytimg.com/vi/Mv2R_-ekbHE/maxresdefault.jpg?v=5f",
-    "viewers": 123,
-    "dur": "8 ч 01 мин"
-   },
    {
     "vid": "G5cxs2xMzEk",
     "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
@@ -233,9 +209,21 @@
     "thumb": "https://i.ytimg.com/vi/mFTysXenURI/maxresdefault.jpg?v=12",
     "viewers": 1029,
     "dur": "1 ч 26 мин"
+   },
+   {
+    "vid": "RrpU4qm0GuM",
+    "cid": "UCCcEQ8Wwy8XliMS-vyXEyzw",
+    "name": "Депутат",
+    "start": "2026-12-10T14:04:11Z",
+    "peak": 63,
+    "has_viewers": true,
+    "title": "Прямой эфир 10.12.2026",
+    "thumb": "https://i.ytimg.com/vi/RrpU4qm0GuM/maxresdefault.jpg?v=6b1aa3a5",
+    "viewers": 26,
+    "dur": "5 ч 44 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/RrpU4qm0GuM\">Депутат</a></b> · 26 👁 · 5 ч 41 мин\n└ Прямой эфир 10.12.2026",
+  "text": "⚫️ <b>Сейчас никого нет в эфире</b>",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
