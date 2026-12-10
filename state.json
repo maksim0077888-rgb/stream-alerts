@@ -49,19 +49,30 @@
     "peak": 861,
     "has_viewers": true,
     "title": "УсадьбаТВ 2026-12-09",
-    "thumb": "https://i.ytimg.com/vi/i8IDEbxO4CQ/maxresdefault.jpg?v=8d",
-    "viewers": 206
+    "thumb": "https://i.ytimg.com/vi/i8IDEbxO4CQ/maxresdefault.jpg?v=90",
+    "viewers": 204
    },
    "_FS9F1UCvmo": {
     "vid": "_FS9F1UCvmo",
     "cid": "UC3pO5gXAlD9FQdHNbu7gTtQ",
     "name": "Федук",
     "start": "2026-12-10T09:15:27Z",
-    "peak": 22,
+    "peak": 28,
     "has_viewers": true,
     "title": "ФРАНЦУЗСКОЕ КИНО 8",
-    "thumb": "https://i.ytimg.com/vi/_FS9F1UCvmo/maxresdefault.jpg?v=3",
-    "viewers": 22
+    "thumb": "https://i.ytimg.com/vi/_FS9F1UCvmo/maxresdefault.jpg?v=6",
+    "viewers": 28
+   },
+   "paSZx97nuWk": {
+    "vid": "paSZx97nuWk",
+    "cid": "UCZF2JeZLsEv0cOASy2bC51g",
+    "name": "Don Simon",
+    "start": "2026-12-10T09:39:58Z",
+    "peak": 46,
+    "has_viewers": true,
+    "title": "= Дон Симон - Поговорим=",
+    "thumb": "https://i.ytimg.com/vi/paSZx97nuWk/maxresdefault.jpg?v=6b1a7365",
+    "viewers": 46
    }
   },
   "ended": [
@@ -246,7 +257,7 @@
     "dur": "5 ч 34 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/i8IDEbxO4CQ\">Гундос</a></b> · 206 👁 · 11 ч 26 мин\n└ УсадьбаТВ 2026-12-09\n\n<b><a href=\"https://youtu.be/_FS9F1UCvmo\">Федук</a></b> · 22 👁 · 15 мин\n└ ФРАНЦУЗСКОЕ КИНО 8",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 3</b>\n\n<b><a href=\"https://youtu.be/i8IDEbxO4CQ\">Гундос</a></b> · 204 👁 · 11 ч 41 мин\n└ УсадьбаТВ 2026-12-09\n\n<b><a href=\"https://youtu.be/paSZx97nuWk\">Don Simon</a></b> · 46 👁 · 5 мин\n└ = Дон Симон - Поговорим=\n\n<b><a href=\"https://youtu.be/_FS9F1UCvmo\">Федук</a></b> · 28 👁 · 30 мин\n└ ФРАНЦУЗСКОЕ КИНО 8",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
