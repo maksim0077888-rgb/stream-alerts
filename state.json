@@ -41,65 +41,19 @@
  "board": {
   "msg": 146,
   "streams": {
-   "ZwS1CR_6HUM": {
-    "vid": "ZwS1CR_6HUM",
-    "cid": "UCcUNTjgQSJU_u1ijq7IkQdw",
-    "name": "Дон Грязь",
-    "start": "2026-12-10T11:50:50Z",
-    "peak": 7,
-    "has_viewers": true,
-    "title": "У линукса",
-    "thumb": "https://i.ytimg.com/vi/ZwS1CR_6HUM/maxresdefault.jpg?v=1",
-    "viewers": 2
-   },
    "RrpU4qm0GuM": {
     "vid": "RrpU4qm0GuM",
     "cid": "UCCcEQ8Wwy8XliMS-vyXEyzw",
     "name": "Депутат",
     "start": "2026-12-10T14:04:11Z",
-    "peak": 38,
+    "peak": 63,
     "has_viewers": true,
     "title": "Прямой эфир 10.12.2026",
     "thumb": "https://i.ytimg.com/vi/RrpU4qm0GuM/maxresdefault.jpg?v=6b1aa3a5",
-    "viewers": 30
-   },
-   "mFTysXenURI": {
-    "vid": "mFTysXenURI",
-    "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
-    "name": "Гундос",
-    "start": "2026-12-10T17:34:22Z",
-    "peak": 1029,
-    "has_viewers": true,
-    "title": "УсадьбаТВ 2026-12-10",
-    "thumb": "https://i.ytimg.com/vi/mFTysXenURI/maxresdefault.jpg?v=12",
-    "viewers": 1029
+    "viewers": 63
    }
   },
   "ended": [
-   {
-    "vid": "ZdBg-Fhvjf0",
-    "cid": "UCDxns5jCJ09P4zCe_Kpyblg",
-    "name": "Демон",
-    "start": "2026-12-08T11:10:31Z",
-    "peak": 612,
-    "has_viewers": true,
-    "title": "Lil Post порешал ЧТО",
-    "thumb": "https://i.ytimg.com/vi/ZdBg-Fhvjf0/maxresdefault.jpg?v=6e",
-    "viewers": 326,
-    "dur": "9 ч 18 мин"
-   },
-   {
-    "vid": "0haDlXfLsT8",
-    "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
-    "name": "Гундос",
-    "start": "2026-12-08T15:01:51Z",
-    "peak": 1060,
-    "has_viewers": true,
-    "title": "Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ",
-    "thumb": "https://i.ytimg.com/vi/0haDlXfLsT8/maxresdefault.jpg?v=88",
-    "viewers": 329,
-    "dur": "11 ч 38 мин"
-   },
    {
     "vid": "Mv2R_-ekbHE",
     "cid": "UCDxns5jCJ09P4zCe_Kpyblg",
@@ -255,9 +209,33 @@
     "thumb": "https://i.ytimg.com/vi/s9VX2KWxlnU/maxresdefault.jpg?v=55",
     "viewers": 2,
     "dur": "7 ч 05 мин"
+   },
+   {
+    "vid": "ZwS1CR_6HUM",
+    "cid": "UCcUNTjgQSJU_u1ijq7IkQdw",
+    "name": "Дон Грязь",
+    "start": "2026-12-10T11:50:50Z",
+    "peak": 7,
+    "has_viewers": true,
+    "title": "У линукса",
+    "thumb": "https://i.ytimg.com/vi/ZwS1CR_6HUM/maxresdefault.jpg?v=1",
+    "viewers": 2,
+    "dur": "19 мин"
+   },
+   {
+    "vid": "mFTysXenURI",
+    "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
+    "name": "Гундос",
+    "start": "2026-12-10T17:34:22Z",
+    "peak": 1029,
+    "has_viewers": true,
+    "title": "УсадьбаТВ 2026-12-10",
+    "thumb": "https://i.ytimg.com/vi/mFTysXenURI/maxresdefault.jpg?v=12",
+    "viewers": 1029,
+    "dur": "1 ч 26 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 3</b>\n\n<b><a href=\"https://youtu.be/mFTysXenURI\">Гундос</a></b> · 1029 👁 · 1 ч 11 мин\n└ УсадьбаТВ 2026-12-10\n\n<b><a href=\"https://youtu.be/RrpU4qm0GuM\">Депутат</a></b> · 30 👁 · 4 ч 41 мин\n└ Прямой эфир 10.12.2026\n\n<b><a href=\"https://youtu.be/ZwS1CR_6HUM\">Дон Грязь</a></b> · 2 👁 · 6 ч 54 мин\n└ У линукса",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/RrpU4qm0GuM\">Депутат</a></b> · 63 👁 · 4 ч 56 мин\n└ Прямой эфир 10.12.2026",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
