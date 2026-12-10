@@ -61,18 +61,18 @@
     "has_viewers": true,
     "title": "Прямой эфир 10.12.2026",
     "thumb": "https://i.ytimg.com/vi/RrpU4qm0GuM/maxresdefault.jpg?v=6b1aa3a5",
-    "viewers": 33
+    "viewers": 30
    },
    "mFTysXenURI": {
     "vid": "mFTysXenURI",
     "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
     "name": "Гундос",
     "start": "2026-12-10T17:34:22Z",
-    "peak": 895,
+    "peak": 1029,
     "has_viewers": true,
     "title": "УсадьбаТВ 2026-12-10",
-    "thumb": "https://i.ytimg.com/vi/mFTysXenURI/maxresdefault.jpg?v=f",
-    "viewers": 895
+    "thumb": "https://i.ytimg.com/vi/mFTysXenURI/maxresdefault.jpg?v=12",
+    "viewers": 1029
    }
   },
   "ended": [
@@ -257,7 +257,7 @@
     "dur": "7 ч 05 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 3</b>\n\n<b><a href=\"https://youtu.be/mFTysXenURI\">Гундос</a></b> · 895 👁 · 56 мин\n└ УсадьбаТВ 2026-12-10\n\n<b><a href=\"https://youtu.be/RrpU4qm0GuM\">Депутат</a></b> · 33 👁 · 4 ч 26 мин\n└ Прямой эфир 10.12.2026\n\n<b><a href=\"https://youtu.be/ZwS1CR_6HUM\">Дон Грязь</a></b> · 2 👁 · 6 ч 39 мин\n└ У линукса",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 3</b>\n\n<b><a href=\"https://youtu.be/mFTysXenURI\">Гундос</a></b> · 1029 👁 · 1 ч 11 мин\n└ УсадьбаТВ 2026-12-10\n\n<b><a href=\"https://youtu.be/RrpU4qm0GuM\">Депутат</a></b> · 30 👁 · 4 ч 41 мин\n└ Прямой эфир 10.12.2026\n\n<b><a href=\"https://youtu.be/ZwS1CR_6HUM\">Дон Грязь</a></b> · 2 👁 · 6 ч 54 мин\n└ У линукса",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
