@@ -41,31 +41,19 @@
  "board": {
   "msg": 146,
   "streams": {
-   "9Z8zrT0ZWqQ": {
-    "vid": "9Z8zrT0ZWqQ",
+   "Gwq4Xxqcejw": {
+    "vid": "Gwq4Xxqcejw",
     "cid": "UC3pO5gXAlD9FQdHNbu7gTtQ",
     "name": "Федук",
-    "start": "2026-12-11T15:53:43Z",
-    "peak": 24,
+    "start": "2026-12-11T17:57:56Z",
+    "peak": 2,
     "has_viewers": true,
-    "title": "французское кино 10",
-    "thumb": "https://i.ytimg.com/vi/9Z8zrT0ZWqQ/maxresdefault.jpg?v=6b1c1c90",
-    "viewers": 13
+    "title": "на. суязи",
+    "thumb": "https://i.ytimg.com/vi/Gwq4Xxqcejw/maxresdefault.jpg?v=1",
+    "viewers": 2
    }
   },
   "ended": [
-   {
-    "vid": "wgB4LvfrCNw",
-    "cid": "UCbt5BCs0aUDgNwRaUnKtXwA",
-    "name": "ПАПИЧ",
-    "start": "2026-12-09T13:31:00Z",
-    "peak": 7098,
-    "has_viewers": true,
-    "title": "Когда Дропоид?",
-    "thumb": "https://i.ytimg.com/vi/wgB4LvfrCNw/maxresdefault.jpg?v=5e",
-    "viewers": 6135,
-    "dur": "3 ч 13 мин"
-   },
    {
     "vid": "gOuINuxrTmc",
     "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
@@ -233,9 +221,21 @@
     "thumb": "https://i.ytimg.com/vi/JtO48EGCNAk/maxresdefault.jpg?v=5f",
     "viewers": 12,
     "dur": "8 ч 25 мин"
+   },
+   {
+    "vid": "9Z8zrT0ZWqQ",
+    "cid": "UC3pO5gXAlD9FQdHNbu7gTtQ",
+    "name": "Федук",
+    "start": "2026-12-11T15:53:43Z",
+    "peak": 24,
+    "has_viewers": true,
+    "title": "французское кино 10",
+    "thumb": "https://i.ytimg.com/vi/9Z8zrT0ZWqQ/maxresdefault.jpg?v=6b1c1c90",
+    "viewers": 13,
+    "dur": "2 ч 02 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/9Z8zrT0ZWqQ\">Федук</a></b> · 13 👁 · 2 ч 02 мин\n└ французское кино 10",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/Gwq4Xxqcejw\">Федук</a></b> · 2 👁 · 2 мин\n└ на. суязи",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
