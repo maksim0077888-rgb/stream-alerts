@@ -41,31 +41,19 @@
  "board": {
   "msg": 146,
   "streams": {
-   "JtO48EGCNAk": {
-    "vid": "JtO48EGCNAk",
+   "9Z8zrT0ZWqQ": {
+    "vid": "9Z8zrT0ZWqQ",
     "cid": "UC3pO5gXAlD9FQdHNbu7gTtQ",
     "name": "Федук",
-    "start": "2026-12-11T07:50:11Z",
-    "peak": 84,
+    "start": "2026-12-11T15:53:43Z",
+    "peak": 14,
     "has_viewers": true,
-    "title": "ФРАНЦУЗСКОЕ КИНО 9",
-    "thumb": "https://i.ytimg.com/vi/JtO48EGCNAk/maxresdefault.jpg?v=5f",
-    "viewers": 12
+    "title": "французское кино 10",
+    "thumb": "https://i.ytimg.com/vi/9Z8zrT0ZWqQ/maxresdefault.jpg?v=6b1c1c90",
+    "viewers": 14
    }
   },
   "ended": [
-   {
-    "vid": "BnsbaATkZW0",
-    "cid": "UC3pO5gXAlD9FQdHNbu7gTtQ",
-    "name": "Федук",
-    "start": "2026-12-09T13:09:34Z",
-    "peak": 43,
-    "has_viewers": true,
-    "title": "ФРАНЦУЗСКОЕ КИНО 6",
-    "thumb": "https://i.ytimg.com/vi/BnsbaATkZW0/maxresdefault.jpg?v=25",
-    "viewers": 5,
-    "dur": "3 ч 11 мин"
-   },
    {
     "vid": "wgB4LvfrCNw",
     "cid": "UCbt5BCs0aUDgNwRaUnKtXwA",
@@ -233,9 +221,21 @@
     "thumb": "https://i.ytimg.com/vi/LdOjVAQERys/maxresdefault.jpg?v=6b1bc2ff",
     "viewers": 24,
     "dur": "4 ч 45 мин"
+   },
+   {
+    "vid": "JtO48EGCNAk",
+    "cid": "UC3pO5gXAlD9FQdHNbu7gTtQ",
+    "name": "Федук",
+    "start": "2026-12-11T07:50:11Z",
+    "peak": 84,
+    "has_viewers": true,
+    "title": "ФРАНЦУЗСКОЕ КИНО 9",
+    "thumb": "https://i.ytimg.com/vi/JtO48EGCNAk/maxresdefault.jpg?v=5f",
+    "viewers": 12,
+    "dur": "8 ч 25 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/JtO48EGCNAk\">Федук</a></b> · 12 👁 · 7 ч 55 мин\n└ ФРАНЦУЗСКОЕ КИНО 9",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/9Z8zrT0ZWqQ\">Федук</a></b> · 14 👁 · 21 мин\n└ французское кино 10",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
