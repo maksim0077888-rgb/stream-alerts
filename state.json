@@ -49,34 +49,11 @@
     "peak": 84,
     "has_viewers": true,
     "title": "ФРАНЦУЗСКОЕ КИНО 9",
-    "thumb": "https://i.ytimg.com/vi/JtO48EGCNAk/maxresdefault.jpg?v=59",
-    "viewers": 33
-   },
-   "LdOjVAQERys": {
-    "vid": "LdOjVAQERys",
-    "cid": "UCCcEQ8Wwy8XliMS-vyXEyzw",
-    "name": "Депутат",
-    "start": "2026-12-11T10:34:26Z",
-    "peak": 77,
-    "has_viewers": true,
-    "title": "Прямой эфир 11.12.2026",
-    "thumb": "https://i.ytimg.com/vi/LdOjVAQERys/maxresdefault.jpg?v=6b1bc2ff",
-    "viewers": 24
+    "thumb": "https://i.ytimg.com/vi/JtO48EGCNAk/maxresdefault.jpg?v=5c",
+    "viewers": 30
    }
   },
   "ended": [
-   {
-    "vid": "69VCBeppuRI",
-    "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
-    "name": "Гундос",
-    "start": "2026-12-09T14:04:25Z",
-    "peak": 767,
-    "has_viewers": true,
-    "title": "Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ",
-    "thumb": "https://i.ytimg.com/vi/69VCBeppuRI/maxresdefault.jpg?v=18",
-    "viewers": 710,
-    "dur": "2 ч 09 мин"
-   },
    {
     "vid": "BnsbaATkZW0",
     "cid": "UC3pO5gXAlD9FQdHNbu7gTtQ",
@@ -244,9 +221,21 @@
     "thumb": "https://i.ytimg.com/vi/U6mGRyKGyLs/maxresdefault.jpg?v=41",
     "viewers": 2,
     "dur": "5 ч 26 мин"
+   },
+   {
+    "vid": "LdOjVAQERys",
+    "cid": "UCCcEQ8Wwy8XliMS-vyXEyzw",
+    "name": "Депутат",
+    "start": "2026-12-11T10:34:26Z",
+    "peak": 77,
+    "has_viewers": true,
+    "title": "Прямой эфир 11.12.2026",
+    "thumb": "https://i.ytimg.com/vi/LdOjVAQERys/maxresdefault.jpg?v=6b1bc2ff",
+    "viewers": 24,
+    "dur": "4 ч 45 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/JtO48EGCNAk\">Федук</a></b> · 33 👁 · 7 ч 25 мин\n└ ФРАНЦУЗСКОЕ КИНО 9\n\n<b><a href=\"https://youtu.be/LdOjVAQERys\">Депутат</a></b> · 24 👁 · 4 ч 41 мин\n└ Прямой эфир 11.12.2026",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/JtO48EGCNAk\">Федук</a></b> · 30 👁 · 7 ч 40 мин\n└ ФРАНЦУЗСКОЕ КИНО 9",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
