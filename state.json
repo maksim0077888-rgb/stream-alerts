@@ -49,19 +49,19 @@
     "peak": 78,
     "has_viewers": true,
     "title": "ФРАНЦУЗСКОЕ КИНО 9",
-    "thumb": "https://i.ytimg.com/vi/JtO48EGCNAk/maxresdefault.jpg?v=24",
-    "viewers": 32
+    "thumb": "https://i.ytimg.com/vi/JtO48EGCNAk/maxresdefault.jpg?v=27",
+    "viewers": 42
    },
    "LdOjVAQERys": {
     "vid": "LdOjVAQERys",
     "cid": "UCCcEQ8Wwy8XliMS-vyXEyzw",
     "name": "Депутат",
     "start": "2026-12-11T10:34:26Z",
-    "peak": 52,
+    "peak": 75,
     "has_viewers": true,
     "title": "Прямой эфир 11.12.2026",
     "thumb": "https://i.ytimg.com/vi/LdOjVAQERys/maxresdefault.jpg?v=6b1bc2ff",
-    "viewers": 51
+    "viewers": 75
    }
   },
   "ended": [
@@ -246,7 +246,7 @@
     "dur": "5 ч 26 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/LdOjVAQERys\">Депутат</a></b> · 51 👁 · 26 мин\n└ Прямой эфир 11.12.2026\n\n<b><a href=\"https://youtu.be/JtO48EGCNAk\">Федук</a></b> · 32 👁 · 3 ч 10 мин\n└ ФРАНЦУЗСКОЕ КИНО 9",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/LdOjVAQERys\">Депутат</a></b> · 75 👁 · 41 мин\n└ Прямой эфир 11.12.2026\n\n<b><a href=\"https://youtu.be/JtO48EGCNAk\">Федук</a></b> · 42 👁 · 3 ч 25 мин\n└ ФРАНЦУЗСКОЕ КИНО 9",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
