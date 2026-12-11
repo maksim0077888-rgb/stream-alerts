@@ -40,32 +40,8 @@
  "day": "2026-12-11",
  "board": {
   "msg": 146,
-  "streams": {
-   "U6mGRyKGyLs": {
-    "vid": "U6mGRyKGyLs",
-    "cid": "UC3pO5gXAlD9FQdHNbu7gTtQ",
-    "name": "Федук",
-    "start": "2026-12-10T20:04:06Z",
-    "peak": 12,
-    "has_viewers": true,
-    "title": "ФРАНЦУЗСКОЕ КИНО 9",
-    "thumb": "https://i.ytimg.com/vi/U6mGRyKGyLs/maxresdefault.jpg?v=41",
-    "viewers": 2
-   }
-  },
+  "streams": {},
   "ended": [
-   {
-    "vid": "G5cxs2xMzEk",
-    "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
-    "name": "Гундос",
-    "start": "2026-12-09T10:41:44Z",
-    "peak": 691,
-    "has_viewers": true,
-    "title": "Прямая трансляция ПИЗДАРВАНКИ КАМЕРЫ",
-    "thumb": "https://i.ytimg.com/vi/G5cxs2xMzEk/maxresdefault.jpg?v=18",
-    "viewers": 691,
-    "dur": "2 ч 18 мин"
-   },
    {
     "vid": "69VCBeppuRI",
     "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
@@ -233,9 +209,21 @@
     "thumb": "https://i.ytimg.com/vi/RrpU4qm0GuM/maxresdefault.jpg?v=6b1aa3a5",
     "viewers": 26,
     "dur": "5 ч 44 мин"
+   },
+   {
+    "vid": "U6mGRyKGyLs",
+    "cid": "UC3pO5gXAlD9FQdHNbu7gTtQ",
+    "name": "Федук",
+    "start": "2026-12-10T20:04:06Z",
+    "peak": 12,
+    "has_viewers": true,
+    "title": "ФРАНЦУЗСКОЕ КИНО 9",
+    "thumb": "https://i.ytimg.com/vi/U6mGRyKGyLs/maxresdefault.jpg?v=41",
+    "viewers": 2,
+    "dur": "5 ч 26 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/U6mGRyKGyLs\">Федук</a></b> · 2 👁 · 5 ч 26 мин\n└ ФРАНЦУЗСКОЕ КИНО 9",
+  "text": "⚫️ <b>Сейчас никого нет в эфире</b>",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
