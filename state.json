@@ -41,17 +41,6 @@
  "board": {
   "msg": 146,
   "streams": {
-   "wLhwik0WA60": {
-    "vid": "wLhwik0WA60",
-    "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
-    "name": "Герман Ягодка",
-    "start": "2026-12-12T07:00:13Z",
-    "peak": 278,
-    "has_viewers": true,
-    "title": "на часик",
-    "thumb": "https://i.ytimg.com/vi/wLhwik0WA60/maxresdefault.jpg?v=40",
-    "viewers": 241
-   },
    "-C-87pPHPnE": {
     "vid": "-C-87pPHPnE",
     "cid": "UC3pO5gXAlD9FQdHNbu7gTtQ",
@@ -60,34 +49,22 @@
     "peak": 35,
     "has_viewers": true,
     "title": "Французское кино 11",
-    "thumb": "https://i.ytimg.com/vi/-C-87pPHPnE/maxresdefault.jpg?v=1b",
-    "viewers": 19
+    "thumb": "https://i.ytimg.com/vi/-C-87pPHPnE/maxresdefault.jpg?v=1d",
+    "viewers": 20
    },
    "jQNLM8zgvd4": {
     "vid": "jQNLM8zgvd4",
     "cid": "UCDxns5jCJ09P4zCe_Kpyblg",
     "name": "Демон",
     "start": "2026-12-12T12:48:46Z",
-    "peak": 151,
+    "peak": 210,
     "has_viewers": true,
     "title": "my name is...",
-    "thumb": "https://i.ytimg.com/vi/jQNLM8zgvd4/maxresdefault.jpg?v=10",
-    "viewers": 151
+    "thumb": "https://i.ytimg.com/vi/jQNLM8zgvd4/maxresdefault.jpg?v=25",
+    "viewers": 210
    }
   },
   "ended": [
-   {
-    "vid": "AYztYGnLNjA",
-    "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
-    "name": "Гундос",
-    "start": "2026-12-09T17:19:37Z",
-    "peak": 479,
-    "has_viewers": true,
-    "title": "УсадьбаТВ 2026-12-09",
-    "thumb": "https://i.ytimg.com/vi/AYztYGnLNjA/maxresdefault.jpg?v=a",
-    "viewers": 479,
-    "dur": "49 мин"
-   },
    {
     "vid": "TojGstke5VY",
     "cid": "UCGZvpQlc9dMl30uqbx7scHA",
@@ -255,9 +232,21 @@
     "thumb": "https://i.ytimg.com/vi/Gwq4Xxqcejw/maxresdefault.jpg?v=75",
     "viewers": 13,
     "dur": "9 ч 55 мин"
+   },
+   {
+    "vid": "wLhwik0WA60",
+    "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
+    "name": "Герман Ягодка",
+    "start": "2026-12-12T07:00:13Z",
+    "peak": 278,
+    "has_viewers": true,
+    "title": "на часик",
+    "thumb": "https://i.ytimg.com/vi/wLhwik0WA60/maxresdefault.jpg?v=40",
+    "viewers": 241,
+    "dur": "6 ч 07 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 3</b>\n\n<b><a href=\"https://youtu.be/wLhwik0WA60\">Герман Ягодка</a></b> · 241 👁 · 6 ч 00 мин\n└ на часик\n\n<b><a href=\"https://youtu.be/jQNLM8zgvd4\">Демон</a></b> · 151 👁 · 11 мин\n└ my name is...\n\n<b><a href=\"https://youtu.be/-C-87pPHPnE\">Федук</a></b> · 19 👁 · 2 ч 09 мин\n└ Французское кино 11",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/jQNLM8zgvd4\">Демон</a></b> · 210 👁 · 26 мин\n└ my name is...\n\n<b><a href=\"https://youtu.be/-C-87pPHPnE\">Федук</a></b> · 20 👁 · 2 ч 23 мин\n└ Французское кино 11",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
