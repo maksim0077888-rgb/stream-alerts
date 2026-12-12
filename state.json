@@ -46,33 +46,33 @@
     "cid": "UCDxns5jCJ09P4zCe_Kpyblg",
     "name": "Демон",
     "start": "2026-12-12T12:48:46Z",
-    "peak": 264,
+    "peak": 320,
     "has_viewers": true,
     "title": "my name is...",
-    "thumb": "https://i.ytimg.com/vi/jQNLM8zgvd4/maxresdefault.jpg?v=8a",
-    "viewers": 264
+    "thumb": "https://i.ytimg.com/vi/jQNLM8zgvd4/maxresdefault.jpg?v=9e",
+    "viewers": 320
    },
    "BfK4NUYLuJE": {
     "vid": "BfK4NUYLuJE",
     "cid": "UCbt5BCs0aUDgNwRaUnKtXwA",
     "name": "ПАПИЧ",
     "start": "2026-12-12T13:59:30Z",
-    "peak": 5016,
+    "peak": 5132,
     "has_viewers": true,
     "title": "Проэкт Голосоид",
-    "thumb": "https://i.ytimg.com/vi/BfK4NUYLuJE/maxresdefault.jpg?v=6",
-    "viewers": 5016
+    "thumb": "https://i.ytimg.com/vi/BfK4NUYLuJE/maxresdefault.jpg?v=9",
+    "viewers": 5132
    },
    "YWpkt9LqAKw": {
     "vid": "YWpkt9LqAKw",
     "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
     "name": "Герман Ягодка",
     "start": "2026-12-12T14:05:04Z",
-    "peak": 215,
+    "peak": 269,
     "has_viewers": true,
     "title": "кошка",
-    "thumb": "https://i.ytimg.com/vi/YWpkt9LqAKw/maxresdefault.jpg?v=5",
-    "viewers": 215
+    "thumb": "https://i.ytimg.com/vi/YWpkt9LqAKw/maxresdefault.jpg?v=8",
+    "viewers": 269
    },
    "-wTA35lPunA": {
     "vid": "-wTA35lPunA",
@@ -83,7 +83,7 @@
     "has_viewers": true,
     "title": "Прямой эфир 12.12.2026",
     "thumb": "https://i.ytimg.com/vi/-wTA35lPunA/maxresdefault.jpg?v=6b1d20fb",
-    "viewers": 24
+    "viewers": 18
    }
   },
   "ended": [
@@ -268,7 +268,7 @@
     "dur": "2 ч 53 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 4</b>\n\n<b><a href=\"https://youtu.be/BfK4NUYLuJE\">ПАПИЧ</a></b> · 5016 👁 · 31 мин\n└ Проэкт Голосоид\n\n<b><a href=\"https://youtu.be/jQNLM8zgvd4\">Демон</a></b> · 264 👁 · 1 ч 41 мин\n└ my name is...\n\n<b><a href=\"https://youtu.be/YWpkt9LqAKw\">Герман Ягодка</a></b> · 215 👁 · 25 мин\n└ кошка\n\n<b><a href=\"https://youtu.be/-wTA35lPunA\">Депутат</a></b> · 24 👁 · 28 мин\n└ Прямой эфир 12.12.2026",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 4</b>\n\n<b><a href=\"https://youtu.be/BfK4NUYLuJE\">ПАПИЧ</a></b> · 5132 👁 · 45 мин\n└ Проэкт Голосоид\n\n<b><a href=\"https://youtu.be/jQNLM8zgvd4\">Демон</a></b> · 320 👁 · 1 ч 56 мин\n└ my name is...\n\n<b><a href=\"https://youtu.be/YWpkt9LqAKw\">Герман Ягодка</a></b> · 269 👁 · 40 мин\n└ кошка\n\n<b><a href=\"https://youtu.be/-wTA35lPunA\">Депутат</a></b> · 18 👁 · 43 мин\n└ Прямой эфир 12.12.2026",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
