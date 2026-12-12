@@ -50,33 +50,32 @@
     "has_viewers": true,
     "title": "кошка",
     "thumb": "https://i.ytimg.com/vi/YWpkt9LqAKw/maxresdefault.jpg?v=b",
-    "viewers": 2
+    "viewers": 3
    },
-   "ENXgRgFEKrw": {
-    "vid": "ENXgRgFEKrw",
+   "-IupmZAshfQ": {
+    "vid": "-IupmZAshfQ",
     "cid": "UCDxns5jCJ09P4zCe_Kpyblg",
     "name": "Демон",
-    "start": "2026-12-12T18:26:55Z",
-    "peak": 301,
+    "start": "2026-12-12T19:26:27Z",
+    "peak": 33,
     "has_viewers": true,
-    "title": "test2",
-    "thumb": "https://i.ytimg.com/vi/ENXgRgFEKrw/maxresdefault.jpg?v=a",
-    "viewers": 7
+    "title": "FR4GRTHWJHDTSJHET",
+    "thumb": "https://i.ytimg.com/vi/-IupmZAshfQ/maxresdefault.jpg?v=1",
+    "viewers": 33
+   },
+   "SwK9w6o40Xs": {
+    "vid": "SwK9w6o40Xs",
+    "cid": "UCDxns5jCJ09P4zCe_Kpyblg",
+    "name": "Демон",
+    "start": "2026-12-12T19:25:26Z",
+    "peak": 134,
+    "has_viewers": true,
+    "title": "ау",
+    "thumb": "https://i.ytimg.com/vi/SwK9w6o40Xs/maxresdefault.jpg?v=1",
+    "viewers": 134
    }
   },
   "ended": [
-   {
-    "vid": "i8IDEbxO4CQ",
-    "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
-    "name": "Гундос",
-    "start": "2026-12-09T22:04:13Z",
-    "peak": 1361,
-    "has_viewers": true,
-    "title": "УсадьбаТВ 2026-12-09",
-    "thumb": "https://i.ytimg.com/vi/i8IDEbxO4CQ/maxresdefault.jpg?v=f2",
-    "viewers": 1313,
-    "dur": "19 ч 27 мин"
-   },
    {
     "vid": "s9VX2KWxlnU",
     "cid": "UC3pO5gXAlD9FQdHNbu7gTtQ",
@@ -244,9 +243,21 @@
     "thumb": "https://i.ytimg.com/vi/-wTA35lPunA/maxresdefault.jpg?v=6b1d20fb",
     "viewers": 19,
     "dur": "4 ч 52 мин"
+   },
+   {
+    "vid": "ENXgRgFEKrw",
+    "cid": "UCDxns5jCJ09P4zCe_Kpyblg",
+    "name": "Демон",
+    "start": "2026-12-12T18:26:55Z",
+    "peak": 301,
+    "has_viewers": true,
+    "title": "test2",
+    "thumb": "https://i.ytimg.com/vi/ENXgRgFEKrw/maxresdefault.jpg?v=a",
+    "viewers": 7,
+    "dur": "49 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/ENXgRgFEKrw\">Демон</a></b> · 7 👁 · 48 мин\n└ test2\n\n<b><a href=\"https://youtu.be/YWpkt9LqAKw\">Герман Ягодка</a></b> · 2 👁 · 5 ч 10 мин\n└ кошка",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 3</b>\n\n<b><a href=\"https://youtu.be/SwK9w6o40Xs\">Демон</a></b> · 134 👁 · 5 мин\n└ ау\n\n<b><a href=\"https://youtu.be/-IupmZAshfQ\">Демон</a></b> · 33 👁 · 4 мин\n└ FR4GRTHWJHDTSJHET\n\n<b><a href=\"https://youtu.be/YWpkt9LqAKw\">Герман Ягодка</a></b> · 3 👁 · 5 ч 25 мин\n└ кошка",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
