@@ -49,8 +49,8 @@
     "peak": 35,
     "has_viewers": true,
     "title": "Французское кино 11",
-    "thumb": "https://i.ytimg.com/vi/-C-87pPHPnE/maxresdefault.jpg?v=1d",
-    "viewers": 20
+    "thumb": "https://i.ytimg.com/vi/-C-87pPHPnE/maxresdefault.jpg?v=1f",
+    "viewers": 24
    },
    "jQNLM8zgvd4": {
     "vid": "jQNLM8zgvd4",
@@ -60,8 +60,8 @@
     "peak": 210,
     "has_viewers": true,
     "title": "my name is...",
-    "thumb": "https://i.ytimg.com/vi/jQNLM8zgvd4/maxresdefault.jpg?v=25",
-    "viewers": 210
+    "thumb": "https://i.ytimg.com/vi/jQNLM8zgvd4/maxresdefault.jpg?v=3a",
+    "viewers": 162
    }
   },
   "ended": [
@@ -246,7 +246,7 @@
     "dur": "6 ч 07 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/jQNLM8zgvd4\">Демон</a></b> · 210 👁 · 26 мин\n└ my name is...\n\n<b><a href=\"https://youtu.be/-C-87pPHPnE\">Федук</a></b> · 20 👁 · 2 ч 23 мин\n└ Французское кино 11",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/jQNLM8zgvd4\">Демон</a></b> · 162 👁 · 41 мин\n└ my name is...\n\n<b><a href=\"https://youtu.be/-C-87pPHPnE\">Федук</a></b> · 24 👁 · 2 ч 39 мин\n└ Французское кино 11",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
