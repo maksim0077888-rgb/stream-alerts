@@ -41,17 +41,6 @@
  "board": {
   "msg": 146,
   "streams": {
-   "jQNLM8zgvd4": {
-    "vid": "jQNLM8zgvd4",
-    "cid": "UCDxns5jCJ09P4zCe_Kpyblg",
-    "name": "Демон",
-    "start": "2026-12-12T12:48:46Z",
-    "peak": 9765,
-    "has_viewers": true,
-    "title": "my name is...",
-    "thumb": "https://i.ytimg.com/vi/jQNLM8zgvd4/maxresdefault.jpg?v=1a8",
-    "viewers": 421
-   },
    "YWpkt9LqAKw": {
     "vid": "YWpkt9LqAKw",
     "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
@@ -61,7 +50,7 @@
     "has_viewers": true,
     "title": "кошка",
     "thumb": "https://i.ytimg.com/vi/YWpkt9LqAKw/maxresdefault.jpg?v=b",
-    "viewers": 1
+    "viewers": 4
    },
    "-wTA35lPunA": {
     "vid": "-wTA35lPunA",
@@ -72,22 +61,21 @@
     "has_viewers": true,
     "title": "Прямой эфир 12.12.2026",
     "thumb": "https://i.ytimg.com/vi/-wTA35lPunA/maxresdefault.jpg?v=6b1d20fb",
-    "viewers": 14
+    "viewers": 18
+   },
+   "ENXgRgFEKrw": {
+    "vid": "ENXgRgFEKrw",
+    "cid": "UCDxns5jCJ09P4zCe_Kpyblg",
+    "name": "Демон",
+    "start": "2026-12-12T18:26:55Z",
+    "peak": 227,
+    "has_viewers": true,
+    "title": "test2",
+    "thumb": "https://i.ytimg.com/vi/ENXgRgFEKrw/maxresdefault.jpg?v=1",
+    "viewers": 227
    }
   },
   "ended": [
-   {
-    "vid": "_FS9F1UCvmo",
-    "cid": "UC3pO5gXAlD9FQdHNbu7gTtQ",
-    "name": "Федук",
-    "start": "2026-12-10T09:15:27Z",
-    "peak": 28,
-    "has_viewers": true,
-    "title": "ФРАНЦУЗСКОЕ КИНО 8",
-    "thumb": "https://i.ytimg.com/vi/_FS9F1UCvmo/maxresdefault.jpg?v=12",
-    "viewers": 15,
-    "dur": "2 ч 00 мин"
-   },
    {
     "vid": "paSZx97nuWk",
     "cid": "UCZF2JeZLsEv0cOASy2bC51g",
@@ -255,9 +243,21 @@
     "thumb": "https://i.ytimg.com/vi/BfK4NUYLuJE/maxresdefault.jpg?v=26",
     "viewers": 4836,
     "dur": "3 ч 22 мин"
+   },
+   {
+    "vid": "jQNLM8zgvd4",
+    "cid": "UCDxns5jCJ09P4zCe_Kpyblg",
+    "name": "Демон",
+    "start": "2026-12-12T12:48:46Z",
+    "peak": 9765,
+    "has_viewers": true,
+    "title": "my name is...",
+    "thumb": "https://i.ytimg.com/vi/jQNLM8zgvd4/maxresdefault.jpg?v=1a8",
+    "viewers": 421,
+    "dur": "5 ч 33 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 3</b>\n\n<b><a href=\"https://youtu.be/jQNLM8zgvd4\">Демон</a></b> · 421 👁 · 5 ч 26 мин\n└ my name is...\n\n<b><a href=\"https://youtu.be/-wTA35lPunA\">Депутат</a></b> · 14 👁 · 4 ч 13 мин\n└ Прямой эфир 12.12.2026\n\n<b><a href=\"https://youtu.be/YWpkt9LqAKw\">Герман Ягодка</a></b> · 1 👁 · 4 ч 10 мин\n└ кошка",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 3</b>\n\n<b><a href=\"https://youtu.be/ENXgRgFEKrw\">Демон</a></b> · 227 👁 · 3 мин\n└ test2\n\n<b><a href=\"https://youtu.be/-wTA35lPunA\">Депутат</a></b> · 18 👁 · 4 ч 28 мин\n└ Прямой эфир 12.12.2026\n\n<b><a href=\"https://youtu.be/YWpkt9LqAKw\">Герман Ягодка</a></b> · 4 👁 · 4 ч 25 мин\n└ кошка",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
