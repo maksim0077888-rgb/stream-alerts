@@ -46,11 +46,11 @@
     "cid": "UCDxns5jCJ09P4zCe_Kpyblg",
     "name": "Демон",
     "start": "2026-12-12T12:48:46Z",
-    "peak": 6105,
+    "peak": 9765,
     "has_viewers": true,
     "title": "my name is...",
-    "thumb": "https://i.ytimg.com/vi/jQNLM8zgvd4/maxresdefault.jpg?v=150",
-    "viewers": 418
+    "thumb": "https://i.ytimg.com/vi/jQNLM8zgvd4/maxresdefault.jpg?v=165",
+    "viewers": 9765
    },
    "BfK4NUYLuJE": {
     "vid": "BfK4NUYLuJE",
@@ -60,8 +60,8 @@
     "peak": 5735,
     "has_viewers": true,
     "title": "Проэкт Голосоид",
-    "thumb": "https://i.ytimg.com/vi/BfK4NUYLuJE/maxresdefault.jpg?v=23",
-    "viewers": 4986
+    "thumb": "https://i.ytimg.com/vi/BfK4NUYLuJE/maxresdefault.jpg?v=26",
+    "viewers": 4836
    },
    "YWpkt9LqAKw": {
     "vid": "YWpkt9LqAKw",
@@ -72,7 +72,7 @@
     "has_viewers": true,
     "title": "кошка",
     "thumb": "https://i.ytimg.com/vi/YWpkt9LqAKw/maxresdefault.jpg?v=b",
-    "viewers": 4
+    "viewers": 3
    },
    "-wTA35lPunA": {
     "vid": "-wTA35lPunA",
@@ -83,7 +83,7 @@
     "has_viewers": true,
     "title": "Прямой эфир 12.12.2026",
     "thumb": "https://i.ytimg.com/vi/-wTA35lPunA/maxresdefault.jpg?v=6b1d20fb",
-    "viewers": 23
+    "viewers": 27
    }
   },
   "ended": [
@@ -268,7 +268,7 @@
     "dur": "2 ч 53 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 4</b>\n\n<b><a href=\"https://youtu.be/BfK4NUYLuJE\">ПАПИЧ</a></b> · 4986 👁 · 3 ч 01 мин\n└ Проэкт Голосоид\n\n<b><a href=\"https://youtu.be/jQNLM8zgvd4\">Демон</a></b> · 418 👁 · 4 ч 11 мин\n└ my name is...\n\n<b><a href=\"https://youtu.be/-wTA35lPunA\">Депутат</a></b> · 23 👁 · 2 ч 58 мин\n└ Прямой эфир 12.12.2026\n\n<b><a href=\"https://youtu.be/YWpkt9LqAKw\">Герман Ягодка</a></b> · 4 👁 · 2 ч 55 мин\n└ кошка",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 4</b>\n\n<b><a href=\"https://youtu.be/jQNLM8zgvd4\">Демон</a></b> · 9765 👁 · 4 ч 26 мин\n└ my name is...\n\n<b><a href=\"https://youtu.be/BfK4NUYLuJE\">ПАПИЧ</a></b> · 4836 👁 · 3 ч 15 мин\n└ Проэкт Голосоид\n\n<b><a href=\"https://youtu.be/-wTA35lPunA\">Депутат</a></b> · 27 👁 · 3 ч 13 мин\n└ Прямой эфир 12.12.2026\n\n<b><a href=\"https://youtu.be/YWpkt9LqAKw\">Герман Ягодка</a></b> · 3 👁 · 3 ч 10 мин\n└ кошка",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
