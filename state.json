@@ -49,8 +49,8 @@
     "peak": 6105,
     "has_viewers": true,
     "title": "my name is...",
-    "thumb": "https://i.ytimg.com/vi/jQNLM8zgvd4/maxresdefault.jpg?v=12a",
-    "viewers": 333
+    "thumb": "https://i.ytimg.com/vi/jQNLM8zgvd4/maxresdefault.jpg?v=13e",
+    "viewers": 303
    },
    "BfK4NUYLuJE": {
     "vid": "BfK4NUYLuJE",
@@ -60,8 +60,8 @@
     "peak": 5735,
     "has_viewers": true,
     "title": "Проэкт Голосоид",
-    "thumb": "https://i.ytimg.com/vi/BfK4NUYLuJE/maxresdefault.jpg?v=1d",
-    "viewers": 5337
+    "thumb": "https://i.ytimg.com/vi/BfK4NUYLuJE/maxresdefault.jpg?v=20",
+    "viewers": 5225
    },
    "YWpkt9LqAKw": {
     "vid": "YWpkt9LqAKw",
@@ -83,7 +83,7 @@
     "has_viewers": true,
     "title": "Прямой эфир 12.12.2026",
     "thumb": "https://i.ytimg.com/vi/-wTA35lPunA/maxresdefault.jpg?v=6b1d20fb",
-    "viewers": 21
+    "viewers": 15
    }
   },
   "ended": [
@@ -268,7 +268,7 @@
     "dur": "2 ч 53 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 4</b>\n\n<b><a href=\"https://youtu.be/BfK4NUYLuJE\">ПАПИЧ</a></b> · 5337 👁 · 2 ч 31 мин\n└ Проэкт Голосоид\n\n<b><a href=\"https://youtu.be/jQNLM8zgvd4\">Демон</a></b> · 333 👁 · 3 ч 41 мин\n└ my name is...\n\n<b><a href=\"https://youtu.be/-wTA35lPunA\">Депутат</a></b> · 21 👁 · 2 ч 28 мин\n└ Прямой эфир 12.12.2026\n\n<b><a href=\"https://youtu.be/YWpkt9LqAKw\">Герман Ягодка</a></b> · 4 👁 · 2 ч 25 мин\n└ кошка",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 4</b>\n\n<b><a href=\"https://youtu.be/BfK4NUYLuJE\">ПАПИЧ</a></b> · 5225 👁 · 2 ч 45 мин\n└ Проэкт Голосоид\n\n<b><a href=\"https://youtu.be/jQNLM8zgvd4\">Демон</a></b> · 303 👁 · 3 ч 56 мин\n└ my name is...\n\n<b><a href=\"https://youtu.be/-wTA35lPunA\">Депутат</a></b> · 15 👁 · 2 ч 43 мин\n└ Прямой эфир 12.12.2026\n\n<b><a href=\"https://youtu.be/YWpkt9LqAKw\">Герман Ягодка</a></b> · 4 👁 · 2 ч 40 мин\n└ кошка",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
