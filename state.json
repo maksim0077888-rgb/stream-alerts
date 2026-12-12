@@ -50,7 +50,7 @@
     "has_viewers": true,
     "title": "кошка",
     "thumb": "https://i.ytimg.com/vi/YWpkt9LqAKw/maxresdefault.jpg?v=b",
-    "viewers": 0
+    "viewers": 5
    },
    "SwK9w6o40Xs": {
     "vid": "SwK9w6o40Xs",
@@ -60,8 +60,8 @@
     "peak": 271,
     "has_viewers": true,
     "title": "ау",
-    "thumb": "https://i.ytimg.com/vi/SwK9w6o40Xs/maxresdefault.jpg?v=6",
-    "viewers": 271
+    "thumb": "https://i.ytimg.com/vi/SwK9w6o40Xs/maxresdefault.jpg?v=8",
+    "viewers": 242
    }
   },
   "ended": [
@@ -246,7 +246,7 @@
     "dur": "10 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/SwK9w6o40Xs\">Демон</a></b> · 271 👁 · 20 мин\n└ ау\n\n<b><a href=\"https://youtu.be/YWpkt9LqAKw\">Герман Ягодка</a></b> · 0 👁 · 5 ч 40 мин\n└ кошка",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/SwK9w6o40Xs\">Демон</a></b> · 242 👁 · 35 мин\n└ ау\n\n<b><a href=\"https://youtu.be/YWpkt9LqAKw\">Герман Ягодка</a></b> · 5 👁 · 5 ч 55 мин\n└ кошка",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
