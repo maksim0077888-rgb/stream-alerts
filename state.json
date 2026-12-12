@@ -41,17 +41,6 @@
  "board": {
   "msg": 146,
   "streams": {
-   "YWpkt9LqAKw": {
-    "vid": "YWpkt9LqAKw",
-    "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
-    "name": "Герман Ягодка",
-    "start": "2026-12-12T14:05:04Z",
-    "peak": 269,
-    "has_viewers": true,
-    "title": "кошка",
-    "thumb": "https://i.ytimg.com/vi/YWpkt9LqAKw/maxresdefault.jpg?v=b",
-    "viewers": 1
-   },
    "8X9Whbj41bc": {
     "vid": "8X9Whbj41bc",
     "cid": "UC3pO5gXAlD9FQdHNbu7gTtQ",
@@ -60,23 +49,11 @@
     "peak": 29,
     "has_viewers": true,
     "title": "Французское кино 11",
-    "thumb": "https://i.ytimg.com/vi/8X9Whbj41bc/maxresdefault.jpg?v=9",
-    "viewers": 29
+    "thumb": "https://i.ytimg.com/vi/8X9Whbj41bc/maxresdefault.jpg?v=c",
+    "viewers": 25
    }
   },
   "ended": [
-   {
-    "vid": "mFTysXenURI",
-    "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
-    "name": "Гундос",
-    "start": "2026-12-10T17:34:22Z",
-    "peak": 1029,
-    "has_viewers": true,
-    "title": "УсадьбаТВ 2026-12-10",
-    "thumb": "https://i.ytimg.com/vi/mFTysXenURI/maxresdefault.jpg?v=12",
-    "viewers": 1029,
-    "dur": "1 ч 26 мин"
-   },
    {
     "vid": "RrpU4qm0GuM",
     "cid": "UCCcEQ8Wwy8XliMS-vyXEyzw",
@@ -244,9 +221,21 @@
     "thumb": "https://i.ytimg.com/vi/SwK9w6o40Xs/maxresdefault.jpg?v=13",
     "viewers": 290,
     "dur": "1 ч 45 мин"
+   },
+   {
+    "vid": "YWpkt9LqAKw",
+    "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
+    "name": "Герман Ягодка",
+    "start": "2026-12-12T14:05:04Z",
+    "peak": 269,
+    "has_viewers": true,
+    "title": "кошка",
+    "thumb": "https://i.ytimg.com/vi/YWpkt9LqAKw/maxresdefault.jpg?v=b",
+    "viewers": 1,
+    "dur": "56 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/8X9Whbj41bc\">Федук</a></b> · 29 👁 · 44 мин\n└ Французское кино 11\n\n<b><a href=\"https://youtu.be/YWpkt9LqAKw\">Герман Ягодка</a></b> · 1 👁 · 7 ч 40 мин\n└ кошка",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/8X9Whbj41bc\">Федук</a></b> · 25 👁 · 1 ч 00 мин\n└ Французское кино 11",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
