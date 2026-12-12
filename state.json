@@ -50,44 +50,21 @@
     "has_viewers": true,
     "title": "кошка",
     "thumb": "https://i.ytimg.com/vi/YWpkt9LqAKw/maxresdefault.jpg?v=b",
-    "viewers": 3
-   },
-   "-IupmZAshfQ": {
-    "vid": "-IupmZAshfQ",
-    "cid": "UCDxns5jCJ09P4zCe_Kpyblg",
-    "name": "Демон",
-    "start": "2026-12-12T19:26:27Z",
-    "peak": 33,
-    "has_viewers": true,
-    "title": "FR4GRTHWJHDTSJHET",
-    "thumb": "https://i.ytimg.com/vi/-IupmZAshfQ/maxresdefault.jpg?v=1",
-    "viewers": 33
+    "viewers": 0
    },
    "SwK9w6o40Xs": {
     "vid": "SwK9w6o40Xs",
     "cid": "UCDxns5jCJ09P4zCe_Kpyblg",
     "name": "Демон",
     "start": "2026-12-12T19:25:26Z",
-    "peak": 134,
+    "peak": 271,
     "has_viewers": true,
     "title": "ау",
-    "thumb": "https://i.ytimg.com/vi/SwK9w6o40Xs/maxresdefault.jpg?v=1",
-    "viewers": 134
+    "thumb": "https://i.ytimg.com/vi/SwK9w6o40Xs/maxresdefault.jpg?v=6",
+    "viewers": 271
    }
   },
   "ended": [
-   {
-    "vid": "s9VX2KWxlnU",
-    "cid": "UC3pO5gXAlD9FQdHNbu7gTtQ",
-    "name": "Федук",
-    "start": "2026-12-10T11:10:58Z",
-    "peak": 14,
-    "has_viewers": true,
-    "title": "ФРАНЦУЗСКОЕ КИНО 9",
-    "thumb": "https://i.ytimg.com/vi/s9VX2KWxlnU/maxresdefault.jpg?v=55",
-    "viewers": 2,
-    "dur": "7 ч 05 мин"
-   },
    {
     "vid": "ZwS1CR_6HUM",
     "cid": "UCcUNTjgQSJU_u1ijq7IkQdw",
@@ -255,9 +232,21 @@
     "thumb": "https://i.ytimg.com/vi/ENXgRgFEKrw/maxresdefault.jpg?v=a",
     "viewers": 7,
     "dur": "49 мин"
+   },
+   {
+    "vid": "-IupmZAshfQ",
+    "cid": "UCDxns5jCJ09P4zCe_Kpyblg",
+    "name": "Демон",
+    "start": "2026-12-12T19:26:27Z",
+    "peak": 33,
+    "has_viewers": true,
+    "title": "FR4GRTHWJHDTSJHET",
+    "thumb": "https://i.ytimg.com/vi/-IupmZAshfQ/maxresdefault.jpg?v=1",
+    "viewers": 33,
+    "dur": "10 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 3</b>\n\n<b><a href=\"https://youtu.be/SwK9w6o40Xs\">Демон</a></b> · 134 👁 · 5 мин\n└ ау\n\n<b><a href=\"https://youtu.be/-IupmZAshfQ\">Демон</a></b> · 33 👁 · 4 мин\n└ FR4GRTHWJHDTSJHET\n\n<b><a href=\"https://youtu.be/YWpkt9LqAKw\">Герман Ягодка</a></b> · 3 👁 · 5 ч 25 мин\n└ кошка",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/SwK9w6o40Xs\">Демон</a></b> · 271 👁 · 20 мин\n└ ау\n\n<b><a href=\"https://youtu.be/YWpkt9LqAKw\">Герман Ягодка</a></b> · 0 👁 · 5 ч 40 мин\n└ кошка",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
