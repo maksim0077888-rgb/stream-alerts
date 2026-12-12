@@ -49,8 +49,8 @@
     "peak": 320,
     "has_viewers": true,
     "title": "my name is...",
-    "thumb": "https://i.ytimg.com/vi/jQNLM8zgvd4/maxresdefault.jpg?v=ec",
-    "viewers": 257
+    "thumb": "https://i.ytimg.com/vi/jQNLM8zgvd4/maxresdefault.jpg?v=101",
+    "viewers": 287
    },
    "BfK4NUYLuJE": {
     "vid": "BfK4NUYLuJE",
@@ -60,8 +60,8 @@
     "peak": 5735,
     "has_viewers": true,
     "title": "Проэкт Голосоид",
-    "thumb": "https://i.ytimg.com/vi/BfK4NUYLuJE/maxresdefault.jpg?v=14",
-    "viewers": 5735
+    "thumb": "https://i.ytimg.com/vi/BfK4NUYLuJE/maxresdefault.jpg?v=17",
+    "viewers": 5707
    },
    "YWpkt9LqAKw": {
     "vid": "YWpkt9LqAKw",
@@ -72,7 +72,7 @@
     "has_viewers": true,
     "title": "кошка",
     "thumb": "https://i.ytimg.com/vi/YWpkt9LqAKw/maxresdefault.jpg?v=b",
-    "viewers": 16
+    "viewers": 8
    },
    "-wTA35lPunA": {
     "vid": "-wTA35lPunA",
@@ -83,7 +83,7 @@
     "has_viewers": true,
     "title": "Прямой эфир 12.12.2026",
     "thumb": "https://i.ytimg.com/vi/-wTA35lPunA/maxresdefault.jpg?v=6b1d20fb",
-    "viewers": 17
+    "viewers": 20
    }
   },
   "ended": [
@@ -268,7 +268,7 @@
     "dur": "2 ч 53 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 4</b>\n\n<b><a href=\"https://youtu.be/BfK4NUYLuJE\">ПАПИЧ</a></b> · 5735 👁 · 1 ч 45 мин\n└ Проэкт Голосоид\n\n<b><a href=\"https://youtu.be/jQNLM8zgvd4\">Демон</a></b> · 257 👁 · 2 ч 56 мин\n└ my name is...\n\n<b><a href=\"https://youtu.be/-wTA35lPunA\">Депутат</a></b> · 17 👁 · 1 ч 43 мин\n└ Прямой эфир 12.12.2026\n\n<b><a href=\"https://youtu.be/YWpkt9LqAKw\">Герман Ягодка</a></b> · 16 👁 · 1 ч 40 мин\n└ кошка",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 4</b>\n\n<b><a href=\"https://youtu.be/BfK4NUYLuJE\">ПАПИЧ</a></b> · 5707 👁 · 2 ч 01 мин\n└ Проэкт Голосоид\n\n<b><a href=\"https://youtu.be/jQNLM8zgvd4\">Демон</a></b> · 287 👁 · 3 ч 11 мин\n└ my name is...\n\n<b><a href=\"https://youtu.be/-wTA35lPunA\">Депутат</a></b> · 20 👁 · 1 ч 58 мин\n└ Прямой эфир 12.12.2026\n\n<b><a href=\"https://youtu.be/YWpkt9LqAKw\">Герман Ягодка</a></b> · 8 👁 · 1 ч 55 мин\n└ кошка",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
