@@ -52,42 +52,19 @@
     "thumb": "https://i.ytimg.com/vi/YWpkt9LqAKw/maxresdefault.jpg?v=b",
     "viewers": 1
    },
-   "-wTA35lPunA": {
-    "vid": "-wTA35lPunA",
-    "cid": "UCCcEQ8Wwy8XliMS-vyXEyzw",
-    "name": "Депутат",
-    "start": "2026-12-12T14:01:50Z",
-    "peak": 29,
-    "has_viewers": true,
-    "title": "Прямой эфир 12.12.2026",
-    "thumb": "https://i.ytimg.com/vi/-wTA35lPunA/maxresdefault.jpg?v=6b1d20fb",
-    "viewers": 19
-   },
    "ENXgRgFEKrw": {
     "vid": "ENXgRgFEKrw",
     "cid": "UCDxns5jCJ09P4zCe_Kpyblg",
     "name": "Демон",
     "start": "2026-12-12T18:26:55Z",
-    "peak": 287,
+    "peak": 301,
     "has_viewers": true,
     "title": "test2",
-    "thumb": "https://i.ytimg.com/vi/ENXgRgFEKrw/maxresdefault.jpg?v=4",
-    "viewers": 287
+    "thumb": "https://i.ytimg.com/vi/ENXgRgFEKrw/maxresdefault.jpg?v=7",
+    "viewers": 301
    }
   },
   "ended": [
-   {
-    "vid": "paSZx97nuWk",
-    "cid": "UCZF2JeZLsEv0cOASy2bC51g",
-    "name": "Don Simon",
-    "start": "2026-12-10T09:39:58Z",
-    "peak": 93,
-    "has_viewers": true,
-    "title": "= Дон Симон - Поговорим=",
-    "thumb": "https://i.ytimg.com/vi/paSZx97nuWk/maxresdefault.jpg?v=6b1a7365",
-    "viewers": 93,
-    "dur": "2 ч 02 мин"
-   },
    {
     "vid": "i8IDEbxO4CQ",
     "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
@@ -255,9 +232,21 @@
     "thumb": "https://i.ytimg.com/vi/jQNLM8zgvd4/maxresdefault.jpg?v=1a8",
     "viewers": 421,
     "dur": "5 ч 33 мин"
+   },
+   {
+    "vid": "-wTA35lPunA",
+    "cid": "UCCcEQ8Wwy8XliMS-vyXEyzw",
+    "name": "Депутат",
+    "start": "2026-12-12T14:01:50Z",
+    "peak": 29,
+    "has_viewers": true,
+    "title": "Прямой эфир 12.12.2026",
+    "thumb": "https://i.ytimg.com/vi/-wTA35lPunA/maxresdefault.jpg?v=6b1d20fb",
+    "viewers": 19,
+    "dur": "4 ч 52 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 3</b>\n\n<b><a href=\"https://youtu.be/ENXgRgFEKrw\">Демон</a></b> · 287 👁 · 18 мин\n└ test2\n\n<b><a href=\"https://youtu.be/-wTA35lPunA\">Депутат</a></b> · 19 👁 · 4 ч 43 мин\n└ Прямой эфир 12.12.2026\n\n<b><a href=\"https://youtu.be/YWpkt9LqAKw\">Герман Ягодка</a></b> · 1 👁 · 4 ч 40 мин\n└ кошка",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/ENXgRgFEKrw\">Демон</a></b> · 301 👁 · 33 мин\n└ test2\n\n<b><a href=\"https://youtu.be/YWpkt9LqAKw\">Герман Ягодка</a></b> · 1 👁 · 4 ч 55 мин\n└ кошка",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
