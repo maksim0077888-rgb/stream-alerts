@@ -41,42 +41,30 @@
  "board": {
   "msg": 146,
   "streams": {
-   "-C-87pPHPnE": {
-    "vid": "-C-87pPHPnE",
-    "cid": "UC3pO5gXAlD9FQdHNbu7gTtQ",
-    "name": "Федук",
-    "start": "2026-12-12T10:51:36Z",
-    "peak": 35,
-    "has_viewers": true,
-    "title": "Французское кино 11",
-    "thumb": "https://i.ytimg.com/vi/-C-87pPHPnE/maxresdefault.jpg?v=1f",
-    "viewers": 18
-   },
    "jQNLM8zgvd4": {
     "vid": "jQNLM8zgvd4",
     "cid": "UCDxns5jCJ09P4zCe_Kpyblg",
     "name": "Демон",
     "start": "2026-12-12T12:48:46Z",
-    "peak": 236,
+    "peak": 238,
     "has_viewers": true,
     "title": "my name is...",
-    "thumb": "https://i.ytimg.com/vi/jQNLM8zgvd4/maxresdefault.jpg?v=51",
-    "viewers": 236
+    "thumb": "https://i.ytimg.com/vi/jQNLM8zgvd4/maxresdefault.jpg?v=64",
+    "viewers": 238
+   },
+   "BfK4NUYLuJE": {
+    "vid": "BfK4NUYLuJE",
+    "cid": "UCbt5BCs0aUDgNwRaUnKtXwA",
+    "name": "ПАПИЧ",
+    "start": "2026-12-12T13:59:30Z",
+    "peak": 1404,
+    "has_viewers": true,
+    "title": "Проэкт Голосоид",
+    "thumb": "https://i.ytimg.com/vi/BfK4NUYLuJE/maxresdefault.jpg?v=1",
+    "viewers": 1404
    }
   },
   "ended": [
-   {
-    "vid": "TojGstke5VY",
-    "cid": "UCGZvpQlc9dMl30uqbx7scHA",
-    "name": "Рифляй",
-    "start": "2026-12-09T15:58:54Z",
-    "peak": 184,
-    "has_viewers": true,
-    "title": "Разговорный стрим под пивко",
-    "thumb": "https://i.ytimg.com/vi/TojGstke5VY/maxresdefault.jpg?v=6b19794a",
-    "viewers": 104,
-    "dur": "6 ч 17 мин"
-   },
    {
     "vid": "y4yWAAnXFlE",
     "cid": "UC3pO5gXAlD9FQdHNbu7gTtQ",
@@ -244,9 +232,21 @@
     "thumb": "https://i.ytimg.com/vi/wLhwik0WA60/maxresdefault.jpg?v=40",
     "viewers": 241,
     "dur": "6 ч 07 мин"
+   },
+   {
+    "vid": "-C-87pPHPnE",
+    "cid": "UC3pO5gXAlD9FQdHNbu7gTtQ",
+    "name": "Федук",
+    "start": "2026-12-12T10:51:36Z",
+    "peak": 35,
+    "has_viewers": true,
+    "title": "Французское кино 11",
+    "thumb": "https://i.ytimg.com/vi/-C-87pPHPnE/maxresdefault.jpg?v=1f",
+    "viewers": 18,
+    "dur": "2 ч 53 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/jQNLM8zgvd4\">Демон</a></b> · 236 👁 · 56 мин\n└ my name is...\n\n<b><a href=\"https://youtu.be/-C-87pPHPnE\">Федук</a></b> · 18 👁 · 2 ч 53 мин\n└ Французское кино 11",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/BfK4NUYLuJE\">ПАПИЧ</a></b> · 1404 👁 · 1 мин\n└ Проэкт Голосоид\n\n<b><a href=\"https://youtu.be/jQNLM8zgvd4\">Демон</a></b> · 238 👁 · 1 ч 11 мин\n└ my name is...",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
