@@ -50,18 +50,18 @@
     "has_viewers": true,
     "title": "кошка",
     "thumb": "https://i.ytimg.com/vi/YWpkt9LqAKw/maxresdefault.jpg?v=b",
-    "viewers": 2
+    "viewers": 1
    },
    "8X9Whbj41bc": {
     "vid": "8X9Whbj41bc",
     "cid": "UC3pO5gXAlD9FQdHNbu7gTtQ",
     "name": "Федук",
     "start": "2026-12-12T21:00:28Z",
-    "peak": 23,
+    "peak": 29,
     "has_viewers": true,
     "title": "Французское кино 11",
-    "thumb": "https://i.ytimg.com/vi/8X9Whbj41bc/maxresdefault.jpg?v=6",
-    "viewers": 23
+    "thumb": "https://i.ytimg.com/vi/8X9Whbj41bc/maxresdefault.jpg?v=9",
+    "viewers": 29
    }
   },
   "ended": [
@@ -246,7 +246,7 @@
     "dur": "1 ч 45 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/8X9Whbj41bc\">Федук</a></b> · 23 👁 · 30 мин\n└ Французское кино 11\n\n<b><a href=\"https://youtu.be/YWpkt9LqAKw\">Герман Ягодка</a></b> · 2 👁 · 7 ч 25 мин\n└ кошка",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/8X9Whbj41bc\">Федук</a></b> · 29 👁 · 44 мин\n└ Французское кино 11\n\n<b><a href=\"https://youtu.be/YWpkt9LqAKw\">Герман Ягодка</a></b> · 1 👁 · 7 ч 40 мин\n└ кошка",
   "kind": "text",
   "created": "2026-11-29T10:00:47.024803+00:00"
  }
