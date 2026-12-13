@@ -38,5 +38,24 @@
   "https://www.youtube.com/watch?v=hn69kR7KNv8": "UCZF2JeZLsEv0cOASy2bC51g"
  },
  "day": "2026-12-13",
- "board": null
+ "board": {
+  "msg": 154,
+  "streams": {
+   "O5JvT7n-iNg": {
+    "vid": "O5JvT7n-iNg",
+    "cid": "UC3pO5gXAlD9FQdHNbu7gTtQ",
+    "name": "Федук",
+    "start": "2026-12-13T10:45:22Z",
+    "peak": 0,
+    "has_viewers": false,
+    "title": "Французское кино 12",
+    "thumb": "https://i.ytimg.com/vi/O5JvT7n-iNg/maxresdefault.jpg",
+    "viewers": 0
+   }
+  },
+  "ended": [],
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/O5JvT7n-iNg\">Федук</a></b> · 0 мин\n└ Французское кино 12",
+  "kind": "text",
+  "created": "2026-12-13T10:45:30.068613+00:00"
+ }
 }
