@@ -49,19 +49,19 @@
     "peak": 206,
     "has_viewers": true,
     "title": "уборка",
-    "thumb": "https://i.ytimg.com/vi/jLoS_X7-WPg/maxresdefault.jpg?v=15",
-    "viewers": 206
+    "thumb": "https://i.ytimg.com/vi/jLoS_X7-WPg/maxresdefault.jpg?v=18",
+    "viewers": 190
    },
-   "O0j6Q9WQi-o": {
-    "vid": "O0j6Q9WQi-o",
+   "kXT0DAvj-ZM": {
+    "vid": "kXT0DAvj-ZM",
     "cid": "UC3pO5gXAlD9FQdHNbu7gTtQ",
     "name": "Федук",
-    "start": "2026-12-13T14:26:04Z",
-    "peak": 7,
+    "start": "2026-12-13T14:38:03Z",
+    "peak": 4,
     "has_viewers": true,
-    "title": "французское кино 14",
-    "thumb": "https://i.ytimg.com/vi/O0j6Q9WQi-o/maxresdefault.jpg?v=6b1eaaf2",
-    "viewers": 7
+    "title": "Французское кино 15",
+    "thumb": "https://i.ytimg.com/vi/kXT0DAvj-ZM/maxresdefault.jpg?v=2",
+    "viewers": 4
    }
   },
   "ended": [
@@ -100,9 +100,21 @@
     "thumb": "https://i.ytimg.com/vi/9mKqdSUcFDA/maxresdefault.jpg?v=2",
     "viewers": 10,
     "dur": "24 мин"
+   },
+   {
+    "vid": "O0j6Q9WQi-o",
+    "cid": "UC3pO5gXAlD9FQdHNbu7gTtQ",
+    "name": "Федук",
+    "start": "2026-12-13T14:26:04Z",
+    "peak": 7,
+    "has_viewers": true,
+    "title": "французское кино 14",
+    "thumb": "https://i.ytimg.com/vi/O0j6Q9WQi-o/maxresdefault.jpg?v=6b1eaaf2",
+    "viewers": 7,
+    "dur": "19 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/jLoS_X7-WPg\">Демон</a></b> · 206 👁 · 1 ч 44 мин\n└ уборка\n\n<b><a href=\"https://youtu.be/O0j6Q9WQi-o\">Федук</a></b> · 7 👁 · 4 мин\n└ французское кино 14",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/jLoS_X7-WPg\">Демон</a></b> · 190 👁 · 1 ч 59 мин\n└ уборка\n\n<b><a href=\"https://youtu.be/kXT0DAvj-ZM\">Федук</a></b> · 4 👁 · 7 мин\n└ Французское кино 15",
   "kind": "text",
   "created": "2026-12-13T10:45:30.068613+00:00"
  }
