@@ -41,17 +41,6 @@
  "board": {
   "msg": 154,
   "streams": {
-   "-dhNtgZHl-s": {
-    "vid": "-dhNtgZHl-s",
-    "cid": "UC3pO5gXAlD9FQdHNbu7gTtQ",
-    "name": "Федук",
-    "start": "2026-12-13T11:34:15Z",
-    "peak": 19,
-    "has_viewers": true,
-    "title": "Французское кино 12",
-    "thumb": "https://i.ytimg.com/vi/-dhNtgZHl-s/maxresdefault.jpg?v=1e",
-    "viewers": 16
-   },
    "jLoS_X7-WPg": {
     "vid": "jLoS_X7-WPg",
     "cid": "UCDxns5jCJ09P4zCe_Kpyblg",
@@ -60,8 +49,19 @@
     "peak": 184,
     "has_viewers": true,
     "title": "уборка",
-    "thumb": "https://i.ytimg.com/vi/jLoS_X7-WPg/maxresdefault.jpg?v=f",
-    "viewers": 184
+    "thumb": "https://i.ytimg.com/vi/jLoS_X7-WPg/maxresdefault.jpg?v=12",
+    "viewers": 178
+   },
+   "9mKqdSUcFDA": {
+    "vid": "9mKqdSUcFDA",
+    "cid": "UC3pO5gXAlD9FQdHNbu7gTtQ",
+    "name": "Федук",
+    "start": "2026-12-13T14:06:03Z",
+    "peak": 10,
+    "has_viewers": true,
+    "title": "Французское кино 13",
+    "thumb": "https://i.ytimg.com/vi/9mKqdSUcFDA/maxresdefault.jpg?v=2",
+    "viewers": 10
    }
   },
   "ended": [
@@ -76,9 +76,21 @@
     "thumb": "https://i.ytimg.com/vi/O5JvT7n-iNg/maxresdefault.jpg?v=9",
     "viewers": 8,
     "dur": "1 ч 00 мин"
+   },
+   {
+    "vid": "-dhNtgZHl-s",
+    "cid": "UC3pO5gXAlD9FQdHNbu7gTtQ",
+    "name": "Федук",
+    "start": "2026-12-13T11:34:15Z",
+    "peak": 19,
+    "has_viewers": true,
+    "title": "Французское кино 12",
+    "thumb": "https://i.ytimg.com/vi/-dhNtgZHl-s/maxresdefault.jpg?v=1e",
+    "viewers": 16,
+    "dur": "2 ч 41 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/jLoS_X7-WPg\">Демон</a></b> · 184 👁 · 1 ч 14 мин\n└ уборка\n\n<b><a href=\"https://youtu.be/-dhNtgZHl-s\">Федук</a></b> · 16 👁 · 2 ч 26 мин\n└ Французское кино 12",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/jLoS_X7-WPg\">Демон</a></b> · 178 👁 · 1 ч 29 мин\n└ уборка\n\n<b><a href=\"https://youtu.be/9mKqdSUcFDA\">Федук</a></b> · 10 👁 · 9 мин\n└ Французское кино 13",
   "kind": "text",
   "created": "2026-12-13T10:45:30.068613+00:00"
  }
