@@ -41,16 +41,16 @@
  "board": {
   "msg": 154,
   "streams": {
-   "J4VhPKSJhHg": {
-    "vid": "J4VhPKSJhHg",
+   "-nSl90OiMdo": {
+    "vid": "-nSl90OiMdo",
     "cid": "UC3Eilc5B96kpf0OpyEfoNEg",
     "name": "Ахиллес",
-    "start": "2026-12-13T20:53:47Z",
-    "peak": 33,
+    "start": "2026-12-13T23:27:08Z",
+    "peak": 6,
     "has_viewers": true,
     "title": "да",
-    "thumb": "https://i.ytimg.com/vi/J4VhPKSJhHg/maxresdefault.jpg?v=1b",
-    "viewers": 33
+    "thumb": "https://i.ytimg.com/vi/-nSl90OiMdo/maxresdefault.jpg?v=1",
+    "viewers": 6
    }
   },
   "ended": [
@@ -149,9 +149,21 @@
     "thumb": "https://i.ytimg.com/vi/6mW_uWtPQyo/maxresdefault.jpg?v=11",
     "viewers": 35,
     "dur": "1 ч 27 мин"
+   },
+   {
+    "vid": "J4VhPKSJhHg",
+    "cid": "UC3Eilc5B96kpf0OpyEfoNEg",
+    "name": "Ахиллес",
+    "start": "2026-12-13T20:53:47Z",
+    "peak": 33,
+    "has_viewers": true,
+    "title": "да",
+    "thumb": "https://i.ytimg.com/vi/J4VhPKSJhHg/maxresdefault.jpg?v=1b",
+    "viewers": 33,
+    "dur": "2 ч 29 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/J4VhPKSJhHg\">Ахиллес</a></b> · 33 👁 · 2 ч 21 мин\n└ да",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/-nSl90OiMdo\">Ахиллес</a></b> · 6 👁 · 3 мин\n└ да",
   "kind": "text",
   "created": "2026-12-13T10:45:30.068613+00:00"
  }
