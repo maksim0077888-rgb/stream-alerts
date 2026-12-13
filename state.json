@@ -46,15 +46,15 @@
     "cid": "UC3pO5gXAlD9FQdHNbu7gTtQ",
     "name": "Федук",
     "start": "2026-12-13T10:45:22Z",
-    "peak": 0,
-    "has_viewers": false,
+    "peak": 8,
+    "has_viewers": true,
     "title": "Французское кино 12",
-    "thumb": "https://i.ytimg.com/vi/O5JvT7n-iNg/maxresdefault.jpg",
-    "viewers": 0
+    "thumb": "https://i.ytimg.com/vi/O5JvT7n-iNg/maxresdefault.jpg?v=3",
+    "viewers": 8
    }
   },
   "ended": [],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/O5JvT7n-iNg\">Федук</a></b> · 0 мин\n└ Французское кино 12",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/O5JvT7n-iNg\">Федук</a></b> · 8 👁 · 15 мин\n└ Французское кино 12",
   "kind": "text",
   "created": "2026-12-13T10:45:30.068613+00:00"
  }
