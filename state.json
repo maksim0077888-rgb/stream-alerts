@@ -49,19 +49,19 @@
     "peak": 206,
     "has_viewers": true,
     "title": "уборка",
-    "thumb": "https://i.ytimg.com/vi/jLoS_X7-WPg/maxresdefault.jpg?v=18",
-    "viewers": 190
+    "thumb": "https://i.ytimg.com/vi/jLoS_X7-WPg/maxresdefault.jpg?v=1a",
+    "viewers": 56
    },
    "kXT0DAvj-ZM": {
     "vid": "kXT0DAvj-ZM",
     "cid": "UC3pO5gXAlD9FQdHNbu7gTtQ",
     "name": "Федук",
     "start": "2026-12-13T14:38:03Z",
-    "peak": 4,
+    "peak": 11,
     "has_viewers": true,
     "title": "Французское кино 15",
-    "thumb": "https://i.ytimg.com/vi/kXT0DAvj-ZM/maxresdefault.jpg?v=2",
-    "viewers": 4
+    "thumb": "https://i.ytimg.com/vi/kXT0DAvj-ZM/maxresdefault.jpg?v=4",
+    "viewers": 11
    }
   },
   "ended": [
@@ -114,7 +114,7 @@
     "dur": "19 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/jLoS_X7-WPg\">Демон</a></b> · 190 👁 · 1 ч 59 мин\n└ уборка\n\n<b><a href=\"https://youtu.be/kXT0DAvj-ZM\">Федук</a></b> · 4 👁 · 7 мин\n└ Французское кино 15",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/jLoS_X7-WPg\">Демон</a></b> · 56 👁 · 2 ч 09 мин\n└ уборка\n\n<b><a href=\"https://youtu.be/kXT0DAvj-ZM\">Федук</a></b> · 11 👁 · 17 мин\n└ Французское кино 15",
   "kind": "text",
   "created": "2026-12-13T10:45:30.068613+00:00"
  }
