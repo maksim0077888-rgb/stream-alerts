@@ -49,19 +49,19 @@
     "peak": 19,
     "has_viewers": true,
     "title": "Французское кино 12",
-    "thumb": "https://i.ytimg.com/vi/-dhNtgZHl-s/maxresdefault.jpg?v=12",
-    "viewers": 19
+    "thumb": "https://i.ytimg.com/vi/-dhNtgZHl-s/maxresdefault.jpg?v=15",
+    "viewers": 8
    },
    "jLoS_X7-WPg": {
     "vid": "jLoS_X7-WPg",
     "cid": "UCDxns5jCJ09P4zCe_Kpyblg",
     "name": "Демон",
     "start": "2026-12-13T12:46:16Z",
-    "peak": 141,
+    "peak": 147,
     "has_viewers": true,
     "title": "уборка",
-    "thumb": "https://i.ytimg.com/vi/jLoS_X7-WPg/maxresdefault.jpg?v=3",
-    "viewers": 141
+    "thumb": "https://i.ytimg.com/vi/jLoS_X7-WPg/maxresdefault.jpg?v=6",
+    "viewers": 147
    }
   },
   "ended": [
@@ -78,7 +78,7 @@
     "dur": "1 ч 00 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/jLoS_X7-WPg\">Демон</a></b> · 141 👁 · 14 мин\n└ уборка\n\n<b><a href=\"https://youtu.be/-dhNtgZHl-s\">Федук</a></b> · 19 👁 · 1 ч 26 мин\n└ Французское кино 12",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/jLoS_X7-WPg\">Демон</a></b> · 147 👁 · 29 мин\n└ уборка\n\n<b><a href=\"https://youtu.be/-dhNtgZHl-s\">Федук</a></b> · 8 👁 · 1 ч 41 мин\n└ Французское кино 12",
   "kind": "text",
   "created": "2026-12-13T10:45:30.068613+00:00"
  }
