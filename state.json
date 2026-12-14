@@ -49,8 +49,8 @@
     "peak": 14,
     "has_viewers": true,
     "title": "СКОРО КОНЕЦ пока что года(",
-    "thumb": "https://i.ytimg.com/vi/XbkTMhwTyGY/maxresdefault.jpg?v=2b",
-    "viewers": 4
+    "thumb": "https://i.ytimg.com/vi/XbkTMhwTyGY/maxresdefault.jpg?v=2e",
+    "viewers": 8
    },
    "MnIVWLzguHA": {
     "vid": "MnIVWLzguHA",
@@ -60,8 +60,19 @@
     "peak": 39,
     "has_viewers": true,
     "title": "было или нет",
-    "thumb": "https://i.ytimg.com/vi/MnIVWLzguHA/maxresdefault.jpg?v=6",
+    "thumb": "https://i.ytimg.com/vi/MnIVWLzguHA/maxresdefault.jpg?v=a",
     "viewers": 39
+   },
+   "ielK5ugyv6k": {
+    "vid": "ielK5ugyv6k",
+    "cid": "UCbt5BCs0aUDgNwRaUnKtXwA",
+    "name": "ПАПИЧ",
+    "start": "2026-12-14T13:45:36Z",
+    "peak": 3708,
+    "has_viewers": true,
+    "title": "Проэкт Выживоид",
+    "thumb": "https://i.ytimg.com/vi/ielK5ugyv6k/maxresdefault.jpg?v=3",
+    "viewers": 3708
    }
   },
   "ended": [
@@ -210,7 +221,7 @@
     "dur": "16 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/MnIVWLzguHA\">Ахиллес</a></b> · 39 👁 · 28 мин\n└ было или нет\n\n<b><a href=\"https://youtu.be/XbkTMhwTyGY\">Школа Сук</a></b> · 4 👁 · 3 ч 31 мин\n└ СКОРО КОНЕЦ пока что года(",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 3</b>\n\n<b><a href=\"https://youtu.be/ielK5ugyv6k\">ПАПИЧ</a></b> · 3708 👁 · 15 мин\n└ Проэкт Выживоид\n\n<b><a href=\"https://youtu.be/MnIVWLzguHA\">Ахиллес</a></b> · 39 👁 · 44 мин\n└ было или нет\n\n<b><a href=\"https://youtu.be/XbkTMhwTyGY\">Школа Сук</a></b> · 8 👁 · 3 ч 47 мин\n└ СКОРО КОНЕЦ пока что года(",
   "kind": "text",
   "created": "2026-12-13T10:45:30.068613+00:00"
  }
