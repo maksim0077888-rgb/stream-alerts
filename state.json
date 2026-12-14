@@ -50,18 +50,7 @@
     "has_viewers": true,
     "title": "было или нет",
     "thumb": "https://i.ytimg.com/vi/MnIVWLzguHA/maxresdefault.jpg?v=27",
-    "viewers": 4
-   },
-   "ielK5ugyv6k": {
-    "vid": "ielK5ugyv6k",
-    "cid": "UCbt5BCs0aUDgNwRaUnKtXwA",
-    "name": "ПАПИЧ",
-    "start": "2026-12-14T13:45:36Z",
-    "peak": 5843,
-    "has_viewers": true,
-    "title": "Проэкт Выживоид",
-    "thumb": "https://i.ytimg.com/vi/ielK5ugyv6k/maxresdefault.jpg?v=2a",
-    "viewers": 4916
+    "viewers": 2
    }
   },
   "ended": [
@@ -220,9 +209,21 @@
     "thumb": "https://i.ytimg.com/vi/XbkTMhwTyGY/maxresdefault.jpg?v=49",
     "viewers": 4,
     "dur": "6 ч 03 мин"
+   },
+   {
+    "vid": "ielK5ugyv6k",
+    "cid": "UCbt5BCs0aUDgNwRaUnKtXwA",
+    "name": "ПАПИЧ",
+    "start": "2026-12-14T13:45:36Z",
+    "peak": 5843,
+    "has_viewers": true,
+    "title": "Проэкт Выживоид",
+    "thumb": "https://i.ytimg.com/vi/ielK5ugyv6k/maxresdefault.jpg?v=2a",
+    "viewers": 4916,
+    "dur": "3 ч 42 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/ielK5ugyv6k\">ПАПИЧ</a></b> · 4916 👁 · 3 ч 29 мин\n└ Проэкт Выживоид\n\n<b><a href=\"https://youtu.be/MnIVWLzguHA\">Ахиллес</a></b> · 4 👁 · 3 ч 58 мин\n└ было или нет",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/MnIVWLzguHA\">Ахиллес</a></b> · 2 👁 · 4 ч 14 мин\n└ было или нет",
   "kind": "text",
   "created": "2026-12-13T10:45:30.068613+00:00"
  }
