@@ -40,19 +40,7 @@
  "day": "2026-12-14",
  "board": {
   "msg": 154,
-  "streams": {
-   "-nSl90OiMdo": {
-    "vid": "-nSl90OiMdo",
-    "cid": "UC3Eilc5B96kpf0OpyEfoNEg",
-    "name": "Ахиллес",
-    "start": "2026-12-13T23:27:08Z",
-    "peak": 41,
-    "has_viewers": true,
-    "title": "да",
-    "thumb": "https://i.ytimg.com/vi/-nSl90OiMdo/maxresdefault.jpg?v=2c",
-    "viewers": 35
-   }
-  },
+  "streams": {},
   "ended": [
    {
     "vid": "O5JvT7n-iNg",
@@ -161,9 +149,21 @@
     "thumb": "https://i.ytimg.com/vi/J4VhPKSJhHg/maxresdefault.jpg?v=1b",
     "viewers": 33,
     "dur": "2 ч 29 мин"
+   },
+   {
+    "vid": "-nSl90OiMdo",
+    "cid": "UC3Eilc5B96kpf0OpyEfoNEg",
+    "name": "Ахиллес",
+    "start": "2026-12-13T23:27:08Z",
+    "peak": 41,
+    "has_viewers": true,
+    "title": "да",
+    "thumb": "https://i.ytimg.com/vi/-nSl90OiMdo/maxresdefault.jpg?v=2c",
+    "viewers": 35,
+    "dur": "3 ч 54 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/-nSl90OiMdo\">Ахиллес</a></b> · 35 👁 · 3 ч 48 мин\n└ да",
+  "text": "⚫️ <b>Сейчас никого нет в эфире</b>",
   "kind": "text",
   "created": "2026-12-13T10:45:30.068613+00:00"
  }
