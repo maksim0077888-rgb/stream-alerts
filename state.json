@@ -41,16 +41,16 @@
  "board": {
   "msg": 154,
   "streams": {
-   "b6QEZWTizxM": {
-    "vid": "b6QEZWTizxM",
+   "XbkTMhwTyGY": {
+    "vid": "XbkTMhwTyGY",
     "cid": "UCxuWNVixWyudDP0j0SChQnw",
     "name": "Школа Сук",
-    "start": "2026-12-14T09:58:58Z",
-    "peak": 2,
+    "start": "2026-12-14T10:13:31Z",
+    "peak": 4,
     "has_viewers": true,
     "title": "СКОРО КОНЕЦ пока что года(",
-    "thumb": "https://i.ytimg.com/vi/b6QEZWTizxM/maxresdefault.jpg",
-    "viewers": 2
+    "thumb": "https://i.ytimg.com/vi/XbkTMhwTyGY/maxresdefault.jpg",
+    "viewers": 4
    }
   },
   "ended": [
@@ -185,9 +185,21 @@
     "thumb": "https://i.ytimg.com/vi/ckKfJG-H_PQ/maxresdefault.jpg?v=c",
     "viewers": 14,
     "dur": "1 ч 12 мин"
+   },
+   {
+    "vid": "b6QEZWTizxM",
+    "cid": "UCxuWNVixWyudDP0j0SChQnw",
+    "name": "Школа Сук",
+    "start": "2026-12-14T09:58:58Z",
+    "peak": 2,
+    "has_viewers": true,
+    "title": "СКОРО КОНЕЦ пока что года(",
+    "thumb": "https://i.ytimg.com/vi/b6QEZWTizxM/maxresdefault.jpg",
+    "viewers": 2,
+    "dur": "16 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/b6QEZWTizxM\">Школа Сук</a></b> · 2 👁 · 1 мин\n└ СКОРО КОНЕЦ пока что года(",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/XbkTMhwTyGY\">Школа Сук</a></b> · 4 👁 · 2 мин\n└ СКОРО КОНЕЦ пока что года(",
   "kind": "text",
   "created": "2026-12-13T10:45:30.068613+00:00"
  }
