@@ -40,7 +40,19 @@
  "day": "2026-12-14",
  "board": {
   "msg": 154,
-  "streams": {},
+  "streams": {
+   "b6QEZWTizxM": {
+    "vid": "b6QEZWTizxM",
+    "cid": "UCxuWNVixWyudDP0j0SChQnw",
+    "name": "Школа Сук",
+    "start": "2026-12-14T09:58:58Z",
+    "peak": 2,
+    "has_viewers": true,
+    "title": "СКОРО КОНЕЦ пока что года(",
+    "thumb": "https://i.ytimg.com/vi/b6QEZWTizxM/maxresdefault.jpg",
+    "viewers": 2
+   }
+  },
   "ended": [
    {
     "vid": "O5JvT7n-iNg",
@@ -175,7 +187,7 @@
     "dur": "1 ч 12 мин"
    }
   ],
-  "text": "⚫️ <b>Сейчас никого нет в эфире</b>",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/b6QEZWTizxM\">Школа Сук</a></b> · 2 👁 · 1 мин\n└ СКОРО КОНЕЦ пока что года(",
   "kind": "text",
   "created": "2026-12-13T10:45:30.068613+00:00"
  }
