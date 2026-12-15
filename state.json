@@ -49,19 +49,19 @@
     "peak": 603,
     "has_viewers": true,
     "title": "Хм...",
-    "thumb": "https://i.ytimg.com/vi/id72kz_gWUw/maxresdefault.jpg?v=32",
-    "viewers": 349
+    "thumb": "https://i.ytimg.com/vi/id72kz_gWUw/maxresdefault.jpg?v=3a",
+    "viewers": 487
    },
    "qyDleEltsls": {
     "vid": "qyDleEltsls",
     "cid": "UCbt5BCs0aUDgNwRaUnKtXwA",
     "name": "ПАПИЧ",
     "start": "2026-12-15T13:32:50Z",
-    "peak": 4836,
+    "peak": 4859,
     "has_viewers": true,
     "title": "Последний Проэкт",
-    "thumb": "https://i.ytimg.com/vi/qyDleEltsls/maxresdefault.jpg?v=f",
-    "viewers": 4836
+    "thumb": "https://i.ytimg.com/vi/qyDleEltsls/maxresdefault.jpg?v=12",
+    "viewers": 4859
    }
   },
   "ended": [
@@ -246,7 +246,7 @@
     "dur": "4 ч 30 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/qyDleEltsls\">ПАПИЧ</a></b> · 4836 👁 · 1 ч 12 мин\n└ Последний Проэкт\n\n<b><a href=\"https://youtu.be/id72kz_gWUw\">Демон</a></b> · 349 👁 · 3 ч 36 мин\n└ Хм...",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/qyDleEltsls\">ПАПИЧ</a></b> · 4859 👁 · 1 ч 27 мин\n└ Последний Проэкт\n\n<b><a href=\"https://youtu.be/id72kz_gWUw\">Демон</a></b> · 487 👁 · 3 ч 51 мин\n└ Хм...",
   "kind": "text",
   "created": "2026-12-13T10:45:30.068613+00:00"
  }
