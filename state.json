@@ -40,32 +40,8 @@
  "day": "2026-12-15",
  "board": {
   "msg": 154,
-  "streams": {
-   "b8fHst6NpBU": {
-    "vid": "b8fHst6NpBU",
-    "cid": "UC3Eilc5B96kpf0OpyEfoNEg",
-    "name": "Ахиллес",
-    "start": "2026-12-14T20:50:07Z",
-    "peak": 18,
-    "has_viewers": true,
-    "title": "да",
-    "thumb": "https://i.ytimg.com/vi/b8fHst6NpBU/maxresdefault.jpg?v=32",
-    "viewers": 6
-   }
-  },
+  "streams": {},
   "ended": [
-   {
-    "vid": "-dhNtgZHl-s",
-    "cid": "UC3pO5gXAlD9FQdHNbu7gTtQ",
-    "name": "Федук",
-    "start": "2026-12-13T11:34:15Z",
-    "peak": 19,
-    "has_viewers": true,
-    "title": "Французское кино 12",
-    "thumb": "https://i.ytimg.com/vi/-dhNtgZHl-s/maxresdefault.jpg?v=1e",
-    "viewers": 16,
-    "dur": "2 ч 41 мин"
-   },
    {
     "vid": "9mKqdSUcFDA",
     "cid": "UC3pO5gXAlD9FQdHNbu7gTtQ",
@@ -233,9 +209,21 @@
     "thumb": "https://i.ytimg.com/vi/CeKLmYlO9TQ/maxresdefault.jpg?v=6b20591d",
     "viewers": 2,
     "dur": "11 мин"
+   },
+   {
+    "vid": "b8fHst6NpBU",
+    "cid": "UC3Eilc5B96kpf0OpyEfoNEg",
+    "name": "Ахиллес",
+    "start": "2026-12-14T20:50:07Z",
+    "peak": 18,
+    "has_viewers": true,
+    "title": "да",
+    "thumb": "https://i.ytimg.com/vi/b8fHst6NpBU/maxresdefault.jpg?v=32",
+    "viewers": 6,
+    "dur": "4 ч 30 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/b8fHst6NpBU\">Ахиллес</a></b> · 6 👁 · 4 ч 25 мин\n└ да",
+  "text": "⚫️ <b>Сейчас никого нет в эфире</b>",
   "kind": "text",
   "created": "2026-12-13T10:45:30.068613+00:00"
  }
