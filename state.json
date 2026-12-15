@@ -41,42 +41,30 @@
  "board": {
   "msg": 154,
   "streams": {
-   "VLWIGsQ2h-8": {
-    "vid": "VLWIGsQ2h-8",
-    "cid": "UC3Eilc5B96kpf0OpyEfoNEg",
-    "name": "Ахиллес",
-    "start": "2026-12-15T15:04:13Z",
-    "peak": 35,
-    "has_viewers": true,
-    "title": "тут",
-    "thumb": "https://i.ytimg.com/vi/VLWIGsQ2h-8/maxresdefault.jpg?v=1b",
-    "viewers": 0
-   },
    "Xsl2ifu__aE": {
     "vid": "Xsl2ifu__aE",
     "cid": "UCDxns5jCJ09P4zCe_Kpyblg",
     "name": "Демон",
     "start": "2026-12-15T18:07:08Z",
-    "peak": 543,
+    "peak": 671,
     "has_viewers": true,
     "title": "Валентин +-",
-    "thumb": "https://i.ytimg.com/vi/Xsl2ifu__aE/maxresdefault.jpg?v=13",
-    "viewers": 543
+    "thumb": "https://i.ytimg.com/vi/Xsl2ifu__aE/maxresdefault.jpg?v=16",
+    "viewers": 671
+   },
+   "bl87u6iRI6I": {
+    "vid": "bl87u6iRI6I",
+    "cid": "UC3Eilc5B96kpf0OpyEfoNEg",
+    "name": "Ахиллес",
+    "start": "2026-12-15T19:39:46Z",
+    "peak": 12,
+    "has_viewers": true,
+    "title": "да",
+    "thumb": "https://i.ytimg.com/vi/bl87u6iRI6I/maxresdefault.jpg?v=3",
+    "viewers": 12
    }
   },
   "ended": [
-   {
-    "vid": "jLoS_X7-WPg",
-    "cid": "UCDxns5jCJ09P4zCe_Kpyblg",
-    "name": "Демон",
-    "start": "2026-12-13T12:46:16Z",
-    "peak": 206,
-    "has_viewers": true,
-    "title": "уборка",
-    "thumb": "https://i.ytimg.com/vi/jLoS_X7-WPg/maxresdefault.jpg?v=1a",
-    "viewers": 56,
-    "dur": "2 ч 10 мин"
-   },
    {
     "vid": "kXT0DAvj-ZM",
     "cid": "UC3pO5gXAlD9FQdHNbu7gTtQ",
@@ -244,9 +232,21 @@
     "thumb": "https://i.ytimg.com/vi/id72kz_gWUw/maxresdefault.jpg?v=5e",
     "viewers": 512,
     "dur": "6 ч 55 мин"
+   },
+   {
+    "vid": "VLWIGsQ2h-8",
+    "cid": "UC3Eilc5B96kpf0OpyEfoNEg",
+    "name": "Ахиллес",
+    "start": "2026-12-15T15:04:13Z",
+    "peak": 35,
+    "has_viewers": true,
+    "title": "тут",
+    "thumb": "https://i.ytimg.com/vi/VLWIGsQ2h-8/maxresdefault.jpg?v=1b",
+    "viewers": 0,
+    "dur": "4 ч 41 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/Xsl2ifu__aE\">Демон</a></b> · 543 👁 · 1 ч 23 мин\n└ Валентин +-\n\n<b><a href=\"https://youtu.be/VLWIGsQ2h-8\">Ахиллес</a></b> · 0 👁 · 4 ч 26 мин\n└ тут",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/Xsl2ifu__aE\">Демон</a></b> · 671 👁 · 1 ч 38 мин\n└ Валентин +-\n\n<b><a href=\"https://youtu.be/bl87u6iRI6I\">Ахиллес</a></b> · 12 👁 · 5 мин\n└ да",
   "kind": "text",
   "created": "2026-12-13T10:45:30.068613+00:00"
  }
