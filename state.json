@@ -49,19 +49,8 @@
     "peak": 603,
     "has_viewers": true,
     "title": "Хм...",
-    "thumb": "https://i.ytimg.com/vi/id72kz_gWUw/maxresdefault.jpg?v=4f",
-    "viewers": 487
-   },
-   "qyDleEltsls": {
-    "vid": "qyDleEltsls",
-    "cid": "UCbt5BCs0aUDgNwRaUnKtXwA",
-    "name": "ПАПИЧ",
-    "start": "2026-12-15T13:32:50Z",
-    "peak": 5137,
-    "has_viewers": true,
-    "title": "Последний Проэкт",
-    "thumb": "https://i.ytimg.com/vi/qyDleEltsls/maxresdefault.jpg?v=27",
-    "viewers": 4155
+    "thumb": "https://i.ytimg.com/vi/id72kz_gWUw/maxresdefault.jpg?v=51",
+    "viewers": 515
    },
    "VLWIGsQ2h-8": {
     "vid": "VLWIGsQ2h-8",
@@ -71,23 +60,11 @@
     "peak": 35,
     "has_viewers": true,
     "title": "тут",
-    "thumb": "https://i.ytimg.com/vi/VLWIGsQ2h-8/maxresdefault.jpg?v=14",
-    "viewers": 28
+    "thumb": "https://i.ytimg.com/vi/VLWIGsQ2h-8/maxresdefault.jpg?v=16",
+    "viewers": 22
    }
   },
   "ended": [
-   {
-    "vid": "9mKqdSUcFDA",
-    "cid": "UC3pO5gXAlD9FQdHNbu7gTtQ",
-    "name": "Федук",
-    "start": "2026-12-13T14:06:03Z",
-    "peak": 10,
-    "has_viewers": true,
-    "title": "Французское кино 13",
-    "thumb": "https://i.ytimg.com/vi/9mKqdSUcFDA/maxresdefault.jpg?v=2",
-    "viewers": 10,
-    "dur": "24 мин"
-   },
    {
     "vid": "O0j6Q9WQi-o",
     "cid": "UC3pO5gXAlD9FQdHNbu7gTtQ",
@@ -255,9 +232,21 @@
     "thumb": "https://i.ytimg.com/vi/b8fHst6NpBU/maxresdefault.jpg?v=32",
     "viewers": 6,
     "dur": "4 ч 30 мин"
+   },
+   {
+    "vid": "qyDleEltsls",
+    "cid": "UCbt5BCs0aUDgNwRaUnKtXwA",
+    "name": "ПАПИЧ",
+    "start": "2026-12-15T13:32:50Z",
+    "peak": 5137,
+    "has_viewers": true,
+    "title": "Последний Проэкт",
+    "thumb": "https://i.ytimg.com/vi/qyDleEltsls/maxresdefault.jpg?v=27",
+    "viewers": 4155,
+    "dur": "3 ч 19 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 3</b>\n\n<b><a href=\"https://youtu.be/qyDleEltsls\">ПАПИЧ</a></b> · 4155 👁 · 3 ч 12 мин\n└ Последний Проэкт\n\n<b><a href=\"https://youtu.be/id72kz_gWUw\">Демон</a></b> · 487 👁 · 5 ч 36 мин\n└ Хм...\n\n<b><a href=\"https://youtu.be/VLWIGsQ2h-8\">Ахиллес</a></b> · 28 👁 · 1 ч 41 мин\n└ тут",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/id72kz_gWUw\">Демон</a></b> · 515 👁 · 5 ч 48 мин\n└ Хм...\n\n<b><a href=\"https://youtu.be/VLWIGsQ2h-8\">Ахиллес</a></b> · 22 👁 · 1 ч 53 мин\n└ тут",
   "kind": "text",
   "created": "2026-12-13T10:45:30.068613+00:00"
  }
