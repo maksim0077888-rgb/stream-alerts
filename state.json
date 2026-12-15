@@ -41,42 +41,19 @@
  "board": {
   "msg": 154,
   "streams": {
-   "Xsl2ifu__aE": {
-    "vid": "Xsl2ifu__aE",
-    "cid": "UCDxns5jCJ09P4zCe_Kpyblg",
-    "name": "Демон",
-    "start": "2026-12-15T18:07:08Z",
-    "peak": 671,
-    "has_viewers": true,
-    "title": "Валентин +-",
-    "thumb": "https://i.ytimg.com/vi/Xsl2ifu__aE/maxresdefault.jpg?v=19",
-    "viewers": 514
-   },
    "bl87u6iRI6I": {
     "vid": "bl87u6iRI6I",
     "cid": "UC3Eilc5B96kpf0OpyEfoNEg",
     "name": "Ахиллес",
     "start": "2026-12-15T19:39:46Z",
-    "peak": 12,
+    "peak": 17,
     "has_viewers": true,
     "title": "да",
-    "thumb": "https://i.ytimg.com/vi/bl87u6iRI6I/maxresdefault.jpg?v=9",
-    "viewers": 3
+    "thumb": "https://i.ytimg.com/vi/bl87u6iRI6I/maxresdefault.jpg?v=10",
+    "viewers": 17
    }
   },
   "ended": [
-   {
-    "vid": "kXT0DAvj-ZM",
-    "cid": "UC3pO5gXAlD9FQdHNbu7gTtQ",
-    "name": "Федук",
-    "start": "2026-12-13T14:38:03Z",
-    "peak": 22,
-    "has_viewers": true,
-    "title": "Французское кино 15",
-    "thumb": "https://i.ytimg.com/vi/kXT0DAvj-ZM/maxresdefault.jpg?v=d",
-    "viewers": 9,
-    "dur": "1 ч 22 мин"
-   },
    {
     "vid": "3g_DKEbT5xg",
     "cid": "UCDxns5jCJ09P4zCe_Kpyblg",
@@ -244,9 +221,21 @@
     "thumb": "https://i.ytimg.com/vi/VLWIGsQ2h-8/maxresdefault.jpg?v=1b",
     "viewers": 0,
     "dur": "4 ч 41 мин"
+   },
+   {
+    "vid": "Xsl2ifu__aE",
+    "cid": "UCDxns5jCJ09P4zCe_Kpyblg",
+    "name": "Демон",
+    "start": "2026-12-15T18:07:08Z",
+    "peak": 671,
+    "has_viewers": true,
+    "title": "Валентин +-",
+    "thumb": "https://i.ytimg.com/vi/Xsl2ifu__aE/maxresdefault.jpg?v=19",
+    "viewers": 514,
+    "dur": "1 ч 54 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/Xsl2ifu__aE\">Демон</a></b> · 514 👁 · 1 ч 53 мин\n└ Валентин +-\n\n<b><a href=\"https://youtu.be/bl87u6iRI6I\">Ахиллес</a></b> · 3 👁 · 21 мин\n└ да",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/bl87u6iRI6I\">Ахиллес</a></b> · 17 👁 · 35 мин\n└ да",
   "kind": "text",
   "created": "2026-12-13T10:45:30.068613+00:00"
  }
