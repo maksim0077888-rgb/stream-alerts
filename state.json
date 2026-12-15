@@ -49,8 +49,8 @@
     "peak": 603,
     "has_viewers": true,
     "title": "Хм...",
-    "thumb": "https://i.ytimg.com/vi/id72kz_gWUw/maxresdefault.jpg?v=3d",
-    "viewers": 468
+    "thumb": "https://i.ytimg.com/vi/id72kz_gWUw/maxresdefault.jpg?v=40",
+    "viewers": 435
    },
    "qyDleEltsls": {
     "vid": "qyDleEltsls",
@@ -60,8 +60,8 @@
     "peak": 5101,
     "has_viewers": true,
     "title": "Последний Проэкт",
-    "thumb": "https://i.ytimg.com/vi/qyDleEltsls/maxresdefault.jpg?v=15",
-    "viewers": 5101
+    "thumb": "https://i.ytimg.com/vi/qyDleEltsls/maxresdefault.jpg?v=18",
+    "viewers": 5000
    },
    "VLWIGsQ2h-8": {
     "vid": "VLWIGsQ2h-8",
@@ -71,8 +71,8 @@
     "peak": 22,
     "has_viewers": true,
     "title": "тут",
-    "thumb": "https://i.ytimg.com/vi/VLWIGsQ2h-8/maxresdefault.jpg?v=2",
-    "viewers": 22
+    "thumb": "https://i.ytimg.com/vi/VLWIGsQ2h-8/maxresdefault.jpg?v=5",
+    "viewers": 21
    }
   },
   "ended": [
@@ -257,7 +257,7 @@
     "dur": "4 ч 30 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 3</b>\n\n<b><a href=\"https://youtu.be/qyDleEltsls\">ПАПИЧ</a></b> · 5101 👁 · 1 ч 42 мин\n└ Последний Проэкт\n\n<b><a href=\"https://youtu.be/id72kz_gWUw\">Демон</a></b> · 468 👁 · 4 ч 06 мин\n└ Хм...\n\n<b><a href=\"https://youtu.be/VLWIGsQ2h-8\">Ахиллес</a></b> · 22 👁 · 11 мин\n└ тут",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 3</b>\n\n<b><a href=\"https://youtu.be/qyDleEltsls\">ПАПИЧ</a></b> · 5000 👁 · 1 ч 57 мин\n└ Последний Проэкт\n\n<b><a href=\"https://youtu.be/id72kz_gWUw\">Демон</a></b> · 435 👁 · 4 ч 21 мин\n└ Хм...\n\n<b><a href=\"https://youtu.be/VLWIGsQ2h-8\">Ахиллес</a></b> · 21 👁 · 26 мин\n└ тут",
   "kind": "text",
   "created": "2026-12-13T10:45:30.068613+00:00"
  }
