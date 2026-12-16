@@ -40,32 +40,8 @@
  "day": "2026-12-16",
  "board": {
   "msg": 154,
-  "streams": {
-   "bl87u6iRI6I": {
-    "vid": "bl87u6iRI6I",
-    "cid": "UC3Eilc5B96kpf0OpyEfoNEg",
-    "name": "Ахиллес",
-    "start": "2026-12-15T19:39:46Z",
-    "peak": 38,
-    "has_viewers": true,
-    "title": "да",
-    "thumb": "https://i.ytimg.com/vi/bl87u6iRI6I/maxresdefault.jpg?v=50",
-    "viewers": 0
-   }
-  },
+  "streams": {},
   "ended": [
-   {
-    "vid": "3g_DKEbT5xg",
-    "cid": "UCDxns5jCJ09P4zCe_Kpyblg",
-    "name": "Демон",
-    "start": "2026-12-13T15:34:20Z",
-    "peak": 178,
-    "has_viewers": true,
-    "title": "уборка",
-    "thumb": "https://i.ytimg.com/vi/3g_DKEbT5xg/maxresdefault.jpg?v=3e",
-    "viewers": 153,
-    "dur": "5 ч 11 мин"
-   },
    {
     "vid": "6mW_uWtPQyo",
     "cid": "UC3Eilc5B96kpf0OpyEfoNEg",
@@ -233,9 +209,21 @@
     "thumb": "https://i.ytimg.com/vi/Xsl2ifu__aE/maxresdefault.jpg?v=19",
     "viewers": 514,
     "dur": "1 ч 54 мин"
+   },
+   {
+    "vid": "bl87u6iRI6I",
+    "cid": "UC3Eilc5B96kpf0OpyEfoNEg",
+    "name": "Ахиллес",
+    "start": "2026-12-15T19:39:46Z",
+    "peak": 38,
+    "has_viewers": true,
+    "title": "да",
+    "thumb": "https://i.ytimg.com/vi/bl87u6iRI6I/maxresdefault.jpg?v=50",
+    "viewers": 0,
+    "dur": "2 ч 28 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/bl87u6iRI6I\">Ахиллес</a></b> · 0 👁 · 9 ч 05 мин\n└ да",
+  "text": "⚫️ <b>Сейчас никого нет в эфире</b>",
   "kind": "text",
   "created": "2026-12-13T10:45:30.068613+00:00"
  }
