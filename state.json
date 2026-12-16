@@ -41,31 +41,19 @@
  "board": {
   "msg": 154,
   "streams": {
-   "NTDeoifZxlk": {
-    "vid": "NTDeoifZxlk",
+   "n4BlEBmqTDk": {
+    "vid": "n4BlEBmqTDk",
     "cid": "UCDxns5jCJ09P4zCe_Kpyblg",
     "name": "Демон",
-    "start": "2026-12-16T12:23:57Z",
-    "peak": 671,
+    "start": "2026-12-16T14:06:50Z",
+    "peak": 385,
     "has_viewers": true,
-    "title": "Стрим идет",
-    "thumb": "https://i.ytimg.com/vi/NTDeoifZxlk/maxresdefault.jpg?v=14",
-    "viewers": 608
+    "title": "Стрим идет!",
+    "thumb": "https://i.ytimg.com/vi/n4BlEBmqTDk/maxresdefault.jpg?v=2",
+    "viewers": 385
    }
   },
   "ended": [
-   {
-    "vid": "6mW_uWtPQyo",
-    "cid": "UC3Eilc5B96kpf0OpyEfoNEg",
-    "name": "Ахиллес",
-    "start": "2026-12-13T19:22:13Z",
-    "peak": 35,
-    "has_viewers": true,
-    "title": "здравствуйте",
-    "thumb": "https://i.ytimg.com/vi/6mW_uWtPQyo/maxresdefault.jpg?v=11",
-    "viewers": 35,
-    "dur": "1 ч 27 мин"
-   },
    {
     "vid": "J4VhPKSJhHg",
     "cid": "UC3Eilc5B96kpf0OpyEfoNEg",
@@ -233,9 +221,21 @@
     "thumb": "https://i.ytimg.com/vi/bl87u6iRI6I/maxresdefault.jpg?v=50",
     "viewers": 0,
     "dur": "2 ч 28 мин"
+   },
+   {
+    "vid": "NTDeoifZxlk",
+    "cid": "UCDxns5jCJ09P4zCe_Kpyblg",
+    "name": "Демон",
+    "start": "2026-12-16T12:23:57Z",
+    "peak": 671,
+    "has_viewers": true,
+    "title": "Стрим идет",
+    "thumb": "https://i.ytimg.com/vi/NTDeoifZxlk/maxresdefault.jpg?v=14",
+    "viewers": 608,
+    "dur": "1 ч 40 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/NTDeoifZxlk\">Демон</a></b> · 608 👁 · 1 ч 36 мин\n└ Стрим идет",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/n4BlEBmqTDk\">Демон</a></b> · 385 👁 · 8 мин\n└ Стрим идет!",
   "kind": "text",
   "created": "2026-12-13T10:45:30.068613+00:00"
  }
