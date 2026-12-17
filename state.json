@@ -60,34 +60,11 @@
     "peak": 4440,
     "has_viewers": true,
     "title": "Последняя пытка",
-    "thumb": "https://i.ytimg.com/vi/oA6lIWLyQ4I/maxresdefault.jpg?v=20",
-    "viewers": 4313
-   },
-   "5uqU0fMhIgI": {
-    "vid": "5uqU0fMhIgI",
-    "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
-    "name": "Герман Ягодка",
-    "start": "2026-12-17T15:55:42Z",
-    "peak": 66,
-    "has_viewers": true,
-    "title": "гуляться",
-    "thumb": "https://i.ytimg.com/vi/5uqU0fMhIgI/maxresdefault.jpg?v=7",
-    "viewers": 66
+    "thumb": "https://i.ytimg.com/vi/oA6lIWLyQ4I/maxresdefault.jpg?v=23",
+    "viewers": 4265
    }
   },
   "ended": [
-   {
-    "vid": "XbkTMhwTyGY",
-    "cid": "UCxuWNVixWyudDP0j0SChQnw",
-    "name": "Школа Сук",
-    "start": "2026-12-14T10:13:31Z",
-    "peak": 14,
-    "has_viewers": true,
-    "title": "СКОРО КОНЕЦ пока что года(",
-    "thumb": "https://i.ytimg.com/vi/XbkTMhwTyGY/maxresdefault.jpg?v=49",
-    "viewers": 4,
-    "dur": "6 ч 03 мин"
-   },
    {
     "vid": "ielK5ugyv6k",
     "cid": "UCbt5BCs0aUDgNwRaUnKtXwA",
@@ -255,9 +232,21 @@
     "thumb": "https://i.ytimg.com/vi/dbCyrXL3dQo/maxresdefault.jpg?v=21",
     "viewers": 12,
     "dur": "3 ч 01 мин"
+   },
+   {
+    "vid": "5uqU0fMhIgI",
+    "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
+    "name": "Герман Ягодка",
+    "start": "2026-12-17T15:55:42Z",
+    "peak": 66,
+    "has_viewers": true,
+    "title": "гуляться",
+    "thumb": "https://i.ytimg.com/vi/5uqU0fMhIgI/maxresdefault.jpg?v=7",
+    "viewers": 66,
+    "dur": "43 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 3</b>\n\n<b><a href=\"https://youtu.be/oA6lIWLyQ4I\">ПАПИЧ</a></b> · 4313 👁 · 2 ч 29 мин\n└ Последняя пытка\n\n<b><a href=\"https://youtu.be/5uqU0fMhIgI\">Герман Ягодка</a></b> · 66 👁 · 35 мин\n└ гуляться\n\n<b><a href=\"https://youtu.be/UrnChaeVK0Y\">Герман Ягодка</a></b> · 0 👁 · 6 ч 57 мин\n└ водочка стрим без кольца!",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/oA6lIWLyQ4I\">ПАПИЧ</a></b> · 4265 👁 · 2 ч 44 мин\n└ Последняя пытка\n\n<b><a href=\"https://youtu.be/UrnChaeVK0Y\">Герман Ягодка</a></b> · 0 👁 · 7 ч 12 мин\n└ водочка стрим без кольца!",
   "kind": "text",
   "created": "2026-12-13T10:45:30.068613+00:00"
  }
