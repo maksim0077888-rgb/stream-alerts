@@ -51,32 +51,9 @@
     "title": "филя",
     "thumb": "https://i.ytimg.com/vi/rucitaDoRM4/maxresdefault.jpg?v=7",
     "viewers": 2
-   },
-   "ZjY2pahT2NQ": {
-    "vid": "ZjY2pahT2NQ",
-    "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
-    "name": "Герман Ягодка",
-    "start": "2026-12-17T22:19:54Z",
-    "peak": 131,
-    "has_viewers": true,
-    "title": "доброе утро",
-    "thumb": "https://i.ytimg.com/vi/ZjY2pahT2NQ/maxresdefault.jpg?v=7",
-    "viewers": 131
    }
   },
   "ended": [
-   {
-    "vid": "CeKLmYlO9TQ",
-    "cid": "UCNGYRZ90q-Go600_RlUsyEg",
-    "name": "Ахиллес",
-    "start": "2026-12-14T21:01:44Z",
-    "peak": 2,
-    "has_viewers": true,
-    "title": "flaco в прямом эфире!",
-    "thumb": "https://i.ytimg.com/vi/CeKLmYlO9TQ/maxresdefault.jpg?v=6b20591d",
-    "viewers": 2,
-    "dur": "11 мин"
-   },
    {
     "vid": "b8fHst6NpBU",
     "cid": "UC3Eilc5B96kpf0OpyEfoNEg",
@@ -244,9 +221,21 @@
     "thumb": "https://i.ytimg.com/vi/oA6lIWLyQ4I/maxresdefault.jpg?v=29",
     "viewers": 4120,
     "dur": "3 ч 27 мин"
+   },
+   {
+    "vid": "ZjY2pahT2NQ",
+    "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
+    "name": "Герман Ягодка",
+    "start": "2026-12-17T22:19:54Z",
+    "peak": 131,
+    "has_viewers": true,
+    "title": "доброе утро",
+    "thumb": "https://i.ytimg.com/vi/ZjY2pahT2NQ/maxresdefault.jpg?v=7",
+    "viewers": 131,
+    "dur": "55 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/ZjY2pahT2NQ\">Герман Ягодка</a></b> · 131 👁 · 41 мин\n└ доброе утро\n\n<b><a href=\"https://youtu.be/rucitaDoRM4\">Герман Ягодка</a></b> · 2 👁 · 3 ч 44 мин\n└ филя",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/rucitaDoRM4\">Герман Ягодка</a></b> · 2 👁 · 3 ч 59 мин\n└ филя",
   "kind": "text",
   "created": "2026-12-13T10:45:30.068613+00:00"
  }
