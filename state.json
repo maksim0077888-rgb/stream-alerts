@@ -40,32 +40,8 @@
  "day": "2026-12-18",
  "board": {
   "msg": 154,
-  "streams": {
-   "rucitaDoRM4": {
-    "vid": "rucitaDoRM4",
-    "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
-    "name": "Герман Ягодка",
-    "start": "2026-12-17T19:16:38Z",
-    "peak": 121,
-    "has_viewers": true,
-    "title": "филя",
-    "thumb": "https://i.ytimg.com/vi/rucitaDoRM4/maxresdefault.jpg?v=7",
-    "viewers": 0
-   }
-  },
+  "streams": {},
   "ended": [
-   {
-    "vid": "b8fHst6NpBU",
-    "cid": "UC3Eilc5B96kpf0OpyEfoNEg",
-    "name": "Ахиллес",
-    "start": "2026-12-14T20:50:07Z",
-    "peak": 18,
-    "has_viewers": true,
-    "title": "да",
-    "thumb": "https://i.ytimg.com/vi/b8fHst6NpBU/maxresdefault.jpg?v=32",
-    "viewers": 6,
-    "dur": "4 ч 30 мин"
-   },
    {
     "vid": "qyDleEltsls",
     "cid": "UCbt5BCs0aUDgNwRaUnKtXwA",
@@ -233,9 +209,21 @@
     "thumb": "https://i.ytimg.com/vi/ZjY2pahT2NQ/maxresdefault.jpg?v=7",
     "viewers": 131,
     "dur": "55 мин"
+   },
+   {
+    "vid": "rucitaDoRM4",
+    "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
+    "name": "Герман Ягодка",
+    "start": "2026-12-17T19:16:38Z",
+    "peak": 121,
+    "has_viewers": true,
+    "title": "филя",
+    "thumb": "https://i.ytimg.com/vi/rucitaDoRM4/maxresdefault.jpg?v=7",
+    "viewers": 0,
+    "dur": "38 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/rucitaDoRM4\">Герман Ягодка</a></b> · 0 👁 · 7 ч 28 мин\n└ филя",
+  "text": "⚫️ <b>Сейчас никого нет в эфире</b>",
   "kind": "text",
   "created": "2026-12-13T10:45:30.068613+00:00"
  }
