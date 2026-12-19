@@ -50,33 +50,10 @@
     "has_viewers": true,
     "title": "Дройд и КО деревенские будни",
     "thumb": "https://i.ytimg.com/vi/pIFFh54PDXA/maxresdefault.jpg?v=6b26a68f",
-    "viewers": 322
-   },
-   "1VdlLTToYUU": {
-    "vid": "1VdlLTToYUU",
-    "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
-    "name": "Герман Ягодка",
-    "start": "2026-12-19T18:13:16Z",
-    "peak": 198,
-    "has_viewers": true,
-    "title": "Хочу гулять",
-    "thumb": "https://i.ytimg.com/vi/1VdlLTToYUU/maxresdefault.jpg?v=14",
-    "viewers": 170
+    "viewers": 1016
    }
   },
   "ended": [
-   {
-    "vid": "vO_fbhRlXIA",
-    "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
-    "name": "Герман Ягодка",
-    "start": "2026-12-17T06:22:09Z",
-    "peak": 415,
-    "has_viewers": true,
-    "title": "Доброе утро.... на Часик.",
-    "thumb": "https://i.ytimg.com/vi/vO_fbhRlXIA/maxresdefault.jpg?v=20",
-    "viewers": 200,
-    "dur": "3 ч 10 мин"
-   },
    {
     "vid": "dbCyrXL3dQo",
     "cid": "UCxuWNVixWyudDP0j0SChQnw",
@@ -244,9 +221,21 @@
     "thumb": "https://i.ytimg.com/vi/pdXcvGWuu20/maxresdefault.jpg?v=24",
     "viewers": 10302,
     "dur": "3 ч 13 мин"
+   },
+   {
+    "vid": "1VdlLTToYUU",
+    "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
+    "name": "Герман Ягодка",
+    "start": "2026-12-19T18:13:16Z",
+    "peak": 198,
+    "has_viewers": true,
+    "title": "Хочу гулять",
+    "thumb": "https://i.ytimg.com/vi/1VdlLTToYUU/maxresdefault.jpg?v=14",
+    "viewers": 170,
+    "dur": "1 ч 59 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/pIFFh54PDXA\">Шкила</a></b> · 322 👁 · 3 ч 30 мин\n└ Дройд и КО деревенские будни\n\n<b><a href=\"https://youtu.be/1VdlLTToYUU\">Герман Ягодка</a></b> · 170 👁 · 1 ч 47 мин\n└ Хочу гулять",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/pIFFh54PDXA\">Шкила</a></b> · 1016 👁 · 3 ч 45 мин\n└ Дройд и КО деревенские будни",
   "kind": "text",
   "created": "2026-12-13T10:45:30.068613+00:00"
  }
