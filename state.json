@@ -41,42 +41,19 @@
  "board": {
   "msg": 154,
   "streams": {
-   "pdXcvGWuu20": {
-    "vid": "pdXcvGWuu20",
-    "cid": "UCbt5BCs0aUDgNwRaUnKtXwA",
-    "name": "ПАПИЧ",
-    "start": "2026-12-19T13:31:33Z",
-    "peak": 10302,
-    "has_viewers": true,
-    "title": "АУК НАКАНЕЦ-ТА!",
-    "thumb": "https://i.ytimg.com/vi/pdXcvGWuu20/maxresdefault.jpg?v=24",
-    "viewers": 10302
-   },
    "pIFFh54PDXA": {
     "vid": "pIFFh54PDXA",
     "cid": "UCslZVm-WgC0KpEgdxiHk9Ng",
     "name": "Шкила",
     "start": "2026-12-19T16:29:54Z",
-    "peak": 220,
+    "peak": 946,
     "has_viewers": true,
     "title": "Дройд и КО деревенские будни",
     "thumb": "https://i.ytimg.com/vi/pIFFh54PDXA/maxresdefault.jpg?v=6b26a68f",
-    "viewers": 220
+    "viewers": 946
    }
   },
   "ended": [
-   {
-    "vid": "W6vbCz8Iaqs",
-    "cid": "UCDxns5jCJ09P4zCe_Kpyblg",
-    "name": "Демон",
-    "start": "2026-12-16T14:55:47Z",
-    "peak": 1274,
-    "has_viewers": true,
-    "title": "стрим",
-    "thumb": "https://i.ytimg.com/vi/W6vbCz8Iaqs/maxresdefault.jpg?v=51",
-    "viewers": 10,
-    "dur": "12 ч 19 мин"
-   },
    {
     "vid": "vO_fbhRlXIA",
     "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
@@ -244,9 +221,21 @@
     "thumb": "https://i.ytimg.com/vi/tZc9ySl2cdw/maxresdefault.jpg?v=2d",
     "viewers": 982,
     "dur": "3 ч 48 мин"
+   },
+   {
+    "vid": "pdXcvGWuu20",
+    "cid": "UCbt5BCs0aUDgNwRaUnKtXwA",
+    "name": "ПАПИЧ",
+    "start": "2026-12-19T13:31:33Z",
+    "peak": 10302,
+    "has_viewers": true,
+    "title": "АУК НАКАНЕЦ-ТА!",
+    "thumb": "https://i.ytimg.com/vi/pdXcvGWuu20/maxresdefault.jpg?v=24",
+    "viewers": 10302,
+    "dur": "3 ч 13 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/pdXcvGWuu20\">ПАПИЧ</a></b> · 10302 👁 · 2 ч 59 мин\n└ АУК НАКАНЕЦ-ТА!\n\n<b><a href=\"https://youtu.be/pIFFh54PDXA\">Шкила</a></b> · 220 👁 · 1 мин\n└ Дройд и КО деревенские будни",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/pIFFh54PDXA\">Шкила</a></b> · 946 👁 · 15 мин\n└ Дройд и КО деревенские будни",
   "kind": "text",
   "created": "2026-12-13T10:45:30.068613+00:00"
  }
