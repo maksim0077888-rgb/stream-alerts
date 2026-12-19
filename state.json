@@ -40,32 +40,8 @@
  "day": "2026-12-19",
  "board": {
   "msg": 154,
-  "streams": {
-   "tZc9ySl2cdw": {
-    "vid": "tZc9ySl2cdw",
-    "cid": "UCDxns5jCJ09P4zCe_Kpyblg",
-    "name": "Демон",
-    "start": "2026-12-19T06:29:56Z",
-    "peak": 1004,
-    "has_viewers": true,
-    "title": "утро",
-    "thumb": "https://i.ytimg.com/vi/tZc9ySl2cdw/maxresdefault.jpg?v=2d",
-    "viewers": 982
-   }
-  },
+  "streams": {},
   "ended": [
-   {
-    "vid": "n4BlEBmqTDk",
-    "cid": "UCDxns5jCJ09P4zCe_Kpyblg",
-    "name": "Демон",
-    "start": "2026-12-16T14:06:50Z",
-    "peak": 721,
-    "has_viewers": true,
-    "title": "Стрим идет!",
-    "thumb": "https://i.ytimg.com/vi/n4BlEBmqTDk/maxresdefault.jpg?v=8",
-    "viewers": 672,
-    "dur": "38 мин"
-   },
    {
     "vid": "W6vbCz8Iaqs",
     "cid": "UCDxns5jCJ09P4zCe_Kpyblg",
@@ -233,9 +209,21 @@
     "thumb": "https://i.ytimg.com/vi/y9xkTuAy8ls/maxresdefault.jpg",
     "viewers": 0,
     "dur": "12 мин"
+   },
+   {
+    "vid": "tZc9ySl2cdw",
+    "cid": "UCDxns5jCJ09P4zCe_Kpyblg",
+    "name": "Демон",
+    "start": "2026-12-19T06:29:56Z",
+    "peak": 1004,
+    "has_viewers": true,
+    "title": "утро",
+    "thumb": "https://i.ytimg.com/vi/tZc9ySl2cdw/maxresdefault.jpg?v=2d",
+    "viewers": 982,
+    "dur": "3 ч 48 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/tZc9ySl2cdw\">Демон</a></b> · 982 👁 · 3 ч 45 мин\n└ утро",
+  "text": "⚫️ <b>Сейчас никого нет в эфире</b>",
   "kind": "text",
   "created": "2026-12-13T10:45:30.068613+00:00"
  }
