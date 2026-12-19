@@ -40,32 +40,8 @@
  "day": "2026-12-19",
  "board": {
   "msg": 154,
-  "streams": {
-   "y9xkTuAy8ls": {
-    "vid": "y9xkTuAy8ls",
-    "cid": "UCe0_HuH_pIaN0e_UimH_qNQ",
-    "name": "Шкила",
-    "start": "2026-12-19T02:00:11Z",
-    "peak": 0,
-    "has_viewers": false,
-    "title": "Депутат Валентин ДУРКА! ПОДБОРКА ШУЕ ГАНИЧА",
-    "thumb": "https://i.ytimg.com/vi/y9xkTuAy8ls/maxresdefault.jpg",
-    "viewers": 0
-   }
-  },
+  "streams": {},
   "ended": [
-   {
-    "vid": "NTDeoifZxlk",
-    "cid": "UCDxns5jCJ09P4zCe_Kpyblg",
-    "name": "Демон",
-    "start": "2026-12-16T12:23:57Z",
-    "peak": 671,
-    "has_viewers": true,
-    "title": "Стрим идет",
-    "thumb": "https://i.ytimg.com/vi/NTDeoifZxlk/maxresdefault.jpg?v=14",
-    "viewers": 608,
-    "dur": "1 ч 40 мин"
-   },
    {
     "vid": "n4BlEBmqTDk",
     "cid": "UCDxns5jCJ09P4zCe_Kpyblg",
@@ -233,9 +209,21 @@
     "thumb": "https://i.ytimg.com/vi/Cd6KopnL3qE/maxresdefault.jpg?v=6b2595fd",
     "viewers": 38,
     "dur": "2 ч 03 мин"
+   },
+   {
+    "vid": "y9xkTuAy8ls",
+    "cid": "UCe0_HuH_pIaN0e_UimH_qNQ",
+    "name": "Шкила",
+    "start": "2026-12-19T02:00:11Z",
+    "peak": 0,
+    "has_viewers": false,
+    "title": "Депутат Валентин ДУРКА! ПОДБОРКА ШУЕ ГАНИЧА",
+    "thumb": "https://i.ytimg.com/vi/y9xkTuAy8ls/maxresdefault.jpg",
+    "viewers": 0,
+    "dur": "12 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/y9xkTuAy8ls\">Шкила</a></b> · 0 мин\n└ Депутат Валентин ДУРКА! ПОДБОРКА ШУЕ ГАНИЧА",
+  "text": "⚫️ <b>Сейчас никого нет в эфире</b>",
   "kind": "text",
   "created": "2026-12-13T10:45:30.068613+00:00"
  }
