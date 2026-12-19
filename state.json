@@ -40,7 +40,19 @@
  "day": "2026-12-19",
  "board": {
   "msg": 154,
-  "streams": {},
+  "streams": {
+   "pdXcvGWuu20": {
+    "vid": "pdXcvGWuu20",
+    "cid": "UCbt5BCs0aUDgNwRaUnKtXwA",
+    "name": "ПАПИЧ",
+    "start": "2026-12-19T13:31:33Z",
+    "peak": 4117,
+    "has_viewers": true,
+    "title": "АУК НАКАНЕЦ-ТА!",
+    "thumb": "https://i.ytimg.com/vi/pdXcvGWuu20/maxresdefault.jpg?v=3",
+    "viewers": 4117
+   }
+  },
   "ended": [
    {
     "vid": "W6vbCz8Iaqs",
@@ -223,7 +235,7 @@
     "dur": "3 ч 48 мин"
    }
   ],
-  "text": "⚫️ <b>Сейчас никого нет в эфире</b>",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/pdXcvGWuu20\">ПАПИЧ</a></b> · 4117 👁 · 13 мин\n└ АУК НАКАНЕЦ-ТА!",
   "kind": "text",
   "created": "2026-12-13T10:45:30.068613+00:00"
  }
