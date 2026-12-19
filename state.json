@@ -50,7 +50,18 @@
     "has_viewers": true,
     "title": "Дройд и КО деревенские будни",
     "thumb": "https://i.ytimg.com/vi/pIFFh54PDXA/maxresdefault.jpg?v=6b26a68f",
-    "viewers": 1226
+    "viewers": 1061
+   },
+   "1VdlLTToYUU": {
+    "vid": "1VdlLTToYUU",
+    "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
+    "name": "Герман Ягодка",
+    "start": "2026-12-19T18:13:16Z",
+    "peak": 45,
+    "has_viewers": true,
+    "title": "Хочу гулять",
+    "thumb": "https://i.ytimg.com/vi/1VdlLTToYUU/maxresdefault.jpg",
+    "viewers": 45
    }
   },
   "ended": [
@@ -235,7 +246,7 @@
     "dur": "3 ч 13 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/pIFFh54PDXA\">Шкила</a></b> · 1226 👁 · 1 ч 30 мин\n└ Дройд и КО деревенские будни",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/pIFFh54PDXA\">Шкила</a></b> · 1061 👁 · 1 ч 45 мин\n└ Дройд и КО деревенские будни\n\n<b><a href=\"https://youtu.be/1VdlLTToYUU\">Герман Ягодка</a></b> · 45 👁 · 2 мин\n└ Хочу гулять",
   "kind": "text",
   "created": "2026-12-13T10:45:30.068613+00:00"
  }
