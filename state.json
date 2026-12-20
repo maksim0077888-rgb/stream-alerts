@@ -40,32 +40,8 @@
  "day": "2026-12-20",
  "board": {
   "msg": 154,
-  "streams": {
-   "wH6T4ttOwik": {
-    "vid": "wH6T4ttOwik",
-    "cid": "UCslZVm-WgC0KpEgdxiHk9Ng",
-    "name": "Шкила",
-    "start": "2026-12-20T09:28:50Z",
-    "peak": 2951,
-    "has_viewers": true,
-    "title": "Дройд и КО ставят Брагу",
-    "thumb": "https://i.ytimg.com/vi/wH6T4ttOwik/maxresdefault.jpg?v=6b279553",
-    "viewers": 1417
-   }
-  },
+  "streams": {},
   "ended": [
-   {
-    "vid": "5uqU0fMhIgI",
-    "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
-    "name": "Герман Ягодка",
-    "start": "2026-12-17T15:55:42Z",
-    "peak": 66,
-    "has_viewers": true,
-    "title": "гуляться",
-    "thumb": "https://i.ytimg.com/vi/5uqU0fMhIgI/maxresdefault.jpg?v=7",
-    "viewers": 66,
-    "dur": "43 мин"
-   },
    {
     "vid": "UrnChaeVK0Y",
     "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
@@ -233,9 +209,21 @@
     "thumb": "https://i.ytimg.com/vi/pIFFh54PDXA/maxresdefault.jpg?v=6b26a68f",
     "viewers": 380,
     "dur": "6 ч 17 мин"
+   },
+   {
+    "vid": "wH6T4ttOwik",
+    "cid": "UCslZVm-WgC0KpEgdxiHk9Ng",
+    "name": "Шкила",
+    "start": "2026-12-20T09:28:50Z",
+    "peak": 2951,
+    "has_viewers": true,
+    "title": "Дройд и КО ставят Брагу",
+    "thumb": "https://i.ytimg.com/vi/wH6T4ttOwik/maxresdefault.jpg?v=6b279553",
+    "viewers": 1417,
+    "dur": "5 ч 15 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/wH6T4ttOwik\">Шкила</a></b> · 1417 👁 · 4 ч 46 мин\n└ Дройд и КО ставят Брагу",
+  "text": "⚫️ <b>Сейчас никого нет в эфире</b>",
   "kind": "text",
   "created": "2026-12-13T10:45:30.068613+00:00"
  }
