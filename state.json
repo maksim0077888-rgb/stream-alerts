@@ -40,32 +40,8 @@
  "day": "2026-12-21",
  "board": {
   "msg": 154,
-  "streams": {
-   "1mF9xablUgA": {
-    "vid": "1mF9xablUgA",
-    "cid": "UCbt5BCs0aUDgNwRaUnKtXwA",
-    "name": "ПАПИЧ",
-    "start": "2026-12-21T14:01:39Z",
-    "peak": 4905,
-    "has_viewers": true,
-    "title": "Long Branch Road ( ͡° ͜ʖ ͡°)",
-    "thumb": "https://i.ytimg.com/vi/1mF9xablUgA/maxresdefault.jpg?v=27",
-    "viewers": 4203
-   }
-  },
+  "streams": {},
   "ended": [
-   {
-    "vid": "UrnChaeVK0Y",
-    "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
-    "name": "Герман Ягодка",
-    "start": "2026-12-17T09:33:28Z",
-    "peak": 377,
-    "has_viewers": true,
-    "title": "водочка стрим без кольца!",
-    "thumb": "https://i.ytimg.com/vi/UrnChaeVK0Y/maxresdefault.jpg?v=d",
-    "viewers": 0,
-    "dur": "1 ч 06 мин"
-   },
    {
     "vid": "oA6lIWLyQ4I",
     "cid": "UCbt5BCs0aUDgNwRaUnKtXwA",
@@ -233,9 +209,21 @@
     "thumb": "https://i.ytimg.com/vi/wH6T4ttOwik/maxresdefault.jpg?v=6b279553",
     "viewers": 1417,
     "dur": "5 ч 15 мин"
+   },
+   {
+    "vid": "1mF9xablUgA",
+    "cid": "UCbt5BCs0aUDgNwRaUnKtXwA",
+    "name": "ПАПИЧ",
+    "start": "2026-12-21T14:01:39Z",
+    "peak": 4905,
+    "has_viewers": true,
+    "title": "Long Branch Road ( ͡° ͜ʖ ͡°)",
+    "thumb": "https://i.ytimg.com/vi/1mF9xablUgA/maxresdefault.jpg?v=27",
+    "viewers": 4203,
+    "dur": "3 ч 20 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/1mF9xablUgA\">ПАПИЧ</a></b> · 4203 👁 · 3 ч 13 мин\n└ Long Branch Road ( ͡° ͜ʖ ͡°)",
+  "text": "⚫️ <b>Сейчас никого нет в эфире</b>",
   "kind": "text",
   "created": "2026-12-13T10:45:30.068613+00:00"
  }
