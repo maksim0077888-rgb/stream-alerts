@@ -40,32 +40,8 @@
  "day": "2026-12-22",
  "board": {
   "msg": 154,
-  "streams": {
-   "eAhh2jF8OlI": {
-    "vid": "eAhh2jF8OlI",
-    "cid": "UCslZVm-WgC0KpEgdxiHk9Ng",
-    "name": "Шкила",
-    "start": "2026-12-22T15:59:57Z",
-    "peak": 1330,
-    "has_viewers": true,
-    "title": "Дройд и КО. Провизия для старушки + запуск буржуйки",
-    "thumb": "https://i.ytimg.com/vi/eAhh2jF8OlI/maxresdefault.jpg?v=6b2a97ac",
-    "viewers": 623
-   }
-  },
+  "streams": {},
   "ended": [
-   {
-    "vid": "oA6lIWLyQ4I",
-    "cid": "UCbt5BCs0aUDgNwRaUnKtXwA",
-    "name": "ПАПИЧ",
-    "start": "2026-12-17T14:01:12Z",
-    "peak": 4440,
-    "has_viewers": true,
-    "title": "Последняя пытка",
-    "thumb": "https://i.ytimg.com/vi/oA6lIWLyQ4I/maxresdefault.jpg?v=29",
-    "viewers": 4120,
-    "dur": "3 ч 27 мин"
-   },
    {
     "vid": "ZjY2pahT2NQ",
     "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
@@ -233,9 +209,21 @@
     "thumb": "https://i.ytimg.com/vi/1mF9xablUgA/maxresdefault.jpg?v=27",
     "viewers": 4203,
     "dur": "3 ч 20 мин"
+   },
+   {
+    "vid": "eAhh2jF8OlI",
+    "cid": "UCslZVm-WgC0KpEgdxiHk9Ng",
+    "name": "Шкила",
+    "start": "2026-12-22T15:59:57Z",
+    "peak": 1330,
+    "has_viewers": true,
+    "title": "Дройд и КО. Провизия для старушки + запуск буржуйки",
+    "thumb": "https://i.ytimg.com/vi/eAhh2jF8OlI/maxresdefault.jpg?v=6b2a97ac",
+    "viewers": 623,
+    "dur": "5 ч 38 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/eAhh2jF8OlI\">Шкила</a></b> · 623 👁 · 5 ч 30 мин\n└ Дройд и КО. Провизия для старушки + запуск буржуй…",
+  "text": "⚫️ <b>Сейчас никого нет в эфире</b>",
   "kind": "text",
   "created": "2026-12-13T10:45:30.068613+00:00"
  }
