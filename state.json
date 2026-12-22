@@ -40,7 +40,19 @@
  "day": "2026-12-22",
  "board": {
   "msg": 154,
-  "streams": {},
+  "streams": {
+   "eAhh2jF8OlI": {
+    "vid": "eAhh2jF8OlI",
+    "cid": "UCslZVm-WgC0KpEgdxiHk9Ng",
+    "name": "Шкила",
+    "start": "2026-12-22T15:59:57Z",
+    "peak": 260,
+    "has_viewers": true,
+    "title": "Дройд и КО. Провизия для старушки + запуск буржуйки",
+    "thumb": "https://i.ytimg.com/vi/eAhh2jF8OlI/maxresdefault.jpg?v=6b2a97ac",
+    "viewers": 260
+   }
+  },
   "ended": [
    {
     "vid": "oA6lIWLyQ4I",
@@ -223,7 +235,7 @@
     "dur": "3 ч 20 мин"
    }
   ],
-  "text": "⚫️ <b>Сейчас никого нет в эфире</b>",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/eAhh2jF8OlI\">Шкила</a></b> · 260 👁 · 0 мин\n└ Дройд и КО. Провизия для старушки + запуск буржуй…",
   "kind": "text",
   "created": "2026-12-13T10:45:30.068613+00:00"
  }
