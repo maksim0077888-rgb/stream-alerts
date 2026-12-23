@@ -40,32 +40,8 @@
  "day": "2026-12-23",
  "board": {
   "msg": 154,
-  "streams": {
-   "bjbAXcpkQbU": {
-    "vid": "bjbAXcpkQbU",
-    "cid": "UCZF2JeZLsEv0cOASy2bC51g",
-    "name": "Don Simon",
-    "start": "2026-12-23T09:05:07Z",
-    "peak": 132,
-    "has_viewers": true,
-    "title": "= Дон Симон - С Наступающим=",
-    "thumb": "https://i.ytimg.com/vi/bjbAXcpkQbU/sddefault.jpg?v=6b2b8eba",
-    "viewers": 129
-   }
-  },
+  "streams": {},
   "ended": [
-   {
-    "vid": "ZjY2pahT2NQ",
-    "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
-    "name": "Герман Ягодка",
-    "start": "2026-12-17T22:19:54Z",
-    "peak": 131,
-    "has_viewers": true,
-    "title": "доброе утро",
-    "thumb": "https://i.ytimg.com/vi/ZjY2pahT2NQ/maxresdefault.jpg?v=7",
-    "viewers": 131,
-    "dur": "55 мин"
-   },
    {
     "vid": "rucitaDoRM4",
     "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
@@ -233,9 +209,21 @@
     "thumb": "https://i.ytimg.com/vi/eAhh2jF8OlI/maxresdefault.jpg?v=6b2a97ac",
     "viewers": 623,
     "dur": "5 ч 38 мин"
+   },
+   {
+    "vid": "bjbAXcpkQbU",
+    "cid": "UCZF2JeZLsEv0cOASy2bC51g",
+    "name": "Don Simon",
+    "start": "2026-12-23T09:05:07Z",
+    "peak": 132,
+    "has_viewers": true,
+    "title": "= Дон Симон - С Наступающим=",
+    "thumb": "https://i.ytimg.com/vi/bjbAXcpkQbU/sddefault.jpg?v=6b2b8eba",
+    "viewers": 129,
+    "dur": "1 ч 53 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/bjbAXcpkQbU\">Don Simon</a></b> · 129 👁 · 1 ч 40 мин\n└ = Дон Симон - С Наступающим=",
+  "text": "⚫️ <b>Сейчас никого нет в эфире</b>",
   "kind": "text",
   "created": "2026-12-13T10:45:30.068613+00:00"
  }
