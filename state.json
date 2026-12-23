@@ -50,33 +50,10 @@
     "has_viewers": true,
     "title": "Дройд и КО. Пополнение в землянке",
     "thumb": "https://i.ytimg.com/vi/WmpMdrU8qAo/maxresdefault.jpg?v=6b2bacd5",
-    "viewers": 1402
-   },
-   "4lwe32RJaW4": {
-    "vid": "4lwe32RJaW4",
-    "cid": "UCbt5BCs0aUDgNwRaUnKtXwA",
-    "name": "ПАПИЧ",
-    "start": "2026-12-23T13:15:48Z",
-    "peak": 4810,
-    "has_viewers": true,
-    "title": "Проэкт Кровь Дауна (начало через час на трово)",
-    "thumb": "https://i.ytimg.com/vi/4lwe32RJaW4/maxresdefault.jpg?v=2d",
-    "viewers": 3854
+    "viewers": 1512
    }
   },
   "ended": [
-   {
-    "vid": "rucitaDoRM4",
-    "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
-    "name": "Герман Ягодка",
-    "start": "2026-12-17T19:16:38Z",
-    "peak": 121,
-    "has_viewers": true,
-    "title": "филя",
-    "thumb": "https://i.ytimg.com/vi/rucitaDoRM4/maxresdefault.jpg?v=7",
-    "viewers": 0,
-    "dur": "38 мин"
-   },
    {
     "vid": "m9CdDcLCc9A",
     "cid": "UCxuWNVixWyudDP0j0SChQnw",
@@ -244,9 +221,21 @@
     "thumb": "https://i.ytimg.com/vi/bjbAXcpkQbU/sddefault.jpg?v=6b2b8eba",
     "viewers": 129,
     "dur": "1 ч 53 мин"
+   },
+   {
+    "vid": "4lwe32RJaW4",
+    "cid": "UCbt5BCs0aUDgNwRaUnKtXwA",
+    "name": "ПАПИЧ",
+    "start": "2026-12-23T13:15:48Z",
+    "peak": 4810,
+    "has_viewers": true,
+    "title": "Проэкт Кровь Дауна (начало через час на трово)",
+    "thumb": "https://i.ytimg.com/vi/4lwe32RJaW4/maxresdefault.jpg?v=2d",
+    "viewers": 3854,
+    "dur": "3 ч 49 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/4lwe32RJaW4\">ПАПИЧ</a></b> · 3854 👁 · 3 ч 45 мин\n└ Проэкт Кровь Дауна (начало через час на трово)\n\n<b><a href=\"https://youtu.be/WmpMdrU8qAo\">Шкила</a></b> · 1402 👁 · 5 ч 27 мин\n└ Дройд и КО. Пополнение в землянке",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/WmpMdrU8qAo\">Шкила</a></b> · 1512 👁 · 5 ч 35 мин\n└ Дройд и КО. Пополнение в землянке",
   "kind": "text",
   "created": "2026-12-13T10:45:30.068613+00:00"
  }
