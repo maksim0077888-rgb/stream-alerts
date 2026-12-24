@@ -40,32 +40,8 @@
  "day": "2026-12-24",
  "board": {
   "msg": 154,
-  "streams": {
-   "_a0Otov-PxI": {
-    "vid": "_a0Otov-PxI",
-    "cid": "UCslZVm-WgC0KpEgdxiHk9Ng",
-    "name": "Шкила",
-    "start": "2026-12-24T19:14:19Z",
-    "peak": 300,
-    "has_viewers": true,
-    "title": "Дройд и КО. Пополнение в землянке",
-    "thumb": "https://i.ytimg.com/vi/_a0Otov-PxI/maxresdefault.jpg?v=6b2d6ec0",
-    "viewers": 300
-   }
-  },
+  "streams": {},
   "ended": [
-   {
-    "vid": "Cd6KopnL3qE",
-    "cid": "UCNGYRZ90q-Go600_RlUsyEg",
-    "name": "Ахиллес",
-    "start": "2026-12-18T20:22:47Z",
-    "peak": 40,
-    "has_viewers": true,
-    "title": "flaco в прямом эфире!",
-    "thumb": "https://i.ytimg.com/vi/Cd6KopnL3qE/maxresdefault.jpg?v=6b2595fd",
-    "viewers": 38,
-    "dur": "2 ч 03 мин"
-   },
    {
     "vid": "y9xkTuAy8ls",
     "cid": "UCe0_HuH_pIaN0e_UimH_qNQ",
@@ -233,9 +209,21 @@
     "thumb": "https://i.ytimg.com/vi/C2GsuMa5qpw/maxresdefault.jpg?v=6b2ce33b",
     "viewers": 1116,
     "dur": "9 ч 11 мин"
+   },
+   {
+    "vid": "_a0Otov-PxI",
+    "cid": "UCslZVm-WgC0KpEgdxiHk9Ng",
+    "name": "Шкила",
+    "start": "2026-12-24T19:14:19Z",
+    "peak": 300,
+    "has_viewers": true,
+    "title": "Дройд и КО. Пополнение в землянке",
+    "thumb": "https://i.ytimg.com/vi/_a0Otov-PxI/maxresdefault.jpg?v=6b2d6ec0",
+    "viewers": 300,
+    "dur": "16 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/_a0Otov-PxI\">Шкила</a></b> · 300 👁 · 1 мин\n└ Дройд и КО. Пополнение в землянке",
+  "text": "⚫️ <b>Сейчас никого нет в эфире</b>",
   "kind": "text",
   "created": "2026-12-13T10:45:30.068613+00:00"
  }
