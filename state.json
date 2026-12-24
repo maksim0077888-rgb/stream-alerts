@@ -50,33 +50,10 @@
     "has_viewers": true,
     "title": "Дройд и КО. Земляничные будни",
     "thumb": "https://i.ytimg.com/vi/C2GsuMa5qpw/maxresdefault.jpg?v=6b2ce33b",
-    "viewers": 805
-   },
-   "gQPttnIJUM8": {
-    "vid": "gQPttnIJUM8",
-    "cid": "UCxuWNVixWyudDP0j0SChQnw",
-    "name": "Школа Сук",
-    "start": "2026-12-24T16:28:46Z",
-    "peak": 9,
-    "has_viewers": true,
-    "title": "СКОРО КОНЕЦ пока что года(",
-    "thumb": "https://i.ytimg.com/vi/gQPttnIJUM8/maxresdefault.jpg?v=9",
-    "viewers": 7
+    "viewers": 902
    }
   },
   "ended": [
-   {
-    "vid": "Aj1bV4WE3dg",
-    "cid": "UCDxns5jCJ09P4zCe_Kpyblg",
-    "name": "Демон",
-    "start": "2026-12-18T12:00:18Z",
-    "peak": 1219,
-    "has_viewers": true,
-    "title": "В гостях Гусь",
-    "thumb": "https://i.ytimg.com/vi/Aj1bV4WE3dg/maxresdefault.jpg?v=48",
-    "viewers": 1144,
-    "dur": "6 ч 03 мин"
-   },
    {
     "vid": "YkUK1aXwMVc",
     "cid": "UCDxns5jCJ09P4zCe_Kpyblg",
@@ -244,9 +221,21 @@
     "thumb": "https://i.ytimg.com/vi/8vHe4uPNl30/maxresdefault.jpg?v=26",
     "viewers": 149,
     "dur": "3 ч 23 мин"
+   },
+   {
+    "vid": "gQPttnIJUM8",
+    "cid": "UCxuWNVixWyudDP0j0SChQnw",
+    "name": "Школа Сук",
+    "start": "2026-12-24T16:28:46Z",
+    "peak": 9,
+    "has_viewers": true,
+    "title": "СКОРО КОНЕЦ пока что года(",
+    "thumb": "https://i.ytimg.com/vi/gQPttnIJUM8/maxresdefault.jpg?v=9",
+    "viewers": 7,
+    "dur": "59 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/C2GsuMa5qpw\">Шкила</a></b> · 805 👁 · 7 ч 14 мин\n└ Дройд и КО. Земляничные будни\n\n<b><a href=\"https://youtu.be/gQPttnIJUM8\">Школа Сук</a></b> · 7 👁 · 46 мин\n└ СКОРО КОНЕЦ пока что года(",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/C2GsuMa5qpw\">Шкила</a></b> · 902 👁 · 7 ч 29 мин\n└ Дройд и КО. Земляничные будни",
   "kind": "text",
   "created": "2026-12-13T10:45:30.068613+00:00"
  }
