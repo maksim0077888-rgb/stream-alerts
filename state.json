@@ -41,42 +41,19 @@
  "board": {
   "msg": 154,
   "streams": {
-   "8vHe4uPNl30": {
-    "vid": "8vHe4uPNl30",
-    "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
-    "name": "Герман Ягодка",
-    "start": "2026-12-24T08:30:42Z",
-    "peak": 329,
-    "has_viewers": true,
-    "title": "на часик примерно",
-    "thumb": "https://i.ytimg.com/vi/8vHe4uPNl30/maxresdefault.jpg?v=26",
-    "viewers": 149
-   },
    "C2GsuMa5qpw": {
     "vid": "C2GsuMa5qpw",
     "cid": "UCslZVm-WgC0KpEgdxiHk9Ng",
     "name": "Шкила",
     "start": "2026-12-24T10:00:50Z",
-    "peak": 1065,
+    "peak": 1097,
     "has_viewers": true,
     "title": "Дройд и КО. Земляничные будни",
     "thumb": "https://i.ytimg.com/vi/C2GsuMa5qpw/maxresdefault.jpg?v=6b2ce33b",
-    "viewers": 1047
+    "viewers": 1097
    }
   },
   "ended": [
-   {
-    "vid": "_QZvx6YFf_s",
-    "cid": "UCslZVm-WgC0KpEgdxiHk9Ng",
-    "name": "Шкила",
-    "start": "2026-12-18T10:59:59Z",
-    "peak": 4670,
-    "has_viewers": true,
-    "title": "Дройд и КО на Любимой Даче",
-    "thumb": "https://i.ytimg.com/vi/_QZvx6YFf_s/maxresdefault.jpg?v=6b250113",
-    "viewers": 353,
-    "dur": "4 ч 11 мин"
-   },
    {
     "vid": "Aj1bV4WE3dg",
     "cid": "UCDxns5jCJ09P4zCe_Kpyblg",
@@ -244,9 +221,21 @@
     "thumb": "https://i.ytimg.com/vi/WmpMdrU8qAo/maxresdefault.jpg?v=6b2bacd5",
     "viewers": 1071,
     "dur": "8 ч 44 мин"
+   },
+   {
+    "vid": "8vHe4uPNl30",
+    "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
+    "name": "Герман Ягодка",
+    "start": "2026-12-24T08:30:42Z",
+    "peak": 329,
+    "has_viewers": true,
+    "title": "на часик примерно",
+    "thumb": "https://i.ytimg.com/vi/8vHe4uPNl30/maxresdefault.jpg?v=26",
+    "viewers": 149,
+    "dur": "3 ч 23 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/C2GsuMa5qpw\">Шкила</a></b> · 1047 👁 · 1 ч 44 мин\n└ Дройд и КО. Земляничные будни\n\n<b><a href=\"https://youtu.be/8vHe4uPNl30\">Герман Ягодка</a></b> · 149 👁 · 3 ч 14 мин\n└ на часик примерно",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/C2GsuMa5qpw\">Шкила</a></b> · 1097 👁 · 2 ч 00 мин\n└ Дройд и КО. Земляничные будни",
   "kind": "text",
   "created": "2026-12-13T10:45:30.068613+00:00"
  }
