@@ -49,8 +49,19 @@
     "peak": 150,
     "has_viewers": true,
     "title": "ДОМА",
-    "thumb": "https://i.ytimg.com/vi/q3U1vdOKcCI/maxresdefault.jpg?v=3a",
-    "viewers": 31
+    "thumb": "https://i.ytimg.com/vi/q3U1vdOKcCI/maxresdefault.jpg?v=3d",
+    "viewers": 25
+   },
+   "ASJmiLq4Sqo": {
+    "vid": "ASJmiLq4Sqo",
+    "cid": "UCeOF4ZHgHtotuGc07sVH2Pw",
+    "name": "Шкила",
+    "start": "2026-12-27T12:30:54Z",
+    "peak": 677,
+    "has_viewers": true,
+    "title": "Дройд и КО. Топим буржуйку",
+    "thumb": "https://i.ytimg.com/vi/ASJmiLq4Sqo/maxresdefault.jpg?v=6b30fd90",
+    "viewers": 677
    }
   },
   "ended": [
@@ -235,7 +246,7 @@
     "dur": "1 ч 13 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/q3U1vdOKcCI\">Федук</a></b> · 31 👁 · 4 ч 53 мин\n└ ДОМА",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/ASJmiLq4Sqo\">Шкила</a></b> · 677 👁 · 14 мин\n└ Дройд и КО. Топим буржуйку\n\n<b><a href=\"https://youtu.be/q3U1vdOKcCI\">Федук</a></b> · 25 👁 · 5 ч 07 мин\n└ ДОМА",
   "kind": "text",
   "created": "2026-12-13T10:45:30.068613+00:00"
  }
