@@ -40,32 +40,8 @@
  "day": "2026-12-27",
  "board": {
   "msg": 154,
-  "streams": {
-   "TMGw0pwDgOI": {
-    "vid": "TMGw0pwDgOI",
-    "cid": "UCeOF4ZHgHtotuGc07sVH2Pw",
-    "name": "Шкила",
-    "start": "2026-12-26T13:01:44Z",
-    "peak": 3469,
-    "has_viewers": true,
-    "title": "Дройд и КО. Земляничные будни",
-    "thumb": "https://i.ytimg.com/vi/TMGw0pwDgOI/maxresdefault.jpg?v=6b2fb5cf",
-    "viewers": 68
-   }
-  },
+  "streams": {},
   "ended": [
-   {
-    "vid": "1VdlLTToYUU",
-    "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
-    "name": "Герман Ягодка",
-    "start": "2026-12-19T18:13:16Z",
-    "peak": 198,
-    "has_viewers": true,
-    "title": "Хочу гулять",
-    "thumb": "https://i.ytimg.com/vi/1VdlLTToYUU/maxresdefault.jpg?v=14",
-    "viewers": 170,
-    "dur": "1 ч 59 мин"
-   },
    {
     "vid": "pIFFh54PDXA",
     "cid": "UCslZVm-WgC0KpEgdxiHk9Ng",
@@ -233,9 +209,21 @@
     "thumb": "https://i.ytimg.com/vi/Wz3MWIYgMMw/maxresdefault.jpg?v=6b2e387c",
     "viewers": 293,
     "dur": "11 ч 51 мин"
+   },
+   {
+    "vid": "TMGw0pwDgOI",
+    "cid": "UCeOF4ZHgHtotuGc07sVH2Pw",
+    "name": "Шкила",
+    "start": "2026-12-26T13:01:44Z",
+    "peak": 3469,
+    "has_viewers": true,
+    "title": "Дройд и КО. Земляничные будни",
+    "thumb": "https://i.ytimg.com/vi/TMGw0pwDgOI/maxresdefault.jpg?v=6b2fb5cf",
+    "viewers": 68,
+    "dur": "13 ч 39 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/TMGw0pwDgOI\">Шкила</a></b> · 68 👁 · 13 ч 29 мин\n└ Дройд и КО. Земляничные будни",
+  "text": "⚫️ <b>Сейчас никого нет в эфире</b>",
   "kind": "text",
   "created": "2026-12-13T10:45:30.068613+00:00"
  }
