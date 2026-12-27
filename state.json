@@ -41,42 +41,19 @@
  "board": {
   "msg": 154,
   "streams": {
-   "q3U1vdOKcCI": {
-    "vid": "q3U1vdOKcCI",
-    "cid": "UC3pO5gXAlD9FQdHNbu7gTtQ",
-    "name": "Федук",
-    "start": "2026-12-27T07:37:51Z",
-    "peak": 150,
-    "has_viewers": true,
-    "title": "ДОМА",
-    "thumb": "https://i.ytimg.com/vi/q3U1vdOKcCI/maxresdefault.jpg?v=46",
-    "viewers": 24
-   },
    "ASJmiLq4Sqo": {
     "vid": "ASJmiLq4Sqo",
     "cid": "UCeOF4ZHgHtotuGc07sVH2Pw",
     "name": "Шкила",
     "start": "2026-12-27T12:30:54Z",
-    "peak": 963,
+    "peak": 994,
     "has_viewers": true,
     "title": "Дройд и КО. Топим буржуйку",
     "thumb": "https://i.ytimg.com/vi/ASJmiLq4Sqo/maxresdefault.jpg?v=6b30fd90",
-    "viewers": 963
+    "viewers": 994
    }
   },
   "ended": [
-   {
-    "vid": "wH6T4ttOwik",
-    "cid": "UCslZVm-WgC0KpEgdxiHk9Ng",
-    "name": "Шкила",
-    "start": "2026-12-20T09:28:50Z",
-    "peak": 2951,
-    "has_viewers": true,
-    "title": "Дройд и КО ставят Брагу",
-    "thumb": "https://i.ytimg.com/vi/wH6T4ttOwik/maxresdefault.jpg?v=6b279553",
-    "viewers": 1417,
-    "dur": "5 ч 15 мин"
-   },
    {
     "vid": "1mF9xablUgA",
     "cid": "UCbt5BCs0aUDgNwRaUnKtXwA",
@@ -244,9 +221,21 @@
     "thumb": "https://i.ytimg.com/vi/w1Kkpo8VHj8/maxresdefault.jpg?v=f",
     "viewers": 432,
     "dur": "1 ч 13 мин"
+   },
+   {
+    "vid": "q3U1vdOKcCI",
+    "cid": "UC3pO5gXAlD9FQdHNbu7gTtQ",
+    "name": "Федук",
+    "start": "2026-12-27T07:37:51Z",
+    "peak": 150,
+    "has_viewers": true,
+    "title": "ДОМА",
+    "thumb": "https://i.ytimg.com/vi/q3U1vdOKcCI/maxresdefault.jpg?v=46",
+    "viewers": 24,
+    "dur": "6 ч 07 мин"
    }
   ],
-  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 2</b>\n\n<b><a href=\"https://youtu.be/ASJmiLq4Sqo\">Шкила</a></b> · 963 👁 · 59 мин\n└ Дройд и КО. Топим буржуйку\n\n<b><a href=\"https://youtu.be/q3U1vdOKcCI\">Федук</a></b> · 24 👁 · 5 ч 52 мин\n└ ДОМА",
+  "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/ASJmiLq4Sqo\">Шкила</a></b> · 994 👁 · 1 ч 14 мин\n└ Дройд и КО. Топим буржуйку",
   "kind": "text",
   "created": "2026-12-13T10:45:30.068613+00:00"
  }
