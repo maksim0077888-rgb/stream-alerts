@@ -40,7 +40,19 @@
  "day": "2026-12-28",
  "board": {
   "msg": 161,
-  "streams": {},
+  "streams": {
+   "Kcr4NEjGEyo": {
+    "vid": "Kcr4NEjGEyo",
+    "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
+    "name": "Гундос",
+    "start": "2026-12-28T22:01:00Z",
+    "peak": 181,
+    "has_viewers": true,
+    "title": "ТУЧУЕМ",
+    "thumb": "https://i.ytimg.com/vi/Kcr4NEjGEyo/maxresdefault.jpg?v=3",
+    "viewers": 181
+   }
+  },
   "ended": [
    {
     "vid": "3FQdf50UaSU",
