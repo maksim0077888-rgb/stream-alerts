@@ -40,8 +40,9 @@
  "day": "2026-12-28",
  "board": {
   "msg": 161,
-  "streams": {
-   "3FQdf50UaSU": {
+  "streams": {},
+  "ended": [
+   {
     "vid": "3FQdf50UaSU",
     "cid": "UCeOF4ZHgHtotuGc07sVH2Pw",
     "name": "Шкила",
@@ -50,10 +51,10 @@
     "has_viewers": true,
     "title": "Дройд и КО. Топим печь, отделочные работы",
     "thumb": "https://i.ytimg.com/vi/3FQdf50UaSU/maxresdefault.jpg?v=6b32613b",
-    "viewers": 1044
+    "viewers": 1044,
+    "dur": "6 ч 51 мин"
    }
-  },
-  "ended": [],
+  ],
   "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/3FQdf50UaSU\">Шкила</a></b> · 1011 👁 · 25 мин\n└ Дройд и КО. Топим печь, отделочные работы",
   "kind": "text",
   "created": "2026-12-28T13:45:42.002000+00:00"
