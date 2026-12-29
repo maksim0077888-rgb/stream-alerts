@@ -40,19 +40,7 @@
  "day": "2026-12-29",
  "board": {
   "msg": 161,
-  "streams": {
-   "Kcr4NEjGEyo": {
-    "vid": "Kcr4NEjGEyo",
-    "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
-    "name": "Гундос",
-    "start": "2026-12-28T22:01:00Z",
-    "peak": 390,
-    "has_viewers": true,
-    "title": "ТУЧУЕМ",
-    "thumb": "https://i.ytimg.com/vi/Kcr4NEjGEyo/maxresdefault.jpg?v=3f",
-    "viewers": 259
-   }
-  },
+  "streams": {},
   "ended": [
    {
     "vid": "3FQdf50UaSU",
@@ -65,6 +53,18 @@
     "thumb": "https://i.ytimg.com/vi/3FQdf50UaSU/maxresdefault.jpg?v=6b32613b",
     "viewers": 1044,
     "dur": "6 ч 51 мин"
+   },
+   {
+    "vid": "Kcr4NEjGEyo",
+    "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
+    "name": "Гундос",
+    "start": "2026-12-28T22:01:00Z",
+    "peak": 390,
+    "has_viewers": true,
+    "title": "ТУЧУЕМ",
+    "thumb": "https://i.ytimg.com/vi/Kcr4NEjGEyo/maxresdefault.jpg?v=3f",
+    "viewers": 259,
+    "dur": "5 ч 34 мин"
    }
   ],
   "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/3FQdf50UaSU\">Шкила</a></b> · 1011 👁 · 25 мин\n└ Дройд и КО. Топим печь, отделочные работы",
