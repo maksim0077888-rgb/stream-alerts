@@ -50,7 +50,7 @@
     "has_viewers": true,
     "title": "Дройд и КО. 150 литров браги",
     "thumb": "https://i.ytimg.com/vi/kuv_N3_bnbM/maxresdefault.jpg?v=6b34ea3d",
-    "viewers": 792
+    "viewers": 736
    },
    "CIo5W-iSTnI": {
     "vid": "CIo5W-iSTnI",
@@ -61,18 +61,7 @@
     "has_viewers": true,
     "title": "СКОРО КОНЕЦ пока что года(",
     "thumb": "https://i.ytimg.com/vi/CIo5W-iSTnI/maxresdefault.jpg?v=5",
-    "viewers": 1
-   },
-   "I4Pc-7QoeDA": {
-    "vid": "I4Pc-7QoeDA",
-    "cid": "UCxuWNVixWyudDP0j0SChQnw",
-    "name": "Школа Сук",
-    "start": "2026-12-30T21:20:40Z",
-    "peak": 3,
-    "has_viewers": true,
-    "title": "СКОРО КОНЕЦ пока что года(",
-    "thumb": "https://i.ytimg.com/vi/I4Pc-7QoeDA/maxresdefault.jpg?v=2",
-    "viewers": 3
+    "viewers": 0
    }
   },
   "ended": [
@@ -195,6 +184,18 @@
     "thumb": "https://i.ytimg.com/vi/_HU91wYKuvA/maxresdefault.jpg?v=2",
     "viewers": 6,
     "dur": "15 мин"
+   },
+   {
+    "vid": "I4Pc-7QoeDA",
+    "cid": "UCxuWNVixWyudDP0j0SChQnw",
+    "name": "Школа Сук",
+    "start": "2026-12-30T21:20:40Z",
+    "peak": 3,
+    "has_viewers": true,
+    "title": "СКОРО КОНЕЦ пока что года(",
+    "thumb": "https://i.ytimg.com/vi/I4Pc-7QoeDA/maxresdefault.jpg?v=2",
+    "viewers": 3,
+    "dur": "24 мин"
    }
   ],
   "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/3FQdf50UaSU\">Шкила</a></b> · 1011 👁 · 25 мин\n└ Дройд и КО. Топим печь, отделочные работы",
