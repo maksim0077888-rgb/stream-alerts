@@ -49,8 +49,8 @@
     "peak": 65,
     "has_viewers": true,
     "title": "СКОРО КОНЕЦ пока что года(",
-    "thumb": "https://i.ytimg.com/vi/qI0Vu78QKfc/maxresdefault.jpg?v=59",
-    "viewers": 11
+    "thumb": "https://i.ytimg.com/vi/qI0Vu78QKfc/maxresdefault.jpg?v=5f",
+    "viewers": 14
    },
    "kuv_N3_bnbM": {
     "vid": "kuv_N3_bnbM",
@@ -61,7 +61,7 @@
     "has_viewers": true,
     "title": "Дройд и КО. 150 литров браги",
     "thumb": "https://i.ytimg.com/vi/kuv_N3_bnbM/maxresdefault.jpg?v=6b34ea3d",
-    "viewers": 1252
+    "viewers": 1217
    },
    "VRaj7Kmt84U": {
     "vid": "VRaj7Kmt84U",
@@ -71,8 +71,19 @@
     "peak": 3980,
     "has_viewers": true,
     "title": "Пробуем Кровь Адуна",
-    "thumb": "https://i.ytimg.com/vi/VRaj7Kmt84U/maxresdefault.jpg?v=1d",
-    "viewers": 3528
+    "thumb": "https://i.ytimg.com/vi/VRaj7Kmt84U/maxresdefault.jpg?v=23",
+    "viewers": 3294
+   },
+   "lHxhjLZv5p0": {
+    "vid": "lHxhjLZv5p0",
+    "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
+    "name": "Герман Ягодка",
+    "start": "2026-12-30T17:11:26Z",
+    "peak": 73,
+    "has_viewers": true,
+    "title": "Прям ну на чуточку",
+    "thumb": "https://i.ytimg.com/vi/lHxhjLZv5p0/maxresdefault.jpg?v=1",
+    "viewers": 73
    }
   },
   "ended": [
