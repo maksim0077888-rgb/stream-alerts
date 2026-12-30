@@ -49,8 +49,8 @@
     "peak": 388,
     "has_viewers": true,
     "title": "Доброе утро!",
-    "thumb": "https://i.ytimg.com/vi/KnSquAxrzh8/maxresdefault.jpg?v=1f",
-    "viewers": 42
+    "thumb": "https://i.ytimg.com/vi/KnSquAxrzh8/maxresdefault.jpg?v=22",
+    "viewers": 116
    },
    "qI0Vu78QKfc": {
     "vid": "qI0Vu78QKfc",
@@ -60,8 +60,19 @@
     "peak": 65,
     "has_viewers": true,
     "title": "СКОРО КОНЕЦ пока что года(",
-    "thumb": "https://i.ytimg.com/vi/qI0Vu78QKfc/maxresdefault.jpg?v=22",
-    "viewers": 51
+    "thumb": "https://i.ytimg.com/vi/qI0Vu78QKfc/maxresdefault.jpg?v=25",
+    "viewers": 34
+   },
+   "kuv_N3_bnbM": {
+    "vid": "kuv_N3_bnbM",
+    "cid": "UCeOF4ZHgHtotuGc07sVH2Pw",
+    "name": "Шкила",
+    "start": "2026-12-30T12:30:29Z",
+    "peak": 252,
+    "has_viewers": true,
+    "title": "Дройд и КО. 150 литров браги",
+    "thumb": "https://i.ytimg.com/vi/kuv_N3_bnbM/maxresdefault.jpg?v=6b34ea3d",
+    "viewers": 252
    }
   },
   "ended": [
