@@ -50,7 +50,7 @@
     "has_viewers": true,
     "title": "Доброе утро!",
     "thumb": "https://i.ytimg.com/vi/KnSquAxrzh8/maxresdefault.jpg?v=22",
-    "viewers": 116
+    "viewers": 4
    },
    "qI0Vu78QKfc": {
     "vid": "qI0Vu78QKfc",
@@ -60,19 +60,30 @@
     "peak": 65,
     "has_viewers": true,
     "title": "СКОРО КОНЕЦ пока что года(",
-    "thumb": "https://i.ytimg.com/vi/qI0Vu78QKfc/maxresdefault.jpg?v=25",
-    "viewers": 34
+    "thumb": "https://i.ytimg.com/vi/qI0Vu78QKfc/maxresdefault.jpg?v=2b",
+    "viewers": 20
    },
    "kuv_N3_bnbM": {
     "vid": "kuv_N3_bnbM",
     "cid": "UCeOF4ZHgHtotuGc07sVH2Pw",
     "name": "Шкила",
     "start": "2026-12-30T12:30:29Z",
-    "peak": 252,
+    "peak": 940,
     "has_viewers": true,
     "title": "Дройд и КО. 150 литров браги",
     "thumb": "https://i.ytimg.com/vi/kuv_N3_bnbM/maxresdefault.jpg?v=6b34ea3d",
-    "viewers": 252
+    "viewers": 940
+   },
+   "YHU6lFIqiyQ": {
+    "vid": "YHU6lFIqiyQ",
+    "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
+    "name": "Герман Ягодка",
+    "start": "2026-12-30T12:36:10Z",
+    "peak": 90,
+    "has_viewers": true,
+    "title": "Вечерний стрим",
+    "thumb": "https://i.ytimg.com/vi/YHU6lFIqiyQ/maxresdefault.jpg?v=5",
+    "viewers": 90
    }
   },
   "ended": [
