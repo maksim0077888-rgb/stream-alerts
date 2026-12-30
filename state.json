@@ -41,17 +41,6 @@
  "board": {
   "msg": 161,
   "streams": {
-   "kuv_N3_bnbM": {
-    "vid": "kuv_N3_bnbM",
-    "cid": "UCeOF4ZHgHtotuGc07sVH2Pw",
-    "name": "Шкила",
-    "start": "2026-12-30T12:30:29Z",
-    "peak": 1281,
-    "has_viewers": true,
-    "title": "Дройд и КО. 150 литров браги",
-    "thumb": "https://i.ytimg.com/vi/kuv_N3_bnbM/maxresdefault.jpg?v=6b34ea3d",
-    "viewers": 736
-   },
    "CIo5W-iSTnI": {
     "vid": "CIo5W-iSTnI",
     "cid": "UCxuWNVixWyudDP0j0SChQnw",
@@ -61,7 +50,7 @@
     "has_viewers": true,
     "title": "СКОРО КОНЕЦ пока что года(",
     "thumb": "https://i.ytimg.com/vi/CIo5W-iSTnI/maxresdefault.jpg?v=5",
-    "viewers": 0
+    "viewers": 1
    }
   },
   "ended": [
@@ -196,6 +185,18 @@
     "thumb": "https://i.ytimg.com/vi/I4Pc-7QoeDA/maxresdefault.jpg?v=2",
     "viewers": 3,
     "dur": "24 мин"
+   },
+   {
+    "vid": "kuv_N3_bnbM",
+    "cid": "UCeOF4ZHgHtotuGc07sVH2Pw",
+    "name": "Шкила",
+    "start": "2026-12-30T12:30:29Z",
+    "peak": 1281,
+    "has_viewers": true,
+    "title": "Дройд и КО. 150 литров браги",
+    "thumb": "https://i.ytimg.com/vi/kuv_N3_bnbM/maxresdefault.jpg?v=6b34ea3d",
+    "viewers": 736,
+    "dur": "9 ч 30 мин"
    }
   ],
   "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/3FQdf50UaSU\">Шкила</a></b> · 1011 👁 · 25 мин\n└ Дройд и КО. Топим печь, отделочные работы",
