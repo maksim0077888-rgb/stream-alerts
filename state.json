@@ -41,17 +41,6 @@
  "board": {
   "msg": 161,
   "streams": {
-   "KnSquAxrzh8": {
-    "vid": "KnSquAxrzh8",
-    "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
-    "name": "Герман Ягодка",
-    "start": "2026-12-30T08:51:09Z",
-    "peak": 388,
-    "has_viewers": true,
-    "title": "Доброе утро!",
-    "thumb": "https://i.ytimg.com/vi/KnSquAxrzh8/maxresdefault.jpg?v=22",
-    "viewers": 0
-   },
    "qI0Vu78QKfc": {
     "vid": "qI0Vu78QKfc",
     "cid": "UCxuWNVixWyudDP0j0SChQnw",
@@ -60,8 +49,8 @@
     "peak": 65,
     "has_viewers": true,
     "title": "СКОРО КОНЕЦ пока что года(",
-    "thumb": "https://i.ytimg.com/vi/qI0Vu78QKfc/maxresdefault.jpg?v=43",
-    "viewers": 17
+    "thumb": "https://i.ytimg.com/vi/qI0Vu78QKfc/maxresdefault.jpg?v=44",
+    "viewers": 18
    },
    "kuv_N3_bnbM": {
     "vid": "kuv_N3_bnbM",
@@ -72,7 +61,7 @@
     "has_viewers": true,
     "title": "Дройд и КО. 150 литров браги",
     "thumb": "https://i.ytimg.com/vi/kuv_N3_bnbM/maxresdefault.jpg?v=6b34ea3d",
-    "viewers": 1227
+    "viewers": 1213
    },
    "VRaj7Kmt84U": {
     "vid": "VRaj7Kmt84U",
@@ -82,8 +71,8 @@
     "peak": 3980,
     "has_viewers": true,
     "title": "Пробуем Кровь Адуна",
-    "thumb": "https://i.ytimg.com/vi/VRaj7Kmt84U/maxresdefault.jpg?v=7",
-    "viewers": 3980
+    "thumb": "https://i.ytimg.com/vi/VRaj7Kmt84U/maxresdefault.jpg?v=8",
+    "viewers": 3888
    }
   },
   "ended": [
@@ -146,6 +135,18 @@
     "thumb": "https://i.ytimg.com/vi/YHU6lFIqiyQ/maxresdefault.jpg?v=1a",
     "viewers": 105,
     "dur": "2 ч 13 мин"
+   },
+   {
+    "vid": "KnSquAxrzh8",
+    "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
+    "name": "Герман Ягодка",
+    "start": "2026-12-30T08:51:09Z",
+    "peak": 388,
+    "has_viewers": true,
+    "title": "Доброе утро!",
+    "thumb": "https://i.ytimg.com/vi/KnSquAxrzh8/maxresdefault.jpg?v=22",
+    "viewers": 0,
+    "dur": "6 ч 09 мин"
    }
   ],
   "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/3FQdf50UaSU\">Шкила</a></b> · 1011 👁 · 25 мин\n└ Дройд и КО. Топим печь, отделочные работы",
