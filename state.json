@@ -46,11 +46,22 @@
     "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
     "name": "Герман Ягодка",
     "start": "2026-12-30T08:51:09Z",
-    "peak": 242,
+    "peak": 325,
     "has_viewers": true,
     "title": "Доброе утро!",
-    "thumb": "https://i.ytimg.com/vi/KnSquAxrzh8/maxresdefault.jpg?v=5",
-    "viewers": 242
+    "thumb": "https://i.ytimg.com/vi/KnSquAxrzh8/maxresdefault.jpg?v=b",
+    "viewers": 325
+   },
+   "qI0Vu78QKfc": {
+    "vid": "qI0Vu78QKfc",
+    "cid": "UCxuWNVixWyudDP0j0SChQnw",
+    "name": "Школа Сук",
+    "start": "2026-12-30T09:20:06Z",
+    "peak": 25,
+    "has_viewers": true,
+    "title": "СКОРО КОНЕЦ пока что года(",
+    "thumb": "https://i.ytimg.com/vi/qI0Vu78QKfc/maxresdefault.jpg?v=5",
+    "viewers": 25
    }
   },
   "ended": [
