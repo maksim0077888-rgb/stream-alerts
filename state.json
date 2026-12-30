@@ -37,7 +37,7 @@
   "https://www.youtube.com/channel/UCSVKrRZ6viFK3C9diKAkw6g": "UCSVKrRZ6viFK3C9diKAkw6g",
   "https://www.youtube.com/watch?v=hn69kR7KNv8": "UCZF2JeZLsEv0cOASy2bC51g"
  },
- "day": "2026-12-29",
+ "day": "2026-12-30",
  "board": {
   "msg": 161,
   "streams": {
@@ -50,18 +50,7 @@
     "has_viewers": true,
     "title": "Дройд и КО. Добыча елки",
     "thumb": "https://i.ytimg.com/vi/EdPKji4ofVo/maxresdefault.jpg?v=6b336668",
-    "viewers": 217
-   },
-   "OPZdn_S7OrQ": {
-    "vid": "OPZdn_S7OrQ",
-    "cid": "UCNGYRZ90q-Go600_RlUsyEg",
-    "name": "Ахиллес",
-    "start": "2026-12-29T21:27:43Z",
-    "peak": 21,
-    "has_viewers": true,
-    "title": "flaco в прямом эфире!",
-    "thumb": "https://i.ytimg.com/vi/OPZdn_S7OrQ/maxresdefault.jpg?v=6b3425ba",
-    "viewers": 1
+    "viewers": 573
    }
   },
   "ended": [
@@ -88,6 +77,18 @@
     "thumb": "https://i.ytimg.com/vi/Kcr4NEjGEyo/maxresdefault.jpg?v=3f",
     "viewers": 259,
     "dur": "5 ч 34 мин"
+   },
+   {
+    "vid": "OPZdn_S7OrQ",
+    "cid": "UCNGYRZ90q-Go600_RlUsyEg",
+    "name": "Ахиллес",
+    "start": "2026-12-29T21:27:43Z",
+    "peak": 21,
+    "has_viewers": true,
+    "title": "flaco в прямом эфире!",
+    "thumb": "https://i.ytimg.com/vi/OPZdn_S7OrQ/maxresdefault.jpg?v=6b3425ba",
+    "viewers": 1,
+    "dur": "2 ч 04 мин"
    }
   ],
   "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/3FQdf50UaSU\">Шкила</a></b> · 1011 👁 · 25 мин\n└ Дройд и КО. Топим печь, отделочные работы",
