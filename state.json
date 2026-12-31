@@ -50,7 +50,7 @@
     "has_viewers": true,
     "title": "Дройд и КО | НОВЫЙ ГОД | Варка самогона",
     "thumb": "https://i.ytimg.com/vi/J9XPFIzRrD4/maxresdefault.jpg?v=6b3639fc",
-    "viewers": 667
+    "viewers": 738
    },
    "XiMYzTCePZo": {
     "vid": "XiMYzTCePZo",
@@ -61,18 +61,7 @@
     "has_viewers": true,
     "title": "НИШЕВО ОТМЕЧАЮ",
     "thumb": "https://i.ytimg.com/vi/XiMYzTCePZo/maxresdefault.jpg?v=6b3686d7",
-    "viewers": 1
-   },
-   "aDUy9yM0wlU": {
-    "vid": "aDUy9yM0wlU",
-    "cid": "UCDxns5jCJ09P4zCe_Kpyblg",
-    "name": "Демон",
-    "start": "2026-12-31T19:08:06Z",
-    "peak": 236,
-    "has_viewers": true,
-    "title": "lil post new year",
-    "thumb": "https://i.ytimg.com/vi/aDUy9yM0wlU/maxresdefault.jpg?v=17",
-    "viewers": 234
+    "viewers": 3
    },
    "vwp9vYMBTB0": {
     "vid": "vwp9vYMBTB0",
@@ -82,23 +71,11 @@
     "peak": 53,
     "has_viewers": true,
     "title": "С Наступающим ! Новым Годом 2027!",
-    "thumb": "https://i.ytimg.com/vi/vwp9vYMBTB0/maxresdefault.jpg?v=7",
-    "viewers": 53
+    "thumb": "https://i.ytimg.com/vi/vwp9vYMBTB0/maxresdefault.jpg?v=a",
+    "viewers": 50
    }
   },
   "ended": [
-   {
-    "vid": "KnSquAxrzh8",
-    "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
-    "name": "Герман Ягодка",
-    "start": "2026-12-30T08:51:09Z",
-    "peak": 388,
-    "has_viewers": true,
-    "title": "Доброе утро!",
-    "thumb": "https://i.ytimg.com/vi/KnSquAxrzh8/maxresdefault.jpg?v=22",
-    "viewers": 0,
-    "dur": "6 ч 09 мин"
-   },
    {
     "vid": "VRaj7Kmt84U",
     "cid": "UCbt5BCs0aUDgNwRaUnKtXwA",
@@ -266,6 +243,18 @@
     "thumb": "https://i.ytimg.com/vi/GIGOLOf0t-4/maxresdefault.jpg?v=9",
     "viewers": 4,
     "dur": "53 мин"
+   },
+   {
+    "vid": "aDUy9yM0wlU",
+    "cid": "UCDxns5jCJ09P4zCe_Kpyblg",
+    "name": "Демон",
+    "start": "2026-12-31T19:08:06Z",
+    "peak": 236,
+    "has_viewers": true,
+    "title": "lil post new year",
+    "thumb": "https://i.ytimg.com/vi/aDUy9yM0wlU/maxresdefault.jpg?v=17",
+    "viewers": 234,
+    "dur": "2 ч 07 мин"
    }
   ],
   "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/3FQdf50UaSU\">Шкила</a></b> · 1011 👁 · 25 мин\n└ Дройд и КО. Топим печь, отделочные работы",
