@@ -40,19 +40,7 @@
  "day": "2026-12-31",
  "board": {
   "msg": 161,
-  "streams": {
-   "CIo5W-iSTnI": {
-    "vid": "CIo5W-iSTnI",
-    "cid": "UCxuWNVixWyudDP0j0SChQnw",
-    "name": "Школа Сук",
-    "start": "2026-12-30T20:36:24Z",
-    "peak": 4,
-    "has_viewers": true,
-    "title": "СКОРО КОНЕЦ пока что года(",
-    "thumb": "https://i.ytimg.com/vi/CIo5W-iSTnI/maxresdefault.jpg?v=5",
-    "viewers": 1
-   }
-  },
+  "streams": {},
   "ended": [
    {
     "vid": "3FQdf50UaSU",
@@ -209,6 +197,18 @@
     "thumb": "https://i.ytimg.com/vi/F9ppPP9XwWE/maxresdefault.jpg?v=1a",
     "viewers": 139,
     "dur": "2 ч 21 мин"
+   },
+   {
+    "vid": "CIo5W-iSTnI",
+    "cid": "UCxuWNVixWyudDP0j0SChQnw",
+    "name": "Школа Сук",
+    "start": "2026-12-30T20:36:24Z",
+    "peak": 4,
+    "has_viewers": true,
+    "title": "СКОРО КОНЕЦ пока что года(",
+    "thumb": "https://i.ytimg.com/vi/CIo5W-iSTnI/maxresdefault.jpg?v=5",
+    "viewers": 1,
+    "dur": "24 мин"
    }
   ],
   "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/3FQdf50UaSU\">Шкила</a></b> · 1011 👁 · 25 мин\n└ Дройд и КО. Топим печь, отделочные работы",
