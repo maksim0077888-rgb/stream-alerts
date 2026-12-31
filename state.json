@@ -41,17 +41,6 @@
  "board": {
   "msg": 161,
   "streams": {
-   "XiMYzTCePZo": {
-    "vid": "XiMYzTCePZo",
-    "cid": "UC3pO5gXAlD9FQdHNbu7gTtQ",
-    "name": "Федук",
-    "start": "2026-12-31T16:46:28Z",
-    "peak": 23,
-    "has_viewers": true,
-    "title": "НИШЕВО ОТМЕЧАЮ",
-    "thumb": "https://i.ytimg.com/vi/XiMYzTCePZo/maxresdefault.jpg?v=6b3686d7",
-    "viewers": 5
-   },
    "vwp9vYMBTB0": {
     "vid": "vwp9vYMBTB0",
     "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
@@ -60,8 +49,8 @@
     "peak": 121,
     "has_viewers": true,
     "title": "С Наступающим ! Новым Годом 2027!",
-    "thumb": "https://i.ytimg.com/vi/vwp9vYMBTB0/maxresdefault.jpg?v=25",
-    "viewers": 121
+    "thumb": "https://i.ytimg.com/vi/vwp9vYMBTB0/maxresdefault.jpg?v=28",
+    "viewers": 113
    },
    "Ngr1rH-EhuA": {
     "vid": "Ngr1rH-EhuA",
@@ -72,22 +61,21 @@
     "has_viewers": true,
     "title": "lil post new year",
     "thumb": "https://i.ytimg.com/vi/Ngr1rH-EhuA/maxresdefault.jpg?v=f",
-    "viewers": 25
+    "viewers": 16
+   },
+   "_Vu7WMgzUWo": {
+    "vid": "_Vu7WMgzUWo",
+    "cid": "UCNGYRZ90q-Go600_RlUsyEg",
+    "name": "Ахиллес",
+    "start": "2026-12-31T23:31:34Z",
+    "peak": 23,
+    "has_viewers": true,
+    "title": "flaco в прямом эфире!",
+    "thumb": "https://i.ytimg.com/vi/_Vu7WMgzUWo/maxresdefault.jpg?v=6b36e5bf",
+    "viewers": 23
    }
   },
   "ended": [
-   {
-    "vid": "qI0Vu78QKfc",
-    "cid": "UCxuWNVixWyudDP0j0SChQnw",
-    "name": "Школа Сук",
-    "start": "2026-12-30T09:20:06Z",
-    "peak": 65,
-    "has_viewers": true,
-    "title": "СКОРО КОНЕЦ пока что года(",
-    "thumb": "https://i.ytimg.com/vi/qI0Vu78QKfc/maxresdefault.jpg?v=6e",
-    "viewers": 16,
-    "dur": "9 ч 25 мин"
-   },
    {
     "vid": "lHxhjLZv5p0",
     "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
@@ -255,6 +243,18 @@
     "thumb": "https://i.ytimg.com/vi/J9XPFIzRrD4/maxresdefault.jpg?v=6b3639fc",
     "viewers": 829,
     "dur": "10 ч 42 мин"
+   },
+   {
+    "vid": "XiMYzTCePZo",
+    "cid": "UC3pO5gXAlD9FQdHNbu7gTtQ",
+    "name": "Федук",
+    "start": "2026-12-31T16:46:28Z",
+    "peak": 23,
+    "has_viewers": true,
+    "title": "НИШЕВО ОТМЕЧАЮ",
+    "thumb": "https://i.ytimg.com/vi/XiMYzTCePZo/maxresdefault.jpg?v=6b3686d7",
+    "viewers": 5,
+    "dur": "6 ч 47 мин"
    }
   ],
   "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/3FQdf50UaSU\">Шкила</a></b> · 1011 👁 · 25 мин\n└ Дройд и КО. Топим печь, отделочные работы",
