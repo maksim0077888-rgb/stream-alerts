@@ -37,7 +37,7 @@
   "https://www.youtube.com/channel/UCSVKrRZ6viFK3C9diKAkw6g": "UCSVKrRZ6viFK3C9diKAkw6g",
   "https://www.youtube.com/watch?v=hn69kR7KNv8": "UCZF2JeZLsEv0cOASy2bC51g"
  },
- "day": "2026-12-30",
+ "day": "2026-12-31",
  "board": {
   "msg": 161,
   "streams": {
@@ -51,6 +51,17 @@
     "title": "СКОРО КОНЕЦ пока что года(",
     "thumb": "https://i.ytimg.com/vi/CIo5W-iSTnI/maxresdefault.jpg?v=5",
     "viewers": 0
+   },
+   "F9ppPP9XwWE": {
+    "vid": "F9ppPP9XwWE",
+    "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
+    "name": "Герман Ягодка",
+    "start": "2026-12-30T23:58:03Z",
+    "peak": 4,
+    "has_viewers": true,
+    "title": "утроооо",
+    "thumb": "https://i.ytimg.com/vi/F9ppPP9XwWE/maxresdefault.jpg",
+    "viewers": 4
    }
   },
   "ended": [
