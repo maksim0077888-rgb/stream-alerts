@@ -40,7 +40,19 @@
  "day": "2026-12-31",
  "board": {
   "msg": 161,
-  "streams": {},
+  "streams": {
+   "GTUMGsfB_z0": {
+    "vid": "GTUMGsfB_z0",
+    "cid": "UCxuWNVixWyudDP0j0SChQnw",
+    "name": "Школа Сук",
+    "start": "2026-12-31T07:53:28Z",
+    "peak": 19,
+    "has_viewers": true,
+    "title": "СКОРО КОНЕЦ пока что года(",
+    "thumb": "https://i.ytimg.com/vi/GTUMGsfB_z0/maxresdefault.jpg?v=1",
+    "viewers": 19
+   }
+  },
   "ended": [
    {
     "vid": "3FQdf50UaSU",
