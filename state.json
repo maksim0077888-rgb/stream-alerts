@@ -40,32 +40,8 @@
  "day": "2026-12-31",
  "board": {
   "msg": 161,
-  "streams": {
-   "GTUMGsfB_z0": {
-    "vid": "GTUMGsfB_z0",
-    "cid": "UCxuWNVixWyudDP0j0SChQnw",
-    "name": "Школа Сук",
-    "start": "2026-12-31T07:53:28Z",
-    "peak": 41,
-    "has_viewers": true,
-    "title": "СКОРО КОНЕЦ пока что года(",
-    "thumb": "https://i.ytimg.com/vi/GTUMGsfB_z0/maxresdefault.jpg?v=22",
-    "viewers": 11
-   }
-  },
+  "streams": {},
   "ended": [
-   {
-    "vid": "3FQdf50UaSU",
-    "cid": "UCeOF4ZHgHtotuGc07sVH2Pw",
-    "name": "Шкила",
-    "start": "2026-12-28T13:20:04Z",
-    "peak": 1421,
-    "has_viewers": true,
-    "title": "Дройд и КО. Топим печь, отделочные работы",
-    "thumb": "https://i.ytimg.com/vi/3FQdf50UaSU/maxresdefault.jpg?v=6b32613b",
-    "viewers": 1044,
-    "dur": "6 ч 51 мин"
-   },
    {
     "vid": "Kcr4NEjGEyo",
     "cid": "UCI-ZU17_2PCHErgwMg8TaLA",
@@ -233,6 +209,18 @@
     "thumb": "https://i.ytimg.com/vi/EYi6tJoeoHg/maxresdefault.jpg?v=9",
     "viewers": 120,
     "dur": "1 ч 00 мин"
+   },
+   {
+    "vid": "GTUMGsfB_z0",
+    "cid": "UCxuWNVixWyudDP0j0SChQnw",
+    "name": "Школа Сук",
+    "start": "2026-12-31T07:53:28Z",
+    "peak": 41,
+    "has_viewers": true,
+    "title": "СКОРО КОНЕЦ пока что года(",
+    "thumb": "https://i.ytimg.com/vi/GTUMGsfB_z0/maxresdefault.jpg?v=22",
+    "viewers": 11,
+    "dur": "3 ч 03 мин"
    }
   ],
   "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/3FQdf50UaSU\">Шкила</a></b> · 1011 👁 · 25 мин\n└ Дройд и КО. Топим печь, отделочные работы",
