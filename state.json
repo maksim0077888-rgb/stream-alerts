@@ -50,7 +50,7 @@
     "has_viewers": true,
     "title": "Дройд и КО | НОВЫЙ ГОД | Варка самогона",
     "thumb": "https://i.ytimg.com/vi/J9XPFIzRrD4/maxresdefault.jpg?v=6b3639fc",
-    "viewers": 747
+    "viewers": 851
    },
    "XiMYzTCePZo": {
     "vid": "XiMYzTCePZo",
@@ -61,44 +61,21 @@
     "has_viewers": true,
     "title": "НИШЕВО ОТМЕЧАЮ",
     "thumb": "https://i.ytimg.com/vi/XiMYzTCePZo/maxresdefault.jpg?v=6b3686d7",
-    "viewers": 5
-   },
-   "GIGOLOf0t-4": {
-    "vid": "GIGOLOf0t-4",
-    "cid": "UCxuWNVixWyudDP0j0SChQnw",
-    "name": "Школа Сук",
-    "start": "2026-12-31T18:35:06Z",
-    "peak": 7,
-    "has_viewers": true,
-    "title": "СКОРО КОНЕЦ пока что года(",
-    "thumb": "https://i.ytimg.com/vi/GIGOLOf0t-4/maxresdefault.jpg?v=9",
-    "viewers": 4
+    "viewers": 2
    },
    "aDUy9yM0wlU": {
     "vid": "aDUy9yM0wlU",
     "cid": "UCDxns5jCJ09P4zCe_Kpyblg",
     "name": "Демон",
     "start": "2026-12-31T19:08:06Z",
-    "peak": 171,
+    "peak": 236,
     "has_viewers": true,
     "title": "lil post new year",
-    "thumb": "https://i.ytimg.com/vi/aDUy9yM0wlU/maxresdefault.jpg?v=2",
-    "viewers": 171
+    "thumb": "https://i.ytimg.com/vi/aDUy9yM0wlU/maxresdefault.jpg?v=5",
+    "viewers": 236
    }
   },
   "ended": [
-   {
-    "vid": "YHU6lFIqiyQ",
-    "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
-    "name": "Герман Ягодка",
-    "start": "2026-12-30T12:36:10Z",
-    "peak": 142,
-    "has_viewers": true,
-    "title": "Вечерний стрим",
-    "thumb": "https://i.ytimg.com/vi/YHU6lFIqiyQ/maxresdefault.jpg?v=1a",
-    "viewers": 105,
-    "dur": "2 ч 13 мин"
-   },
    {
     "vid": "KnSquAxrzh8",
     "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
@@ -266,6 +243,18 @@
     "thumb": "https://i.ytimg.com/vi/VbgpJSWYggs/maxresdefault.jpg?v=1e",
     "viewers": 4,
     "dur": "2 ч 28 мин"
+   },
+   {
+    "vid": "GIGOLOf0t-4",
+    "cid": "UCxuWNVixWyudDP0j0SChQnw",
+    "name": "Школа Сук",
+    "start": "2026-12-31T18:35:06Z",
+    "peak": 7,
+    "has_viewers": true,
+    "title": "СКОРО КОНЕЦ пока что года(",
+    "thumb": "https://i.ytimg.com/vi/GIGOLOf0t-4/maxresdefault.jpg?v=9",
+    "viewers": 4,
+    "dur": "53 мин"
    }
   ],
   "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/3FQdf50UaSU\">Шкила</a></b> · 1011 👁 · 25 мин\n└ Дройд и КО. Топим печь, отделочные работы",
