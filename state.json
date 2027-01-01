@@ -40,32 +40,8 @@
  "day": "2027-01-01",
  "board": {
   "msg": 161,
-  "streams": {
-   "Ngr1rH-EhuA": {
-    "vid": "Ngr1rH-EhuA",
-    "cid": "UCDxns5jCJ09P4zCe_Kpyblg",
-    "name": "Демон",
-    "start": "2026-12-31T21:24:29Z",
-    "peak": 242,
-    "has_viewers": true,
-    "title": "lil post new year",
-    "thumb": "https://i.ytimg.com/vi/Ngr1rH-EhuA/maxresdefault.jpg?v=f",
-    "viewers": 13
-   }
-  },
+  "streams": {},
   "ended": [
-   {
-    "vid": "I4Pc-7QoeDA",
-    "cid": "UCxuWNVixWyudDP0j0SChQnw",
-    "name": "Школа Сук",
-    "start": "2026-12-30T21:20:40Z",
-    "peak": 3,
-    "has_viewers": true,
-    "title": "СКОРО КОНЕЦ пока что года(",
-    "thumb": "https://i.ytimg.com/vi/I4Pc-7QoeDA/maxresdefault.jpg?v=2",
-    "viewers": 3,
-    "dur": "24 мин"
-   },
    {
     "vid": "kuv_N3_bnbM",
     "cid": "UCeOF4ZHgHtotuGc07sVH2Pw",
@@ -233,6 +209,18 @@
     "thumb": "https://i.ytimg.com/vi/_Vu7WMgzUWo/maxresdefault.jpg?v=6b36e5bf",
     "viewers": 3,
     "dur": "2 ч 26 мин"
+   },
+   {
+    "vid": "Ngr1rH-EhuA",
+    "cid": "UCDxns5jCJ09P4zCe_Kpyblg",
+    "name": "Демон",
+    "start": "2026-12-31T21:24:29Z",
+    "peak": 242,
+    "has_viewers": true,
+    "title": "lil post new year",
+    "thumb": "https://i.ytimg.com/vi/Ngr1rH-EhuA/maxresdefault.jpg?v=f",
+    "viewers": 13,
+    "dur": "1 ч 16 мин"
    }
   ],
   "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/3FQdf50UaSU\">Шкила</a></b> · 1011 👁 · 25 мин\n└ Дройд и КО. Топим печь, отделочные работы",
