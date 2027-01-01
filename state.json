@@ -37,21 +37,10 @@
   "https://www.youtube.com/channel/UCSVKrRZ6viFK3C9diKAkw6g": "UCSVKrRZ6viFK3C9diKAkw6g",
   "https://www.youtube.com/watch?v=hn69kR7KNv8": "UCZF2JeZLsEv0cOASy2bC51g"
  },
- "day": "2026-12-31",
+ "day": "2027-01-01",
  "board": {
   "msg": 161,
   "streams": {
-   "vwp9vYMBTB0": {
-    "vid": "vwp9vYMBTB0",
-    "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
-    "name": "Герман Ягодка",
-    "start": "2026-12-31T20:22:47Z",
-    "peak": 121,
-    "has_viewers": true,
-    "title": "С Наступающим ! Новым Годом 2027!",
-    "thumb": "https://i.ytimg.com/vi/vwp9vYMBTB0/maxresdefault.jpg?v=28",
-    "viewers": 113
-   },
    "Ngr1rH-EhuA": {
     "vid": "Ngr1rH-EhuA",
     "cid": "UCDxns5jCJ09P4zCe_Kpyblg",
@@ -61,7 +50,7 @@
     "has_viewers": true,
     "title": "lil post new year",
     "thumb": "https://i.ytimg.com/vi/Ngr1rH-EhuA/maxresdefault.jpg?v=f",
-    "viewers": 16
+    "viewers": 23
    },
    "_Vu7WMgzUWo": {
     "vid": "_Vu7WMgzUWo",
@@ -72,22 +61,10 @@
     "has_viewers": true,
     "title": "flaco в прямом эфире!",
     "thumb": "https://i.ytimg.com/vi/_Vu7WMgzUWo/maxresdefault.jpg?v=6b36e5bf",
-    "viewers": 23
+    "viewers": 12
    }
   },
   "ended": [
-   {
-    "vid": "lHxhjLZv5p0",
-    "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
-    "name": "Герман Ягодка",
-    "start": "2026-12-30T17:11:26Z",
-    "peak": 149,
-    "has_viewers": true,
-    "title": "Прям ну на чуточку",
-    "thumb": "https://i.ytimg.com/vi/lHxhjLZv5p0/maxresdefault.jpg?v=12",
-    "viewers": 108,
-    "dur": "2 ч 00 мин"
-   },
    {
     "vid": "_HU91wYKuvA",
     "cid": "UCxuWNVixWyudDP0j0SChQnw",
@@ -255,6 +232,18 @@
     "thumb": "https://i.ytimg.com/vi/XiMYzTCePZo/maxresdefault.jpg?v=6b3686d7",
     "viewers": 5,
     "dur": "6 ч 47 мин"
+   },
+   {
+    "vid": "vwp9vYMBTB0",
+    "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
+    "name": "Герман Ягодка",
+    "start": "2026-12-31T20:22:47Z",
+    "peak": 121,
+    "has_viewers": true,
+    "title": "С Наступающим ! Новым Годом 2027!",
+    "thumb": "https://i.ytimg.com/vi/vwp9vYMBTB0/maxresdefault.jpg?v=28",
+    "viewers": 113,
+    "dur": "3 ч 37 мин"
    }
   ],
   "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/3FQdf50UaSU\">Шкила</a></b> · 1011 👁 · 25 мин\n└ Дройд и КО. Топим печь, отделочные работы",
