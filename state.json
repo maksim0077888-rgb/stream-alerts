@@ -49,34 +49,11 @@
     "peak": 977,
     "has_viewers": true,
     "title": "нг",
-    "thumb": "https://i.ytimg.com/vi/KBwLJ-YnZdA/maxresdefault.jpg?v=10b",
-    "viewers": 977
-   },
-   "RptRq7Y__vw": {
-    "vid": "RptRq7Y__vw",
-    "cid": "UCeOF4ZHgHtotuGc07sVH2Pw",
-    "name": "Шкила",
-    "start": "2027-01-01T09:45:31Z",
-    "peak": 1213,
-    "has_viewers": true,
-    "title": "Дройд и КО Похмельная уборка",
-    "thumb": "https://i.ytimg.com/vi/RptRq7Y__vw/maxresdefault.jpg?v=6b376d83",
-    "viewers": 256
+    "thumb": "https://i.ytimg.com/vi/KBwLJ-YnZdA/maxresdefault.jpg?v=114",
+    "viewers": 830
    }
   },
   "ended": [
-   {
-    "vid": "F9ppPP9XwWE",
-    "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
-    "name": "Герман Ягодка",
-    "start": "2026-12-30T23:58:03Z",
-    "peak": 144,
-    "has_viewers": true,
-    "title": "утроооо",
-    "thumb": "https://i.ytimg.com/vi/F9ppPP9XwWE/maxresdefault.jpg?v=1a",
-    "viewers": 139,
-    "dur": "2 ч 21 мин"
-   },
    {
     "vid": "CIo5W-iSTnI",
     "cid": "UCxuWNVixWyudDP0j0SChQnw",
@@ -244,6 +221,18 @@
     "thumb": "https://i.ytimg.com/vi/dS6Mj21JRfQ/maxresdefault.jpg?v=6b3759ba",
     "viewers": 30,
     "dur": "2 ч 57 мин"
+   },
+   {
+    "vid": "RptRq7Y__vw",
+    "cid": "UCeOF4ZHgHtotuGc07sVH2Pw",
+    "name": "Шкила",
+    "start": "2027-01-01T09:45:31Z",
+    "peak": 1213,
+    "has_viewers": true,
+    "title": "Дройд и КО Похмельная уборка",
+    "thumb": "https://i.ytimg.com/vi/RptRq7Y__vw/maxresdefault.jpg?v=6b376d83",
+    "viewers": 256,
+    "dur": "6 ч 01 мин"
    }
   ],
   "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/3FQdf50UaSU\">Шкила</a></b> · 1011 👁 · 25 мин\n└ Дройд и КО. Топим печь, отделочные работы",
