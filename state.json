@@ -40,7 +40,19 @@
  "day": "2027-01-01",
  "board": {
   "msg": 161,
-  "streams": {},
+  "streams": {
+   "KBwLJ-YnZdA": {
+    "vid": "KBwLJ-YnZdA",
+    "cid": "UCDxns5jCJ09P4zCe_Kpyblg",
+    "name": "Демон",
+    "start": "2027-01-01T07:59:26Z",
+    "peak": 79,
+    "has_viewers": true,
+    "title": "нг",
+    "thumb": "https://i.ytimg.com/vi/KBwLJ-YnZdA/maxresdefault.jpg",
+    "viewers": 79
+   }
+  },
   "ended": [
    {
     "vid": "kuv_N3_bnbM",
