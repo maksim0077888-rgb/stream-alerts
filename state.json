@@ -49,19 +49,8 @@
     "peak": 790,
     "has_viewers": true,
     "title": "нг",
-    "thumb": "https://i.ytimg.com/vi/KBwLJ-YnZdA/maxresdefault.jpg?v=83",
-    "viewers": 784
-   },
-   "dS6Mj21JRfQ": {
-    "vid": "dS6Mj21JRfQ",
-    "cid": "UCCcEQ8Wwy8XliMS-vyXEyzw",
-    "name": "Депутат",
-    "start": "2027-01-01T09:10:02Z",
-    "peak": 30,
-    "has_viewers": true,
-    "title": "Прямой эфир 01.01.2027",
-    "thumb": "https://i.ytimg.com/vi/dS6Mj21JRfQ/maxresdefault.jpg?v=6b3759ba",
-    "viewers": 30
+    "thumb": "https://i.ytimg.com/vi/KBwLJ-YnZdA/maxresdefault.jpg?v=8b",
+    "viewers": 721
    },
    "RptRq7Y__vw": {
     "vid": "RptRq7Y__vw",
@@ -72,22 +61,10 @@
     "has_viewers": true,
     "title": "Дройд и КО Похмельная уборка",
     "thumb": "https://i.ytimg.com/vi/RptRq7Y__vw/maxresdefault.jpg?v=6b376d83",
-    "viewers": 485
+    "viewers": 850
    }
   },
   "ended": [
-   {
-    "vid": "kuv_N3_bnbM",
-    "cid": "UCeOF4ZHgHtotuGc07sVH2Pw",
-    "name": "Шкила",
-    "start": "2026-12-30T12:30:29Z",
-    "peak": 1281,
-    "has_viewers": true,
-    "title": "Дройд и КО. 150 литров браги",
-    "thumb": "https://i.ytimg.com/vi/kuv_N3_bnbM/maxresdefault.jpg?v=6b34ea3d",
-    "viewers": 736,
-    "dur": "9 ч 30 мин"
-   },
    {
     "vid": "F9ppPP9XwWE",
     "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
@@ -255,6 +232,18 @@
     "thumb": "https://i.ytimg.com/vi/Ngr1rH-EhuA/maxresdefault.jpg?v=f",
     "viewers": 13,
     "dur": "1 ч 16 мин"
+   },
+   {
+    "vid": "dS6Mj21JRfQ",
+    "cid": "UCCcEQ8Wwy8XliMS-vyXEyzw",
+    "name": "Депутат",
+    "start": "2027-01-01T09:10:02Z",
+    "peak": 30,
+    "has_viewers": true,
+    "title": "Прямой эфир 01.01.2027",
+    "thumb": "https://i.ytimg.com/vi/dS6Mj21JRfQ/maxresdefault.jpg?v=6b3759ba",
+    "viewers": 30,
+    "dur": "2 ч 57 мин"
    }
   ],
   "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/3FQdf50UaSU\">Шкила</a></b> · 1011 👁 · 25 мин\n└ Дройд и КО. Топим печь, отделочные работы",
