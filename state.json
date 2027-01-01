@@ -46,11 +46,22 @@
     "cid": "UCDxns5jCJ09P4zCe_Kpyblg",
     "name": "Демон",
     "start": "2027-01-01T07:59:26Z",
-    "peak": 458,
+    "peak": 460,
     "has_viewers": true,
     "title": "нг",
-    "thumb": "https://i.ytimg.com/vi/KBwLJ-YnZdA/maxresdefault.jpg?v=21",
-    "viewers": 441
+    "thumb": "https://i.ytimg.com/vi/KBwLJ-YnZdA/maxresdefault.jpg?v=2a",
+    "viewers": 460
+   },
+   "dS6Mj21JRfQ": {
+    "vid": "dS6Mj21JRfQ",
+    "cid": "UCCcEQ8Wwy8XliMS-vyXEyzw",
+    "name": "Депутат",
+    "start": "2027-01-01T09:10:02Z",
+    "peak": 15,
+    "has_viewers": true,
+    "title": "Прямой эфир 01.01.2027",
+    "thumb": "https://i.ytimg.com/vi/dS6Mj21JRfQ/maxresdefault.jpg?v=6b3759ba",
+    "viewers": 15
    }
   },
   "ended": [
