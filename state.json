@@ -50,33 +50,10 @@
     "has_viewers": true,
     "title": "lil post new year",
     "thumb": "https://i.ytimg.com/vi/Ngr1rH-EhuA/maxresdefault.jpg?v=f",
-    "viewers": 8
-   },
-   "_Vu7WMgzUWo": {
-    "vid": "_Vu7WMgzUWo",
-    "cid": "UCNGYRZ90q-Go600_RlUsyEg",
-    "name": "Ахиллес",
-    "start": "2026-12-31T23:31:34Z",
-    "peak": 23,
-    "has_viewers": true,
-    "title": "flaco в прямом эфире!",
-    "thumb": "https://i.ytimg.com/vi/_Vu7WMgzUWo/maxresdefault.jpg?v=6b36e5bf",
-    "viewers": 3
+    "viewers": 12
    }
   },
   "ended": [
-   {
-    "vid": "_HU91wYKuvA",
-    "cid": "UCxuWNVixWyudDP0j0SChQnw",
-    "name": "Школа Сук",
-    "start": "2026-12-30T21:04:30Z",
-    "peak": 6,
-    "has_viewers": true,
-    "title": "СКОРО КОНЕЦ пока что года(",
-    "thumb": "https://i.ytimg.com/vi/_HU91wYKuvA/maxresdefault.jpg?v=2",
-    "viewers": 6,
-    "dur": "15 мин"
-   },
    {
     "vid": "I4Pc-7QoeDA",
     "cid": "UCxuWNVixWyudDP0j0SChQnw",
@@ -244,6 +221,18 @@
     "thumb": "https://i.ytimg.com/vi/vwp9vYMBTB0/maxresdefault.jpg?v=28",
     "viewers": 113,
     "dur": "3 ч 37 мин"
+   },
+   {
+    "vid": "_Vu7WMgzUWo",
+    "cid": "UCNGYRZ90q-Go600_RlUsyEg",
+    "name": "Ахиллес",
+    "start": "2026-12-31T23:31:34Z",
+    "peak": 23,
+    "has_viewers": true,
+    "title": "flaco в прямом эфире!",
+    "thumb": "https://i.ytimg.com/vi/_Vu7WMgzUWo/maxresdefault.jpg?v=6b36e5bf",
+    "viewers": 3,
+    "dur": "2 ч 26 мин"
    }
   ],
   "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/3FQdf50UaSU\">Шкила</a></b> · 1011 👁 · 25 мин\n└ Дройд и КО. Топим печь, отделочные работы",
