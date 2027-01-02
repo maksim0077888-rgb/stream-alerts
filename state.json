@@ -37,7 +37,7 @@
   "https://www.youtube.com/channel/UCSVKrRZ6viFK3C9diKAkw6g": "UCSVKrRZ6viFK3C9diKAkw6g",
   "https://www.youtube.com/watch?v=hn69kR7KNv8": "UCZF2JeZLsEv0cOASy2bC51g"
  },
- "day": "2027-01-01",
+ "day": "2027-01-02",
  "board": {
   "msg": 161,
   "streams": {
@@ -50,7 +50,7 @@
     "has_viewers": true,
     "title": "Новым Годом 2027! Играю",
     "thumb": "https://i.ytimg.com/vi/PG9t4hcM2PE/maxresdefault.jpg?v=2b",
-    "viewers": 10
+    "viewers": 5
    }
   },
   "ended": [
