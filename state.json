@@ -40,32 +40,8 @@
  "day": "2027-01-02",
  "board": {
   "msg": 161,
-  "streams": {
-   "PG9t4hcM2PE": {
-    "vid": "PG9t4hcM2PE",
-    "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
-    "name": "Герман Ягодка",
-    "start": "2027-01-01T16:25:52Z",
-    "peak": 316,
-    "has_viewers": true,
-    "title": "Новым Годом 2027! Играю",
-    "thumb": "https://i.ytimg.com/vi/PG9t4hcM2PE/maxresdefault.jpg?v=2b",
-    "viewers": 4
-   }
-  },
+  "streams": {},
   "ended": [
-   {
-    "vid": "EYi6tJoeoHg",
-    "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
-    "name": "Герман Ягодка",
-    "start": "2026-12-31T08:28:36Z",
-    "peak": 140,
-    "has_viewers": true,
-    "title": "С Наступающим !",
-    "thumb": "https://i.ytimg.com/vi/EYi6tJoeoHg/maxresdefault.jpg?v=9",
-    "viewers": 120,
-    "dur": "1 ч 00 мин"
-   },
    {
     "vid": "GTUMGsfB_z0",
     "cid": "UCxuWNVixWyudDP0j0SChQnw",
@@ -233,6 +209,18 @@
     "thumb": "https://i.ytimg.com/vi/KBwLJ-YnZdA/maxresdefault.jpg?v=138",
     "viewers": 741,
     "dur": "9 ч 02 мин"
+   },
+   {
+    "vid": "PG9t4hcM2PE",
+    "cid": "UC0QxXv06SBMMR6VcAsGjVCA",
+    "name": "Герман Ягодка",
+    "start": "2027-01-01T16:25:52Z",
+    "peak": 316,
+    "has_viewers": true,
+    "title": "Новым Годом 2027! Играю",
+    "thumb": "https://i.ytimg.com/vi/PG9t4hcM2PE/maxresdefault.jpg?v=2b",
+    "viewers": 4,
+    "dur": "3 ч 39 мин"
    }
   ],
   "text": "🔴 <b>СЕЙЧАС В ЭФИРЕ — 1</b>\n\n<b><a href=\"https://youtu.be/3FQdf50UaSU\">Шкила</a></b> · 1011 👁 · 25 мин\n└ Дройд и КО. Топим печь, отделочные работы",
